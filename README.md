@@ -3,10 +3,10 @@
  > As you complete each section you **must** remove the prompt text. Every *turnin* of this project includes points for formatting of this README so keep it clean and keep it up to date. 
  > Prompt text is any lines beginning with "\>"
  > Replace anything between \<...\> with your project specifics and remove angle brackets. For example, you need to name your project and replace the header right below this line with that title (no angle brackets). 
-# \<Project title\>
+# \<Echoes of the Fallen\>
  > Your author list below should include links to all members GitHub (remove existing author).
  
- > Authors: \<[Jeffrey McDaniel](https://github.com/jmcda001)\>
+ > Authors: \<[Rishik Pulipaka](https://github.com/rishik-pulipaka)\>\<[Larry Zhou](https://github.com/0b1ank)\>\<[Adam Truax](https://github.com/LabWork787)\>\<[Satya Prakash Kothamasu](https://github.com/Satya-PKotham18)\>
 
  > You will be forming a group of **FOUR** students and working on an interesting project. The project has 4 phases, each one with specific requirements. A list of proposed project ideas that have been successful in previous quarters is listed in the project specifications document on Canvas. You can select an idea from the list and start thinking about the features you will implement. If you want to propose your own original idea, you will have to contact your instructor to discuss the project and obtain written permission before you submit your project proposal (Phase 1). The project work should be divided almost equally among team members. You can of course help each other, but it needs to be clear who will be responsible for which features. Additionally, you are expected to follow Scrum patterns, specifically the use of a Scrum (Project) board, Sprints, and Scrum meetings.
 
@@ -28,6 +28,45 @@
  > You also need to set up an empty project board using GitHub projects (board view with columns for a scrum board). Make sure you add the board under your project repository. You should also add a `Product Backlog` and an `In testing` column. Please also rename the `TODO` column to `Sprint Backlog` and the `In Progress` column to `In Development`. All columns should be in the right order.
 > 
 > Finally, one member from your team needs to submit the Project Group Signups form (link available on Canvas) to provide a link to your team's project repository before the deadline for this porposal phase.
+>
+> * We found the concept of a fantasy RPG, with a slight hint of Pokemon with the typing to be interesting with cool features to implement
+> * We plan to use C++ as our primary language, Visual Studio Code as our text editor, and Git/Github for our version control
+> * All interactions will take place in the console. The game will primarily take numbers as input where each digit corresponds with a different action
+>
+### Features
+>
+When starting the game, the user can choose between 3 different classes (Swordsman, Archer, Mage). For each one, you can choose one of 6 different elements (Water, Fire, Earth, Air, Light, Dark).
+
+Character Attributes:
+- Health
+- Defense (Armor)
+- Damage
+- Speed
+- Energy
+	- Mana (Mage)
+	- Stamina (Swordsman / Archer)
+- Element Type
+
+
+Character Actions:
+- Attack (Type matchup multiplies damage output)
+	- Neutral (Deals <Damage> amount)
+	- Special (Damage scales with energy remaining)
+- Defend (Damage negation scales with energy remaining)
+- Heal (Health recovered scales with energy remaining) (only x amount of uses)
+- Rest (Recovers energy)
+
+
+
+The enemy:
+The enemy the user will be facing are just one of three classes (randomly selected)
+
+Each enemy will be one of three levels (Goblin Minion [Lvl1], Goblin General [Lvl2], Goblin Chief [Lvl3])
+
+After each enemy you defeat, you get a skill point. The difficulty of the enemy you defeat determines the amount of skill points you get (Lvl1 -> 1 point, Lvl2 -> 2 points, Lvl3 -> 3 points). These skill points can be used to upgrade your attributes.
+
+At the end, the user will fight GOD, a new character type with different attacks and stronger attributes.
+
  > ## Phase II
  > In addition to completing the "User Interface Specification" and "Class Diagram" sections below, you will need to:
  > * Create an "Epic" (note) for each feature. Place these epics in the `Product Backlog` column
