@@ -143,10 +143,44 @@ End Credits screen:
 [Screen Layout](https://www.canva.com/design/DAG3seRb3oA/dWwjJEtX7vJLoFZKmTwmAA/edit?utm_content=DAG3seRb3oA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## Class Diagram
- > Include a **class diagram(s)** for your project and a **description** of the diagram(s). Your class diagram(s) should include all the main classes you plan for the project. This should be in sufficient detail that another group could pick up the project this point and successfully complete it. Use proper UML notation (as discussed in the course slides).
->
-> [Class Diagram](https://lucid.app/lucidchart/71493447-4e65-44f7-947e-d187362c2516/edit?viewport_loc=-4401%2C-1538%2C5600%2C2506%2C0_0&invitationId=inv_08832a6a-d808-4412-bd0d-15f225d88ef8)
- 
+### UML Class Diagram Description
+**GameManager**
+- Controls the main game flow. It manages the player instance, enemy creation through the EnemyFactory, and combat through the BattleSystem. It also tracks the player’s progress, echoes (skill points), and current level.
+
+
+**Character (Base Class)**
+ - Abstract parent class for all characters in the game. Contains shared properties like name, team, element, and stats, as well as common actions such as attacking, defending, healing, and resting. It composes the Attributes and Element classes.
+
+
+**Player (Inherits Character)**
+ - Represents the user-controlled hero. Includes additional attributes for class and echoes. Handles player-specific actions such as setting class stats and upgrading attributes.
+
+
+**Enemy (Inherits Character)**
+ - Represents enemy characters encountered in battles. Stores information about their rank and initializes stats based on difficulty level.
+
+
+**Boss (Inherits Enemy)**
+ - A specialized subclass of Enemy representing the final boss. Includes unique abilities, such as the specialAttack() method, to make the final battle distinct from regular encounters.
+
+
+**Attributes**
+ - Defines the core statistics for any character, including health, defense, damage, speed, and energy. Provides methods to retrieve and modify these values, as well as an upgrade function for skill point allocation.
+
+
+**Element**
+ - Represents a character’s elemental affinity. Contains the element’s type, strength, and weakness, and includes logic for determining damage multipliers based on elemental matchups.
+
+
+**BattleSystem**
+ - Manages the combat loop between the player and an enemy. Handles turn-based flow, attack calculations, and victory conditions.
+
+
+**EnemyFactory**
+ - Responsible for generating new enemies with randomized stats and assigning elements. This supports replayability and variety in encounters.
+
+[Class Diagram](https://lucid.app/lucidchart/71493447-4e65-44f7-947e-d187362c2516/edit?viewport_loc=-4401%2C-1538%2C5600%2C2506%2C0_0&invitationId=inv_08832a6a-d808-4412-bd0d-15f225d88ef8)
+
  > ## Phase III
  > You will need to schedule a check-in for the second scrum meeting with the same reader you had your first scrum meeting with (using Calendly). Your entire team must be present. This meeting will occur on week 8 during lab time.
  
