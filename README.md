@@ -51,11 +51,95 @@ After each enemy you defeat, you get a skill point. The difficulty of the enemy 
 At the end, the user will fight GOD, a new character type with different attacks and stronger attributes.
 
 ### Navigation Diagram
-The navigation diagram for the text-based RPG game, “Echoes of the Fallen”, follows a structured sequence of screens that guides the player through the game from start to finish. The game begins at the Start Game screen, which features a “Start Game” option for the player to continue. This then leads the player to the Main Menu screen where the player selects “New Game” to begin their game. The next screen they will be led to in the Character Selection screen, where they can select between 3 different types of playable characters, Knight, Ranger and Sorcerer. All of these playable characters come with different special abilities which they are able to choose from in the next screen, called “Element Selection”. The choices the player has in this screen are Fire, Water, Air, Earth, Light, and Dark. The player then moves into the Story Introduction, which lays out the bases and ton of what happened before in the game and what the player’s objectives are moving forward. The player then moves onto the Battle Sequence screen, in which the main loop of this game happens. This is where the player is presented with one of 3 types of random enemies, Goblin Minion (Lv.1), Goblin General (Lv.2), Goblin Chief (Lv.3). Each of these 3 types of Goblins have different types of powers and abilities. The player would have to beat these Goblins 5 times in a row before battling the boss. Each time a player wins against these Goblins, they are presented with a Victory Screen that shows that they won a match. Every time this happens, the player is able to Upgrade their Attributes, and Gain Skill points which can be useful later. This cycle of the player winning and upgrading their attributes and skill points occurs five times. If the player loses any one of the five battles against the Goblins, the Player Did Not Win screen will be displayed, which resets the counter to 0 wins and they will have to start all over again until they win five times in a row. Once the player beats the Goblins five times in a row, they are then moved onto the next and final battle, which is the boss battle. They fight the boss, named “GAWD”, the goblin king. GAWD is a boss with unique abilities and higher stats compared to the Goblins the player has fought with until now. Once the player has defeated the GAWD Boss Battle, the player will reach the Game Over Screen. This marks the end of the game and will display the player’s victory.
+The navigation diagram for the text-based RPG game, “Echoes of the Fallen”, follows a structured sequence of screens that guides the player through the game from start to finish. The game begins at the Start Game screen, which features a “Start Game” option for the player to continue. This then leads the player to the Main Menu screen where the player selects “New Game” to begin their game. The next screen they will be led to in the Character Selection screen, where they can select between 3 different types of playable characters, Knight, Ranger and Sorcerer. All of these playable characters come with different special abilities which they are able to choose from in the next screen, called “Element Selection”. The choices the player has in this screen are Fire, Water, Air, Earth, Light, and Dark. The player then moves into the Story Introduction, which lays out the bases and ton of what happened before in the game and what the player’s objectives are moving forward. 
+
+The player then moves onto the Battle Sequence screen, in which the main loop of this game happens. This is where the player is presented with one of 3 types of random enemies, Goblin Minion (Lv.1), Goblin General (Lv.2), Goblin Chief (Lv.3). Each of these 3 types of Goblins have different types of powers and abilities. The player would have to beat these Goblins 5 times in a row before battling the boss. Each time a player wins against these Goblins, they are presented with a Victory Screen that shows that they won a match. Every time this happens, the player is able to Upgrade their Attributes, and Gain Skill points which can be useful later. This cycle of the player winning and upgrading their attributes and skill points occurs five times. If the player loses any one of the five battles against the Goblins, the Player Did Not Win screen will be displayed, which resets the counter to 0 wins and they will have to start all over again until they win five times in a row. Once the player beats the Goblins five times in a row, they are then moved onto the next and final battle, which is the boss battle. They fight the boss, named “GAWD”, the goblin king. GAWD is a boss with unique abilities and higher stats compared to the Goblins the player has fought with until now. Once the player has defeated the GAWD Boss Battle, the player will reach the Game Over Screen. This marks the end of the game and will display the player’s victory.
 
 [Navigation Diagram](https://lucid.app/lucidchart/a4983427-53b2-4a12-bb40-27f0c3d0b0a2/edit?page=0_0#)
 
 ### Screen Layouts
+Screen Layouts:
+This is a client-based game so all inputs will be in the form of menu options where the player inputs a number corresponding with an option.
+
+Title screen:
+	This is the starting page of the game. When the program first loads, this is what comes first. Its just a basic title screen that allows the user to play or quit
+	
+	Components:
+	- Game title (Echoes of the Fallen)
+	- "Play?"
+		- 1 - Play
+		- 2 - Quit
+
+Character Setup Screens:
+	This is where the player customizes their character. They choose their name, class, and type.
+	
+	Components:
+	- "Give your character a name: "
+		- Text input
+	- "Select a class:"
+		- 1 - Knight
+		- 2 - Ranger
+		- 3 - Sorcerer
+	- "Select a elemental type:"
+		- 1 - Water
+		- 2 - Fire
+		- 3 - Earth
+		- 4 - Air
+		- 5 - Light
+		- 6 - Dark
+
+Story Progression screens:
+	This screen doesn't really have any player interaction, other than progressing through the story. This is a recurring screen throughout the entire game that just progresses the story
+	
+	Components:
+	- "Continue?"
+		- 1 - Continue
+		
+Battle screen:
+	This is probably the most important screen. On this screen is where the actual battles take place. This is a turn based system so the user is given a multitude of options they can choose from
+	
+	Components:
+	Player's turn menu (sub-screen):
+		- Attack
+			When this option is selected, the user has two types of attacks to choose from. (Another menu)
+			- Neutral attack
+			- Special attack
+		- Defend
+		- Heal
+		- Rest
+	
+	Enemy's turn menu (sub-screen):
+		When it is the enemy's turn to attack, the user does not get any options and simply waits for the enemy to make its move. Afterwards, the user is prompted to "Continue" just like in the story progression screen.
+		
+		- "Continue?"
+			- 1 - Continue
+	
+	These two scenes keep alternating as long as the battle is still going on. 
+	
+	if the player wins the battle, they will be met with a victory screen, and then prompted to continue the game
+	
+	if the player loses the battle, they will be met with a defeat screen, and then prompted to quit the game
+	
+	
+	Battle Victory (sub-screen):
+	- "Victory" text
+	- "Continue?"
+		- 1 - Continue
+	
+	
+	Battle Defeat (sub-screen):
+	- "Defeat" text
+	- "Quit?"
+		- 1 Quit
+
+End Credits screen:
+	This is the final screen of the project. It doesn't do much other than have a end title card and list the contributors to the project and then end the program.
+	
+	Components:
+	- End title
+	- Credits
+
+
 [Screen Layout](https://www.canva.com/design/DAG3seRb3oA/dWwjJEtX7vJLoFZKmTwmAA/edit?utm_content=DAG3seRb3oA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## Class Diagram
