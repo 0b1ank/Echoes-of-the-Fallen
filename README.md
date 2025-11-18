@@ -142,9 +142,9 @@ End Credits screen:
 
 [Screen Layout](https://www.canva.com/design/DAG3seRb3oA/dWwjJEtX7vJLoFZKmTwmAA/edit?utm_content=DAG3seRb3oA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-<img width="1781" height="1469" alt="image" src="https://github.com/user-attachments/assets/2d60731d-cdc6-4cda-ac93-266ae1cb48c7" />
 
 ## Class Diagram
+<img width="1781" height="1469" alt="image" src="https://github.com/user-attachments/assets/2d60731d-cdc6-4cda-ac93-266ae1cb48c7" />
 ### UML Class Diagram Description
 **GameManager**
 - Controls the main game flow. It manages the player instance, enemy creation through the EnemyFactory, and combat through the BattleSystem. It also tracks the player’s progress, echoes (skill points), and current level.
