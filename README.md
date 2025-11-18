@@ -181,6 +181,10 @@ End Credits screen:
 
 <img width="1781" height="1469" alt="image" src="https://github.com/user-attachments/assets/2d60731d-cdc6-4cda-ac93-266ae1cb48c7" />
 
+
+NEW SCREENSHOT GOES HERE
+The SOLID principles we used are S and O. We split up the GameManager class into RewardSystem and PlayerCreation classes. We also added an AttackData class. Removed parameters from character and changed calculateDamage function parameters in the BattleSystem class. Also added a structure called AttackData for the BattleSystem.
+
  > ## Phase III
  > You will need to schedule a check-in for the second scrum meeting with the same reader you had your first scrum meeting with (using Calendly). Your entire team must be present. This meeting will occur on week 8 during lab time.
  
