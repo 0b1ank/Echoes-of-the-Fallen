@@ -1,18 +1,21 @@
 #include "characterClasses.hpp"
 
-void Character::attack(Character &target){
-  int rawDamage = stats.attack - target.stats.defense;
-  if (rawDamage < 0){
-    rawDamage = 0;
-  }
-  target.takeDamage(rawDamage);
-}
-void Character::takeDamage(int damage){
-  stats.health -= damage;
 
+void Character::takeDamage(int damage){
+   int actualDamage = damage - stats.defence;
+   if (actualDamage < 0) {
+      actualDamage = 0;
+   }
+
+   stats.health -= actualDamage;
+
+   
    if (stats.health < 0){
       stats.health = 0;
    }
+
+   // Reset the defence after taking damage
+   stats.defence = 0;
 }
 
 string Character::getName(){
@@ -35,42 +38,56 @@ bool Character::isAlive(){
    return stats.health > 0;
 }
 
-void Character::attack(Character &target) {
-    int rawDamage = stats.attack - target.stats.defense;
-    if (rawDamage < 0) {
-        rawDamage = 0;
-    }
-    target.takeDamage(rawDamage); 
+// Helper function - calculates power based on current energy
+double Character::calculatePower(double baseValue) {
+   double energyRatio = static_cast<double>(stats.energy) / stats.maxEnergy;
+   return baseValue * energyRatio;
 }
 
-void Character::specialAttack(Character &target) {
-    int energyCost = 20; 
-    if (stats.energy >= energyCost) {
-        int rawDamage = (stats.attack * 1.5) - target.stats.defense; 
-        if (rawDamage < 0) {
-            rawDamage = 0;
-        }
-        target.takeDamage(rawDamage); 
-        stats.energy -= energyCost; 
-    } else {
-        cout << name << " does not have enough energy to perform a special attack!" << endl;
-    }
+void Character::attack(Character &target, int damage){
+  target.takeDamage(damage);
+  stats.energy -= 5;
 }
 
-void Character::defend() {
-    stats.defense += 5;
+void Character::specialAttack(Character &target, int baseDamage, int energyCost) {
+   if (stats.energy < energyCost) {  // Not enought energy for special attack
+      return;
+   }
+   
+   // Calculate damage based on current energy
+   double power = calculatePower(baseDamage);
+   int finalDamage = static_cast<int>(power);
+   
+   // Consume energy
+   stats.energy -= energyCost;
+   if (stats.energy < 0) stats.energy = 0;
+   
+   // Deal damage
+   target.takeDamage(finalDamage);
 }
-void Character::heal() {
-    int healAmount = 15;
-    stats.health += healAmount;
-    if (stats.health > stats.maxHealth) {
-        stats.health = stats.maxHealth;
-    }
+
+void Character::defend(int baseDefense) {
+   double power = calculatePower(baseDefense);
+   stats.defense = static_cast<int>(power);
 }
-void Character::rest() {
-    int energyGain = 20;
-    stats.energy += energyGain;
-    if (stats.energy > stats.maxEnergy) {
-        stats.energy = stats.maxEnergy;
-    }
+
+void Character::heal(int baseHeal) {
+   // Calculate heal amount based on current energy
+   double power = calculatePower(baseHeal);
+   int healAmount = static_cast<int>(power);
+   
+   stats.health += healAmount;
+   if (stats.health > stats.maxHealth) {
+      stats.health = stats.maxHealth;
+   }
+   
+   stats.energy -= 15;
+}
+
+void Character::rest(int baseEnergyGain) {
+   stats.energy += baseEnergyGain;
+   
+   if (stats.energy > stats.maxEnergy) {
+      stats.energy = stats.maxEnergy;
+   }
 }

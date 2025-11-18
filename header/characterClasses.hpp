@@ -12,6 +12,9 @@ class Character{
         string team;
         elementalType type;
         Attributes stats;
+
+        double calculatePower(double baseValue);
+
     public:
         void takeDamage(int damage);
         bool isAlive();
@@ -22,11 +25,11 @@ class Character{
         void setName(string name);
         void setTeam(string team);
         void modifyEnergy (int energy);
-        void attack(Character &target);
-        void specialAttack(Character &target);
-        void defend();
-        void heal();
-        void rest();
+        void attack(Character &target, int damage);
+        void specialAttack(Character &target, int baseDamage, int energyCost);
+        void defend(int baseDefense);
+        void heal(int baseHeal);
+        void rest(int baseEnergyGain);
 };
 
 #endif
