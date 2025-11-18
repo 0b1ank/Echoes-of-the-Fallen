@@ -182,7 +182,7 @@ End Credits screen:
 <img width="1781" height="1469" alt="image" src="https://github.com/user-attachments/assets/2d60731d-cdc6-4cda-ac93-266ae1cb48c7" />
 
 
-NEW SCREENSHOT GOES HERE
+<img width="1199" height="1130" alt="image" src="https://github.com/user-attachments/assets/edc4f09f-3b0e-4f03-b843-0d2d4d3a420a" />
 The SOLID principles we used are S and O. We split up the GameManager class into RewardSystem and PlayerCreation classes. We also added an AttackData class. Removed parameters from character and changed calculateDamage function parameters in the BattleSystem class. Also added a structure called AttackData for the BattleSystem.
 
  > ## Phase III
