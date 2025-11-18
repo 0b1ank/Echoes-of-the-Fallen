@@ -179,7 +179,7 @@ End Credits screen:
 **EnemyFactory**
  - Responsible for generating new enemies with randomized stats and assigning elements. This supports replayability and variety in encounters.
 
-[Class Diagram](https://lucid.app/lucidchart/71493447-4e65-44f7-947e-d187362c2516/edit?viewport_loc=-4401%2C-1538%2C5600%2C2506%2C0_0&invitationId=inv_08832a6a-d808-4412-bd0d-15f225d88ef8)
+<img width="1781" height="1469" alt="image" src="https://github.com/user-attachments/assets/2d60731d-cdc6-4cda-ac93-266ae1cb48c7" />
 
  > ## Phase III
  > You will need to schedule a check-in for the second scrum meeting with the same reader you had your first scrum meeting with (using Calendly). Your entire team must be present. This meeting will occur on week 8 during lab time.
