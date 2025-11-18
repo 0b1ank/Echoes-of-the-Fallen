@@ -39,3 +39,15 @@ string getElement(int choice) {
             return "No Element";
     }
 }
+
+double Element::getDamageMultiplier(const Element& enemyElement) const {
+    string enemyType = enemyElement.getType();
+
+    if (enemyType == strength) {
+        return 2.0; // Super effective
+    } else if (enemyType == weakness) {
+        return 0.5; // Not very effective
+    } else {
+        return 1.0; // Neutral
+    }
+}
