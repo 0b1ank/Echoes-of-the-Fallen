@@ -1,9 +1,12 @@
 #include "Element.h"
 #include <iostream>
+#include <algorithm>
+#include <cctype>
 
 using std::cout;
 using std::endl;
 using std::cin;
+using std::transform;
 
 int displayElementMenu() {
     cout << endl;
@@ -44,10 +47,44 @@ double Element::getDamageMultiplier(const Element& enemyElement) const {
     string enemyType = enemyElement.getType();
 
     if (enemyType == strength) {
-        return 2.0; // Super effective
+        return 1.5;
     } else if (enemyType == weakness) {
-        return 0.5; // Not very effective
+        return 0.75;
     } else {
-        return 1.0; // Neutral
+        return 1.0;
+    }
+}
+
+void Element::setElement(string elementType) {
+    transform(elementType.begin(), elementType.end(), elementType.begin(), [](unsigned char c) { return std::tolower(c); });
+
+    if (elementType == "fire") {
+        type = "Fire";
+        weakness = "Water";
+        strength = "Earth";
+    } else if(elementType == "water") {
+        type = "Water";
+        weakness = "Fire";
+        strength = "Earth";
+    } else if(elementType == "earth") {
+        type = "Earth";
+        weakness = "Air";
+        strength = "Fire";
+    } else if(elementType == "air") {
+        type = "Air";
+        weakness = "Water";
+        strength = "Earth";
+    } else if(elementType == "light") {
+        type = "Light";
+        weakness = "Dark";
+        strength = "Dark";
+    } else if(elementType == "dark") {
+        type = "Dark";
+        weakness = "Light";
+        strength = "Light";
+    } else {
+        type = "No Element";
+        weakness = "No Element";
+        strength = "No Element";
     }
 }
