@@ -145,6 +145,7 @@ End Credits screen:
 
 ## Class Diagram
 <img width="1781" height="1469" alt="image" src="https://github.com/user-attachments/assets/2d60731d-cdc6-4cda-ac93-266ae1cb48c7" />
+
 ### UML Class Diagram Description
 **GameManager**
 - Controls the main game flow. It manages the player instance, enemy creation through the EnemyFactory, and combat through the BattleSystem. It also tracks the player’s progress, echoes (skill points), and current level.
@@ -185,7 +186,9 @@ End Credits screen:
 
 <img width="1199" height="1130" alt="image" src="https://github.com/user-attachments/assets/edc4f09f-3b0e-4f03-b843-0d2d4d3a420a" />
 
-The SOLID principles we used are S and O. We split up the GameManager class into RewardSystem and PlayerCreation classes. We also added an AttackData class. Removed parameters from character and changed calculateDamage function parameters in the BattleSystem class. Also added a structure called AttackData for the BattleSystem.
+For the first change, I used Single Responsiblity Principle on one of our classes. Our gameManager class had too many responsiblities so I split it into two other classes. One class is rewardSystem which deals with the upgrade points and the other class is playercreation where we choose the class and the element. I got rid of some of the methods in the gameManager to slim it down. This makes our code better because our code classes have one function.
+
+For the second change, I used open-closed principle. I removed parameters in the method in battlesystem, created a new AttackData class, and make attakc and specialattack in Character class to virtual functions. This is to make sure that battlesystem class is closed for modification and we are open for extension to adding new subclasses.
 
  > ## Phase III
  > You will need to schedule a check-in for the second scrum meeting with the same reader you had your first scrum meeting with (using Calendly). Your entire team must be present. This meeting will occur on week 8 during lab time.
