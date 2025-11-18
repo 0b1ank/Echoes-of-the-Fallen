@@ -20,3 +20,22 @@ int displayElementMenu() {
     cin >> choice;
     return choice;
 }
+
+string getElement(int choice) {
+    switch(choice) {
+        case 1:
+            return "Fire";
+        case 2:
+            return "Water";
+        case 3:
+            return "Earth";
+        case 4:
+            return "Air";
+        case 5:
+            return "Light";
+        case 6:
+            return "Dark";
+        default:
+            return "No Element";
+    }
+}
