@@ -27,4 +27,4 @@ void RangerSub::attack(CharacterClass &target){
     CharacterClass::attack(target);
   }
   Bullseye = false;
-}
+
