@@ -3,23 +3,28 @@
 
 #include <string>
 #include <iostream>
+#include "../Element.h"
+#include "attribute.hpp"
 
 using namespace std;
 
+typedef Element elementalType;
+
 class Character{
-    private:
+    protected:
         string name;
         string team;
         elementalType type;
-        Attributes stats;
+        Attribute stats;
 
         double calculatePower(double baseValue);
 
     public:
         void takeDamage(int damage);
         bool isAlive();
-        Attributes getAttributes();
+        Attribute getAttributes();
         elementalType getElementalType();
+        void setElementalType(elementalType t) { type = t; }
         string getName();
         string getTeam();
         void setName(string name);
