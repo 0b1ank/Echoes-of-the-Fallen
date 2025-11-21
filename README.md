@@ -55,7 +55,7 @@ The navigation diagram for the text-based RPG game, “Echoes of the Fallen”, 
 
 The player then moves onto the Battle Sequence screen, in which the main loop of this game happens. This is where the player is presented with one of 3 types of random enemies, Goblin Minion (Lv.1), Goblin General (Lv.2), Goblin Chief (Lv.3). Each of these 3 types of Goblins have different types of powers and abilities. The player would have to beat these Goblins 5 times in a row before battling the boss. Each time a player wins against these Goblins, they are presented with a Victory Screen that shows that they won a match. Every time this happens, the player is able to Upgrade their Attributes, and Gain Skill points which can be useful later. This cycle of the player winning and upgrading their attributes and skill points occurs five times. If the player loses any one of the five battles against the Goblins, the Player Did Not Win screen will be displayed, which resets the counter to 0 wins and they will have to start all over again until they win five times in a row. Once the player beats the Goblins five times in a row, they are then moved onto the next and final battle, which is the boss battle. They fight the boss, named “GAWD”, the goblin king. GAWD is a boss with unique abilities and higher stats compared to the Goblins the player has fought with until now. Once the player has defeated the GAWD Boss Battle, the player will reach the Game Over Screen. This marks the end of the game and will display the player’s victory.
 
-[Navigation Diagram](https://lucid.app/lucidchart/a4983427-53b2-4a12-bb40-27f0c3d0b0a2/edit?page=0_0#)
+<img width="2190" height="1188" alt="image" src="https://github.com/user-attachments/assets/7019b318-f1b5-4539-9fc1-bb831a615439" />
 
 ### Screen Layouts
 Screen Layouts:
@@ -142,7 +142,10 @@ End Credits screen:
 
 [Screen Layout](https://www.canva.com/design/DAG3seRb3oA/dWwjJEtX7vJLoFZKmTwmAA/edit?utm_content=DAG3seRb3oA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
+
 ## Class Diagram
+<img width="1781" height="1469" alt="image" src="https://github.com/user-attachments/assets/2d60731d-cdc6-4cda-ac93-266ae1cb48c7" />
+
 ### UML Class Diagram Description
 **GameManager**
 - Controls the main game flow. It manages the player instance, enemy creation through the EnemyFactory, and combat through the BattleSystem. It also tracks the player’s progress, echoes (skill points), and current level.
@@ -179,30 +182,14 @@ End Credits screen:
 **EnemyFactory**
  - Responsible for generating new enemies with randomized stats and assigning elements. This supports replayability and variety in encounters.
 
-[Class Diagram](https://lucid.app/lucidchart/71493447-4e65-44f7-947e-d187362c2516/edit?viewport_loc=-4401%2C-1538%2C5600%2C2506%2C0_0&invitationId=inv_08832a6a-d808-4412-bd0d-15f225d88ef8)
+## SOLID Principles
 
- > ## Phase III
- > You will need to schedule a check-in for the second scrum meeting with the same reader you had your first scrum meeting with (using Calendly). Your entire team must be present. This meeting will occur on week 8 during lab time.
- 
- > BEFORE the meeting you should do the following:
- > * Update your class diagram from Phase II to include any feedback you received from your TA/grader.
- > * Considering the SOLID design principles, reflect back on your class diagram and think about how you can use the SOLID principles to improve your design. You should then update the README.md file by adding the following:
- >   * A new class diagram incorporating your changes after considering the SOLID principles.
- >   * For each update in your class diagram, you must explain in 3-4 sentences:
- >     * What SOLID principle(s) did you apply?
- >     * How did you apply it? i.e. describe the change.
- >     * How did this change help you write better code?
- > * Perform a new sprint plan like you did in Phase II.
- > * Make sure that your README file (and Project board) are up-to-date reflecting the current status of your project and the most recent class diagram. Previous versions of the README file should still be visible through your commit history.
->  * Each team member should also submit the Peer Evaluation Form on Canvas for phase III. In this form, you need to fill in the names of all team members, the percentage of work contributed by each member for phase III, and a description of their contributions. Remember that each team member should submit the form individually.
- 
-> During the meeting with your reader you will discuss: 
- > * How effective your last sprint was (each member should talk about what they did)
- > * Any tasks that did not get completed last sprint, and how you took them into consideration for this sprint
- > * Any bugs you've identified and created issues for during the sprint. Do you plan on fixing them in the next sprint or are they lower priority?
- > * What tasks you are planning for this next sprint.
+<img width="1199" height="1130" alt="image" src="https://github.com/user-attachments/assets/edc4f09f-3b0e-4f03-b843-0d2d4d3a420a" />
 
- 
+For the first change, I used Single Responsiblity Principle on one of our classes. Our gameManager class had too many responsiblities so I split it into two other classes. One class is rewardSystem which deals with the upgrade points and the other class is playercreation where we choose the class and the element. I got rid of some of the methods in the gameManager to slim it down. This makes our code better because our code classes have one function.
+
+For the second change, I used open-closed principle. I removed parameters in the method in battlesystem, created a new AttackData class, and make attakc and specialattack in Character class to virtual functions. This is to make sure that battlesystem class is closed for modification and we are open for extension to adding new subclasses.
+
  > ## Final deliverable
  > All group members will give a demo to the reader during lab time. ou should schedule your demo on Calendly with the same reader who took your second scrum meeting. The reader will check the demo and the project GitHub repository and ask a few questions to all the team members. 
  > Before the demo, you should do the following:
