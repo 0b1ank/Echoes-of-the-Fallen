@@ -8,6 +8,30 @@ using std::endl;
 using std::cin;
 using std::transform;
 
+string Element::getType() const {
+    return type;
+}
+
+string Element::getWeakness() const {
+    return weakness;
+}
+
+string Element::getStrength() const {
+    return strength;
+}
+
+void Element::setType(string t) {
+    type = t;
+}
+
+void Element::setWeakness(string w) {
+    weakness = w;
+}
+
+void Element::setStrength(string s) {
+    strength = s;
+}
+
 int displayElementMenu() {
     cout << endl;
     cout << "SELECT YOUR ELEMENT" << endl;
