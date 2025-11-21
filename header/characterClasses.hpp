@@ -13,19 +13,19 @@ string team;
 elementalType type;
 Attributes stats;
 public:
-void takeDamage(int damage);
-bool isAlive();
+virtual void takeDamage(int damage); //done
+bool isAlive(); //done
 Attributes getAttributes();
 elementalType getElementalType();
-string getName();
-string getTeam();
-void setName(string name);
-void setTeam(string team);
+string getName(); //done
+string getTeam(); //done
+void setName(string name); //done
+void setTeam(string team); //done
 void modifyEnergy (int energy);
-void attack(CharacterClass &target);
-void defend();
-void heal();
-void rest();
+virtual void attack(CharacterClass &target); //done
+virtual void defend();
+virtual void heal();
+virtual void rest();
 };
 
 #endif
