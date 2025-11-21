@@ -6,26 +6,30 @@
 
 using namespace std;
 
-class CharacterClass{
-private:
-string name;
-string team;
-elementalType type;
-Attributes stats;
-public:
-virtual void takeDamage(int damage); //done
-bool isAlive(); //done
-Attributes getAttributes();
-elementalType getElementalType();
-string getName(); //done
-string getTeam(); //done
-void setName(string name); //done
-void setTeam(string team); //done
-void modifyEnergy (int energy);
-virtual void attack(CharacterClass &target); //done
-virtual void defend();
-virtual void heal();
-virtual void rest();
+class Character{
+    private:
+        string name;
+        string team;
+        elementalType type;
+        Attributes stats;
+
+        double calculatePower(double baseValue);
+
+    public:
+        void takeDamage(int damage);
+        bool isAlive();
+        Attributes getAttributes();
+        elementalType getElementalType();
+        string getName();
+        string getTeam();
+        void setName(string name);
+        void setTeam(string team);
+        void modifyEnergy (int energy);
+        void attack(Character &target, int damage);
+        void specialAttack(Character &target, int baseDamage, int energyCost);
+        void defend(int baseDefense);
+        void heal(int baseHeal);
+        void rest(int baseEnergyGain);
 };
 
 #endif
