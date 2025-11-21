@@ -3,11 +3,24 @@
 
 #include <string>
 #include <iostream>
+#include "../Element.h"
 
 using namespace std;
 
+struct Attributes {
+    int health;
+    int maxHealth;
+    int defence;
+    int damage;
+    int speed;
+    int energy;
+    int maxEnergy;
+};
+
+typedef Element elementalType;
+
 class Character{
-    private:
+    protected:
         string name;
         string team;
         elementalType type;
@@ -20,6 +33,7 @@ class Character{
         bool isAlive();
         Attributes getAttributes();
         elementalType getElementalType();
+        void setElementalType(elementalType t) { type = t; } // Added setter
         string getName();
         string getTeam();
         void setName(string name);

@@ -68,7 +68,7 @@ void Character::specialAttack(Character &target, int baseDamage, int energyCost)
 
 void Character::defend(int baseDefense) {
    double power = calculatePower(baseDefense);
-   stats.defense = static_cast<int>(power);
+   stats.defence = static_cast<int>(power);
 }
 
 void Character::heal(int baseHeal) {
