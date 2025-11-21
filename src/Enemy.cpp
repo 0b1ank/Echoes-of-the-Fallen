@@ -44,13 +44,13 @@ Enemy::Enemy(string combatClass, int level) {
     // Apply Level Multiplier
     double multiplier = 1.0 + (level - 1) * 0.5; 
 
-    stats.maxHealth = static_cast<int>(baseHealth * multiplier);
-    stats.health = stats.maxHealth;
-    stats.defence = static_cast<int>(baseDefense * multiplier);
-    stats.damage = static_cast<int>(baseDamage * multiplier);
-    stats.speed = static_cast<int>(baseSpeed * multiplier);
-    stats.maxEnergy = static_cast<int>(baseEnergy * multiplier);
-    stats.energy = stats.maxEnergy;
+    stats.setMaxHealth(static_cast<int>(baseHealth * multiplier));
+    stats.setHealth(stats.getMaxHealth());
+    stats.setDefense(static_cast<int>(baseDefense * multiplier));
+    stats.setDamage(static_cast<int>(baseDamage * multiplier));
+    stats.setSpeed(static_cast<int>(baseSpeed * multiplier));
+    stats.setMaxEnergy(static_cast<int>(baseEnergy * multiplier));
+    stats.setEnergy(stats.getMaxEnergy());
 
     this->name = rankName + " (" + combatClass + ")";
 }
@@ -75,11 +75,11 @@ Boss::Boss() : Enemy("Boss", 10) {
     this->combatClass = "Boss";
 
     // High Stats
-    stats.maxHealth = 1000;
-    stats.health = 1000;
-    stats.defence = 50;
-    stats.damage = 60;
-    stats.speed = 20;
-    stats.maxEnergy = 500;
-    stats.energy = 500;
+    stats.setMaxHealth(1000);
+    stats.setHealth(1000);
+    stats.setDefense(50);
+    stats.setDamage(60);
+    stats.setSpeed(20);
+    stats.setMaxEnergy(500);
+    stats.setEnergy(500);
 }
