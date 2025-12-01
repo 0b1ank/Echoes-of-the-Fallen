@@ -1,4 +1,4 @@
-#include "../header/attribute.hpp"
+#include "../header/Attribute.hpp"
 #include <iostream>
 
 Attribute::Attribute()
