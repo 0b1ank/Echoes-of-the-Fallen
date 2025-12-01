@@ -5,7 +5,7 @@
 #include "Attribute.hpp"
 #include "Element.hpp"
 
-class AttackData; // forward declaration
+class AttackData;
 
 class Character {
 protected:
@@ -15,20 +15,20 @@ protected:
 
 public:
     Character() = default;
-    Character(const std::string& name, const Element& element, const Attribute& stats);
+    Character(const std::string& name, const Element& element, const Attribute& attributes);
 
     std::string getName() const;
     Element getElement() const;
-    Attribute& getAttributes();  // return reference so BattleSystem can modify
+    Attribute& getAttributes();
 
     bool isAlive() const;
 
     virtual void takeDamage(int amount);
-    
+
     virtual AttackData attack();
     virtual AttackData specialAttack();
 
-    virtual void defend();  
+    virtual void defend();
     virtual void heal();
     virtual void rest();
 
