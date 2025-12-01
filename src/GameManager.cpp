@@ -1,5 +1,5 @@
 #include <iostream>
-#include <string>s
+#include <string>
 
 #include "GameManager.h"
 
@@ -104,4 +104,44 @@ void GameManager::selectElement() {
     cout << "4 - Air" << endl;
     cout << "5 - Light" << endl;
     cout << "6 - Dark" << endl;
+    cout << "Enter choice (1-6): ";
+
+    int choice;
+    cin >> choice;
+    cin.ignore();
+
+    Element playerElement;
+
+    switch(choice) {
+        case 1:
+            playerElement.setFire();
+            break;
+        case 2:
+            playerElement.setWater();
+            break;
+        case 3:
+            playerElement.setEarth();
+            break;
+        case 4:
+            playerElement.setAir();
+            break;
+        case 5:
+            playerElement.setLight();
+            break;
+        case 6:
+            playerElement.setDark();
+            break;
+        default:
+            cout << "Invalid choice. Defaulting to Fire element." << endl;
+            playerElement.setFire();
+            break;
+    }
+
+    player->setElement(playerElement);
+
+    cout << endl;
+    cout << "You have chosen the " << playerElement.getType() << " element!" << endl;
+    cout << "Strong against " << playerElement.getStrength() << endl;
+    cout << "Weak against " << playerElement.getWeakness() << endl;
+    cout << endl;
 }
