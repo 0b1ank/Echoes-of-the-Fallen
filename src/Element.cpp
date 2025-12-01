@@ -1,4 +1,4 @@
-#include "Element.h"
+#include "../header/Element.hpp"
 #include <iostream>
 #include <algorithm>
 #include <cctype>
@@ -8,29 +8,17 @@ using std::endl;
 using std::cin;
 using std::transform;
 
-string Element::getType() const {
-    return type;
-}
+string Element::getType() const { return type; }
 
-string Element::getWeakness() const {
-    return weakness;
-}
+string Element::getWeakness() const { return weakness; }
 
-string Element::getStrength() const {
-    return strength;
-}
+string Element::getStrength() const { return strength; }
 
-void Element::setType(string t) {
-    type = t;
-}
+void Element::setType(string t) { type = t; }
 
-void Element::setWeakness(string w) {
-    weakness = w;
-}
+void Element::setWeakness(string w) { weakness = w; }
 
-void Element::setStrength(string s) {
-    strength = s;
-}
+void Element::setStrength(string s) { strength = s; }
 
 int displayElementMenu() {
     cout << endl;
