@@ -50,22 +50,22 @@ void GameManager::nextBattle() {
     // Story Text
     switch(currentLevel) {
         case 1:
-            std::cout << "\n[Level 1] You enter the outskirts of the corrupted forest. A weak goblin blocks your path." << std::endl;
+            std::cout << "\nYou enter the outskirts of the corrupted forest. A weak goblin blocks your path." << std::endl;
             break;
         case 2:
-            std::cout << "\n[Level 2] Deeper into the woods, you find a goblin camp. The enemies are stronger here." << std::endl;
+            std::cout << "\nDeeper into the woods, you find a goblin camp. The enemies are stronger here." << std::endl;
             break;
         case 3:
-            std::cout << "\n[Level 3] You have cleared the camp, but the leader awaits. Prepare yourself." << std::endl;
+            std::cout << "\nYou have cleared the camp, but the leader awaits. Prepare yourself." << std::endl;
             break;
         case 4:
-            std::cout << "\n[Level 4] Leaving the forest, you enter the ruins. Ancient guardians stir." << std::endl;
+            std::cout << "\nLeaving the forest, you enter the ruins. Ancient guardians stir." << std::endl;
             break;
         case 5:
-            std::cout << "\n[Level 5] You are close to the source of the corruption. One last guard stands in your way." << std::endl;
+            std::cout << "\nYou are close to the source of the corruption. One last guard stands in your way." << std::endl;
             break;
         case 6:
-            std::cout << "\n[BOSS BATTLE] You have reached the heart of the corruption. The Fallen One rises to meet you!" << std::endl;
+            std::cout << "\nYou have reached the heart of the corruption. The Fallen One rises to meet you!" << std::endl;
             break;
     }
 
