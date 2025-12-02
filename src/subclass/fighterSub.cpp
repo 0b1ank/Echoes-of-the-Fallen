@@ -1,7 +1,7 @@
-#include "fighterSub.hpp"
+#include "../../header/fighter/fighterSub.hpp"
 #include <random>
 #include <ctime>
-#include "characterClasses.hpp"
+#include "../../header/Character.hpp"
 using namespace std;
 
 FighterSub::FighterSub(){
@@ -23,6 +23,6 @@ rollForResilience();
 if (resilience){
    damage = damage / 2;
 }
-  CharacterClass::takeDamage(damage);
+   Character::takeDamage(damage);
   resilience = false;
 }

@@ -1,7 +1,7 @@
 #ifndef BATTLESYSTEM_HPP
 #define BATTLESYSTEM_HPP
 
-#include "characterClasses.hpp"
+#include "Character.hpp"
 #include <iostream>
 
 class BattleSystem {

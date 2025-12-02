@@ -100,3 +100,26 @@ void Element::setElement(string elementType) {
         strength = "No Element";
     }
 }
+
+Element::Element() {
+    type = "No Element";
+    weakness = "No Element";
+    strength = "No Element";
+}
+
+Element::Element(const string& type, const string& weakness, const string& strength)
+    : type(type), weakness(weakness), strength(strength) {}
+
+void Element::setFire() { setElement("Fire"); }
+void Element::setWater() { setElement("Water"); }
+void Element::setEarth() { setElement("Earth"); }
+void Element::setAir() { setElement("Air"); }
+void Element::setLight() { setElement("Light"); }
+void Element::setDark() { setElement("Dark"); }
+
+bool Element::isFire() const { return type == "Fire"; }
+bool Element::isWater() const { return type == "Water"; }
+bool Element::isEarth() const { return type == "Earth"; }
+bool Element::isAir() const { return type == "Air"; }
+bool Element::isLight() const { return type == "Light"; }
+bool Element::isDark() const { return type == "Dark"; }

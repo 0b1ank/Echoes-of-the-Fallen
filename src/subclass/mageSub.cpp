@@ -1,7 +1,8 @@
-#include "mageSub.hpp"
+#include "../../header/mage/mageSub.hpp"
+#include "../../header/AttackData.hpp"
 #include <random>
 #include <ctime>
-#include "characterClasses.hpp"
+#include "../../header/Character.hpp"
 using namespace std;
 
 MageSub::MageSub(){
@@ -18,18 +19,12 @@ void MageSub::rollForSiphon(){
   }
 }
 
-void MageSub::attack(CharacterClass &target){
+AttackData MageSub::attack(){
   rollForSiphon();
+  AttackData data = Character::attack();
   if (Siphon){
-    CharacterClass::attack(target);
-    int siphonAmount = (stats.attack - target.stats.defense)/2;
-    if (siphonAmount < 0){
-      siphonAmount = 0;
-    }
-    stats.health += siphonAmount;
-  }
-  else{
-    CharacterClass::attack(target);
+    data.isSiphon = true;
   }
   Siphon = false;
+  return data;
 }

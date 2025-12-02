@@ -3,7 +3,7 @@
 #include <ctime>
 
 Enemy* EnemyFactory::generateEnemy(int currentStage) {
-    if (currentStage == 10) {
+    if (currentStage == 6) {
         Boss* boss = new Boss();
         assignElement(boss);
         return boss;
@@ -20,7 +20,7 @@ Enemy* EnemyFactory::generateEnemy(int currentStage) {
 
 void EnemyFactory::assignElement(Enemy* enemy) {
     int r = rand() % 3;
-    elementalType newType;
+    Element newType;
     
     if (r == 0) {
         newType.setFire();
@@ -30,5 +30,5 @@ void EnemyFactory::assignElement(Enemy* enemy) {
         newType.setEarth();
     }
     
-    enemy->setElementalType(newType);
+    enemy->setElement(newType);
 }

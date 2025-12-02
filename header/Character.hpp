@@ -20,6 +20,7 @@ public:
     std::string getName() const;
     Element getElement() const;
     Attribute& getAttributes();
+    void setElement(Element e);
 
     bool isAlive() const;
 

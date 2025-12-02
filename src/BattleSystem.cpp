@@ -1,4 +1,5 @@
-#include "battleSystem.hpp"
+#include "../header/BattleSystem.hpp"
+#include "../header/AttackData.hpp"
 #include <iostream>
 #include <limits>
 
@@ -10,11 +11,12 @@ BattleSystem::BattleSystem(Character* p, Character* e) {
 }
 
 void BattleSystem::attackMenu() {
-    int choice;
-    bool validInput = false;
-    
-    while (!validInput) {
+    while (player->isAlive() && enemy->isAlive()) {
+        int choice;
+        bool validInput = false;
+
         cout << "\n=== ATTACK MENU ===" << endl;
+        cout << "Player HP: " << player->getAttributes().getHealth() << " | Enemy HP: " << enemy->getAttributes().getHealth() << endl;
         cout << "1 - Neutral Attack" << endl;
         cout << "2 - Special Attack" << endl;
         cout << "Choose your attack: ";
@@ -29,21 +31,51 @@ void BattleSystem::attackMenu() {
             continue;
         }
         
+        validInput = false;
         if (choice == 1) {
             cout << player->getName() << " performs a Neutral Attack!" << endl;
-            player->attack(*enemy, 20);
+            AttackData data = player->attack();
+            double multiplier = data.element.getDamageMultiplier(enemy->getElement());
+            int finalDamage = static_cast<int>(data.damage * multiplier);
+            enemy->takeDamage(finalDamage);
+            cout << "Dealt " << finalDamage << " damage to " << enemy->getName() << "!" << endl;
+            
+            if (data.isSiphon) {
+                int healAmount = finalDamage / 2;
+                player->getAttributes().setHealth(player->getAttributes().getHealth() + healAmount);
+                cout << player->getName() << " siphoned " << healAmount << " health!" << endl;
+            }
             validInput = true;
             
         } else if (choice == 2) {
-            // Special attack - using placeholder values
             cout << player->getName() << " performs a Special Attack!" << endl;
-            player->specialAttack(*enemy, 30, 20);
+            AttackData data = player->specialAttack();
+            double multiplier = data.element.getDamageMultiplier(enemy->getElement());
+            int finalDamage = static_cast<int>(data.damage * multiplier);
+            enemy->takeDamage(finalDamage);
+            cout << "Dealt " << finalDamage << " damage to " << enemy->getName() << "!" << endl;
             validInput = true;
             
         } else {
             cout << "Invalid choice! Please enter 1 or 2." << endl;
         }
+
+        if (validInput) {
+            // Enemy Turn
+            if (enemy->isAlive()) {
+                cout << "\n" << enemy->getName() << " attacks!" << endl;
+                AttackData enemyData = enemy->attack();
+                double enemyMultiplier = enemyData.element.getDamageMultiplier(player->getElement());
+                int enemyDamage = static_cast<int>(enemyData.damage * enemyMultiplier);
+                player->takeDamage(enemyDamage);
+                cout << enemy->getName() << " dealt " << enemyDamage << " damage to you!" << endl;
+            }
+        }
     }
     
-    cout << enemy->getName() << " took damage!" << endl;
+    if (!player->isAlive()) {
+        cout << "You have been defeated!" << endl;
+    } else {
+        cout << "You defeated " << enemy->getName() << "!" << endl;
+    }
 }
