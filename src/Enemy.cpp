@@ -1,46 +1,33 @@
 #include "../header/Enemy.hpp"
 
-Enemy::Enemy(string combatClass, int level) {
-    this->combatClass = combatClass;
-
+Enemy::Enemy(int level) {
     // Rank Logic
     if (level == 1) {
         rankName = "Goblin Minion";
         skillPointReward = 1;
+        combatClass = "Goblin Minion";
     } else if (level == 2) {
         rankName = "Goblin General";
         skillPointReward = 2;
+        combatClass = "Goblin General";
     } else if (level == 3) {
         rankName = "Goblin Chief";
         skillPointReward = 3;
+        combatClass = "Goblin Chief";
     } else {
         rankName = "Goblin";
         skillPointReward = 1;
+        combatClass = "Goblin";
     }
 
-    // Stats Logic
+    // Base Stats for Goblins
     int baseHealth = 50;
     int baseDamage = 10;
     int baseDefense = 5;
     int baseSpeed = 5;
     int baseEnergy = 50;
 
-    if (combatClass == "Knight") {
-        baseHealth += 30;
-        baseDefense += 10;
-        baseSpeed -= 2;
-    } else if (combatClass == "Ranger") {
-        baseSpeed += 10;
-        baseDamage += 5;
-        baseHealth -= 10;
-    } else if (combatClass == "Sorcerer") {
-        baseEnergy += 50;
-        baseDamage += 10;
-        baseHealth -= 15;
-        baseDefense -= 2;
-    }
 
-    // Apply Level Multiplier
     double multiplier = 1.0 + (level - 1) * 0.5; 
 
     stats.setMaxHealth(static_cast<int>(baseHealth * multiplier));
@@ -51,7 +38,7 @@ Enemy::Enemy(string combatClass, int level) {
     stats.setMaxEnergy(static_cast<int>(baseEnergy * multiplier));
     stats.setEnergy(stats.getMaxEnergy());
 
-    this->name = rankName + " (" + combatClass + ")";
+    this->name = rankName;
 }
 
 int Enemy::getRewardPoints() {
@@ -67,7 +54,7 @@ string Enemy::getRankName() const {
 }
 
 // Boss Implementation
-Boss::Boss() : Enemy("Boss", 10) { 
+Boss::Boss() : Enemy(10) { 
     this->name = "The Fallen One";
     this->rankName = "Boss";
     this->skillPointReward = 10;

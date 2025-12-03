@@ -10,7 +10,7 @@ protected:
     int skillPointReward;
 
 public:
-    Enemy(string combatClass, int level);
+    Enemy(int level);
     int getRewardPoints();
     string getCombatClass() const;
     string getRankName() const;
