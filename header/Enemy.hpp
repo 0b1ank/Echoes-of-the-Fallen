@@ -1,7 +1,7 @@
 #ifndef ENEMY_HPP
 #define ENEMY_HPP
 
-#include "characterClasses.hpp"
+#include "Character.hpp"
 
 class Enemy : public Character {
 protected:

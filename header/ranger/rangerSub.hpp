@@ -1,9 +1,9 @@
 #ifndef RANGER_SUB
 #define RANGER_SUB
 
-#include "characterClasses.hpp"
+#include "../Character.hpp"
 
-class RangerSub : public CharacterClass {
+class RangerSub : public Character {
 private:
 bool Bullseye = false;
 public:
@@ -11,7 +11,7 @@ public:
 RangerSub();
 
 void rollForBullseye();
-void attack(CharacterClass &target) override;
+AttackData attack() override;
 
 };
 

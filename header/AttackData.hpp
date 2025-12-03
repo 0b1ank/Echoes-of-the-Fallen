@@ -7,6 +7,8 @@
 struct AttackData {
     int damage = 0;
     Element element;
+    bool isSiphon = false;
+    bool isBullseye = false;
 };
 
 #endif

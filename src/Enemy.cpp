@@ -2,7 +2,6 @@
 
 Enemy::Enemy(string combatClass, int level) {
     this->combatClass = combatClass;
-    this->team = "Enemy";
 
     // Rank Logic
     if (level == 1) {

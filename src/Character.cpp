@@ -12,6 +12,10 @@ Element Character::getElement() const {
     return element;
 }
 
+void Character::setElement(Element e) {
+    element = e;
+}
+
 Attribute& Character::getAttributes() {
     return stats;
 }

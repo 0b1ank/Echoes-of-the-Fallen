@@ -1,0 +1,30 @@
+#ifndef GAME_MANAGER_HPP
+#define GAME_MANAGER_HPP
+
+#include "Player.hpp"
+#include "EnemyFactory.hpp"
+#include "BattleSystem.hpp"
+#include "RewardSystem.hpp"
+#include "PlayerCreation.hpp"
+
+class GameManager
+{
+private:
+    Player* player;
+    EnemyFactory* enemyFactory;
+    BattleSystem* battleSystem;
+    RewardSystem* rewardSystem;
+    PlayerCreation* playerCreation;
+    int currentLevel;
+
+public:
+    GameManager();
+    ~GameManager();
+
+    void startGame();
+    void nextBattle();
+    void gameOver();
+    void endGame();
+};
+
+#endif
