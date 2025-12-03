@@ -9,23 +9,25 @@ Enemy* EnemyFactory::generateEnemy(int currentStage) {
         return boss;
     }
 
-    string classes[] = {"Ranger", "Knight", "Sorcerer"};
-    string cls = classes[rand() % 3];
     int level = (rand() % 3) + 1;
 
-    Enemy* enemy = new Enemy(cls, level);
+    Enemy* enemy = new Enemy(level);
     assignElement(enemy);
     return enemy;
 }
 
 void EnemyFactory::assignElement(Enemy* enemy) {
-    int r = rand() % 3;
+    int r = rand() % 6;
     Element newType;
     
     if (r == 0) {
         newType.setFire();
     } else if (r == 1) {
         newType.setWater();
+    } else if (r == 2) {
+        newType.setAir();
+    }else if (r == 3) {
+        newType.setEarth();
     } else {
         newType.setEarth();
     }
