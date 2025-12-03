@@ -1,7 +1,8 @@
 #ifndef BATTLESYSTEM_HPP
 #define BATTLESYSTEM_HPP
 
-#include "characterClasses.hpp"
+#include "Character.hpp"
+#include "AttackData.hpp"
 #include <iostream>
 
 class BattleSystem {
@@ -11,7 +12,17 @@ private:
 
 public:
     BattleSystem(Character* p, Character* e);
+
+    void startBattle();
+    void battleLoop();
+
+    void playerTurn();
+    void enemyTurn();
+
+    int calculateDamage(const AttackData& attack, const Element& defenderElement);
+
     void attackMenu();
+    void printStatus();
 };
 
 #endif
