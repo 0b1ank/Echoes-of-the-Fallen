@@ -1,20 +1,16 @@
 #ifndef GAME_MANAGER_HPP
 #define GAME_MANAGER_HPP
 
-#include "Player.hpp"
+#include "Character.hpp"
 #include "EnemyFactory.hpp"
 #include "BattleSystem.hpp"
-#include "RewardSystem.hpp"
-#include "PlayerCreation.hpp"
 
 class GameManager
 {
 private:
-    Player* player;
+    Character* player;
     EnemyFactory* enemyFactory;
     BattleSystem* battleSystem;
-    RewardSystem* rewardSystem;
-    PlayerCreation* playerCreation;
     int currentLevel;
 
 public:
@@ -25,6 +21,12 @@ public:
     void nextBattle();
     void gameOver();
     void endGame();
+    
+    // Getter methods for testing
+    int getCurrentLevel() const;
+    Character* getPlayer() const;
+    EnemyFactory* getEnemyFactory() const;
+    BattleSystem* getBattleSystem() const;
 };
 
 #endif
