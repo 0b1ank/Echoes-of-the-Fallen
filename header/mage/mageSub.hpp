@@ -1,9 +1,9 @@
 #ifndef MAGE_SUB
 #define MAGE_SUB
 
-#include "../Character.hpp"
+#include "playerClass.hpp"
 
-class MageSub : public Character {
+class MageSub : public Player {
 private:
 bool Siphon = false;
 public:
@@ -11,7 +11,7 @@ public:
 MageSub();
 
 void rollForSiphon();
-AttackData attack() override;
+void attack(Character &target, int damage) override;
 
 };
 
