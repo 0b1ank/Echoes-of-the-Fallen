@@ -2,10 +2,8 @@
 #include <iostream>
 
 GameManager::GameManager() {
-    player = new Player();
+    player = new Character();
     enemyFactory = new EnemyFactory();
-    rewardSystem = new RewardSystem();
-    playerCreation = new PlayerCreation();
     currentLevel = 1;
     battleSystem = nullptr;
 }
@@ -13,8 +11,6 @@ GameManager::GameManager() {
 GameManager::~GameManager() {
     delete player;
     delete enemyFactory;
-    delete rewardSystem;
-    delete playerCreation;
     if (battleSystem) {
         delete battleSystem;
     }
@@ -28,10 +24,6 @@ void GameManager::startGame() {
     std::cout << "their echoes twisting into mortal races. Now, centuries later," << std::endl;
     std::cout << "fragments of those echoes reawaken within new heroes: the Swordsman, Archer, and Mage." << std::endl;
     std::cout << "\nYou are one of these heroes. Your journey begins now." << std::endl;
-
-    playerCreation->selectClass(*player);
-    playerCreation->selectElement(*player);
-    playerCreation->setName(*player);
 
     nextBattle();
 }
@@ -82,7 +74,6 @@ void GameManager::nextBattle() {
 
     if (player->isAlive()) {
         std::cout << "Enemy Defeated!" << std::endl;
-        rewardSystem->awardEchoes(*player);
         currentLevel++;
         
         std::cout << "Press Enter to continue to the next battle...";
@@ -109,7 +100,7 @@ void GameManager::gameOver() {
         
         // Reset Player
         delete player;
-        player = new Player();
+        player = new Character();
         
         // Reset Level
         currentLevel = 1;
@@ -136,10 +127,26 @@ void GameManager::endGame() {
         std::cout << "Restarting game..." << std::endl;
         
         delete player;
-        player = new Player();
+        player = new Character();
         currentLevel = 1;
         startGame();
     } else {
         std::cout << "Thanks for playing!" << std::endl;
     }
+}
+
+int GameManager::getCurrentLevel() const {
+    return currentLevel;
+}
+
+Character* GameManager::getPlayer() const {
+    return player;
+}
+
+EnemyFactory* GameManager::getEnemyFactory() const {
+    return enemyFactory;
+}
+
+BattleSystem* GameManager::getBattleSystem() const {
+    return battleSystem;
 }
