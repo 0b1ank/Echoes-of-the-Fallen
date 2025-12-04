@@ -1,7 +1,8 @@
-#include "../../header/fighter/fighterSub.hpp"
+#include "fighterSub.hpp"
 #include <random>
 #include <ctime>
-#include "../../header/Character.hpp"
+#include "playerClass.hpp"
+#include "characterClasses.hpp"
 using namespace std;
 
 FighterSub::FighterSub(){
@@ -21,8 +22,9 @@ void FighterSub::rollForResilience(){
 void FighterSub::takeDamage(int damage){
 rollForResilience();
 if (resilience){
+   cout << getName() << " resists the attack and takes half damage!" << endl;
    damage = damage / 2;
 }
-   Character::takeDamage(damage);
+  Character::takeDamage(damage);
   resilience = false;
 }

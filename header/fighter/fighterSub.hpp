@@ -1,9 +1,9 @@
 #ifndef FIGHTER_SUB
 #define FIGHTER_SUB
 
-#include "../Character.hpp"
+#include "playerClass.hpp"
 
-class FighterSub : public Character {
+class FighterSub : public Player {
 private:
 bool resilience = false;
 public:
@@ -11,6 +11,7 @@ public:
 FighterSub();
 
 void rollForResilience();
+bool hasResilience();
 void takeDamage(int damage) override;
 
 };
