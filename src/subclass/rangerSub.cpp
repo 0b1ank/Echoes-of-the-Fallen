@@ -1,8 +1,7 @@
-#include "../../header/ranger/rangerSub.hpp"
-#include "../../header/AttackData.hpp"
+#include "rangerSub.hpp"
 #include <random>
 #include <ctime>
-#include "../../header/Character.hpp"
+#include "playerClass.hpp"
 using namespace std;
 
 RangerSub::RangerSub(){
@@ -19,14 +18,14 @@ void RangerSub::rollForBullseye(){
   }
 }
 
-AttackData RangerSub::attack(){
+void RangerSub::attack(Character &target, int damage){
   rollForBullseye();
-  AttackData data = Character::attack();
   if (Bullseye){
-    data.damage *= 2;
-    data.isBullseye = true;
+    cout << getName() << " lands a Bullseye and deals double damage!" << endl;
+    Character::attack(target, damage * 2);
+  }
+  else{
+    Character::attack(target, damage);
   }
   Bullseye = false;
-  return data;
 }
-
