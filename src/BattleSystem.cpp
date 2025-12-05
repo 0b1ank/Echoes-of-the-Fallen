@@ -14,6 +14,7 @@ BattleSystem::BattleSystem(Character* p, Character* e) {
 void BattleSystem::startBattle() {
     cout << "\n==============================================\n";
     cout << "A " << enemy->getName() << " appears!\n";
+    cout << "Element: " << enemy->getElement().getType() << "\n";
     cout << "==============================================\n";
     battleLoop();
 }
@@ -53,9 +54,9 @@ void BattleSystem::playerTurn() {
     cout << "\n--- PLAYER TURN " << turnCount << " ---\n";
     cout << "Choose an action:\n";
     cout << "1 - Attack\n";
-    cout << "2 - Defend\n";
-    cout << "3 - Heal\n";
-    cout << "4 - Rest\n";
+    cout << "2 - Defend (Costs 8 energy)\n";
+    cout << "3 - Heal (Costs 10 energy)\n";
+    cout << "4 - Rest (Recover 30 energy)\n";
     cout << "> ";
 
     int choice;
@@ -66,29 +67,44 @@ void BattleSystem::playerTurn() {
             attackMenu();
             break;
 
-        case 2:
+        case 2: {
+            // FIXED: Check if enough energy
+            if (player->getAttributes().getEnergy() < 8) {
+                cout << "\n❌ Not enough energy to defend! (Need 8, have " 
+                     << player->getAttributes().getEnergy() << ")\n";
+                cout << "You lose your turn...\n";
+                break;
+            }
             player->defend();
-            cout << "\nYou raise your guard, increasing defense!\n";
+            cout << "\n🛡️ You raise your guard, defense increased!\n";
             break;
+        }
 
         case 3: {
-            // FIXED: Calculate heal amount before healing
+            // FIXED: Check if enough energy
+            if (player->getAttributes().getEnergy() < 10) {
+                cout << "\n❌ Not enough energy to heal! (Need 10, have " 
+                     << player->getAttributes().getEnergy() << ")\n";
+                cout << "You lose your turn...\n";
+                break;
+            }
+            
             int currentEnergy = player->getAttributes().getEnergy();
             int maxEnergy = player->getAttributes().getMaxEnergy();
-            int healAmount = (15 * currentEnergy) / maxEnergy;
+            int healAmount = (25 * currentEnergy) / maxEnergy;
             
             player->heal();
-            cout << "\nYou healed yourself for " << healAmount << " HP!\n";
+            cout << "\n💚 You healed yourself for " << healAmount << " HP!\n";
             break;
         }
 
         case 4:
             player->rest();
-            cout << "\nYou rest and regain 20 energy.\n";
+            cout << "\n⚡ You rest and regain 30 energy!\n";
             break;
 
         default:
-            cout << "Invalid choice. You hesitate and lose your turn.\n";
+            cout << "❌ Invalid choice. You hesitate and lose your turn.\n";
             break;
     }
 }
@@ -100,27 +116,35 @@ void BattleSystem::enemyTurn() {
     int max = enemy->getAttributes().getMaxHealth();
     AttackData atk;
 
-    if (hp < max * 0.3) {
+    // Enemy heals if low HP and has energy
+    if (hp < max * 0.3 && enemy->getAttributes().getEnergy() >= 10) {
         if (rand() % 2 == 0) {
             enemy->heal();
             cout << enemy->getName() << " heals itself.\n";
+            
+            cout << "\nPress Enter to continue...";
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            cin.get();
             return;
         }
     }
 
-    int choice = rand() % 100;
-    if (choice < 70) {
+    // Enemy chooses attack based on energy
+    int currentEnergy = enemy->getAttributes().getEnergy();
+    
+    if (currentEnergy >= 15 && rand() % 100 < 40) {
+        // 40% chance to use special if enough energy
+        atk = enemy->specialAttack();
+        cout << "💥 " << enemy->getName() << " performs a SPECIAL ATTACK!\n";
+    } else {
         atk = enemy->attack();
         cout << enemy->getName() << " performs a normal attack!\n";
-    } else {
-        atk = enemy->specialAttack();
-        cout << enemy->getName() << " performs a SPECIAL ATTACK!\n";
     }
 
     int dmg = calculateDamage(atk, player->getElement());
     player->takeDamage(dmg);
 
-    cout << enemy->getName() << " deals " << dmg << " damage!\n";
+    cout << "You take " << dmg << " damage!\n";
 
     cout << "\nPress Enter to continue...";
     cin.ignore(numeric_limits<streamsize>::max(), '\n');
@@ -132,9 +156,9 @@ int BattleSystem::calculateDamage(const AttackData& atk, const Element& defender
     int baseDamage = static_cast<int>(atk.damage * multiplier);
     
     if (multiplier > 1.0) {
-        cout << "It's super effective! (x" << multiplier << ")\n";
+        cout << "🔥 It's SUPER EFFECTIVE! (x" << multiplier << " damage)\n";
     } else if (multiplier < 1.0) {
-        cout << "It's not very effective... (x" << multiplier << ")\n";
+        cout << "🛡️ It's not very effective... (x" << multiplier << " damage)\n";
     }
     
     return baseDamage;
@@ -146,38 +170,59 @@ void BattleSystem::attackMenu() {
 
     while (!valid) {
         cout << "\n=== ATTACK MENU ===\n";
-        cout << "1 - Neutral Attack (Low energy cost)\n";
-        cout << "2 - Special Attack (High energy cost, scales with energy)\n";
+        cout << "Your element: " << player->getElement().getType() << "\n";
+        cout << "Enemy element: " << enemy->getElement().getType() << "\n";
+        cout << "1 - Neutral Attack (Costs 3 energy, deals " << player->getAttributes().getDamage() << " damage)\n";
+        
+        int specialDmg = player->getAttributes().getDamage() * 2;
+        cout << "2 - Special Attack (Costs 15 energy, deals up to " << specialDmg << " damage)\n";
         cout << "> ";
         cin >> choice;
 
         if (cin.fail()) {
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
-            cout << "Invalid input! Enter 1 or 2.\n";
+            cout << "❌ Invalid input! Enter 1 or 2.\n";
             continue;
         }
 
         AttackData atk;
+        
         if (choice == 1) {
-            cout << player->getName() << " performs a Neutral Attack!\n";
+            // FIXED: Check energy for neutral attack
+            if (player->getAttributes().getEnergy() < 3) {
+                cout << "\n❌ Not enough energy for neutral attack! (Need 3, have " 
+                     << player->getAttributes().getEnergy() << ")\n";
+                cout << "Use Rest to recover energy!\n";
+                continue;
+            }
+            
+            cout << "\n⚔️ " << player->getName() << " performs a Neutral Attack!\n";
             atk = player->attack();
             valid = true;
 
         } else if (choice == 2) {
-            cout << player->getName() << " performs a Special Attack!\n";
+            // FIXED: Check energy for special attack
+            if (player->getAttributes().getEnergy() < 15) {
+                cout << "\n❌ Not enough energy for special attack! (Need 15, have " 
+                     << player->getAttributes().getEnergy() << ")\n";
+                cout << "Use Rest to recover energy or use Neutral Attack!\n";
+                continue;
+            }
+            
+            cout << "\n💥 " << player->getName() << " performs a Special Attack!\n";
             atk = player->specialAttack();
             valid = true;
 
         } else {
-            cout << "Invalid choice! Enter 1 or 2.\n";
+            cout << "❌ Invalid choice! Enter 1 or 2.\n";
             continue;
         }
 
         int dmg = calculateDamage(atk, enemy->getElement());
         enemy->takeDamage(dmg);
 
-        cout << "You dealt " << dmg << " damage!\n";
+        cout << "💢 You dealt " << dmg << " damage!\n";
 
         if (atk.isSiphon) {
             int healAmount = dmg / 2;
@@ -185,23 +230,26 @@ void BattleSystem::attackMenu() {
             int maxHealth = player->getAttributes().getMaxHealth();
             int newHealth = std::min(currentHealth + healAmount, maxHealth);
             player->getAttributes().setHealth(newHealth);
-            cout << "✨ You siphoned " << healAmount << " health!\n";
+            cout << "✨ Siphon: You absorbed " << healAmount << " health!\n";
         }
         
         if (atk.isBullseye) {
-            cout << "🎯 Critical Hit!\n";
+            cout << "🎯 Bullseye: Critical Hit!\n";
         }
     }
 }
 
 void BattleSystem::printStatus() {
-    std::cout << "------------------------------------------\n";
-    std::cout << player->getName() << " (HP: " << player->getAttributes().getHealth() << "/" << player->getAttributes().getMaxHealth() 
-              << " | Energy: " << player->getAttributes().getEnergy() << "/" << player->getAttributes().getMaxEnergy() << ")\n";
-    std::cout << enemy->getName() << " (HP: " << enemy->getAttributes().getHealth() << "/" << enemy->getAttributes().getMaxHealth() << ")\n";
-    std::cout << "------------------------------------------\n";
-}
-
-int BattleSystem::getTurnCount() const {
-    return turnCount;
+    cout << "\n========================================\n";
+    cout << "⚔️  " << player->getName() << " (You)\n";
+    cout << "   HP: " << player->getAttributes().getHealth() << "/" << player->getAttributes().getMaxHealth();
+    cout << " | Energy: " << player->getAttributes().getEnergy() << "/" << player->getAttributes().getMaxEnergy() << "\n";
+    cout << "   Element: " << player->getElement().getType();
+    cout << " | Damage: " << player->getAttributes().getDamage() << "\n";
+    cout << "----------------------------------------\n";
+    cout << "👾 " << enemy->getName() << " (Enemy)\n";
+    cout << "   HP: " << enemy->getAttributes().getHealth() << "/" << enemy->getAttributes().getMaxHealth();
+    cout << " | Energy: " << enemy->getAttributes().getEnergy() << "/" << enemy->getAttributes().getMaxEnergy() << "\n";
+    cout << "   Element: " << enemy->getElement().getType() << "\n";
+    cout << "========================================\n";
 }
