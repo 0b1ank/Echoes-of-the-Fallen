@@ -31,16 +31,17 @@ Enemy::Enemy(int level)
     this->name = rankName;
 }
 
-void Enemy::initStats(int level) {
+void Enemy::initStats(int level)
+{
     // FIXED: Slightly reduced base stats for balance
-    int baseHealth = 60;      // Was 50
-    int baseDamage = 12;      // Was 10
-    int baseDefense = 3;      // Was 5 (reduced defense)
+    int baseHealth = 60; // Was 50
+    int baseDamage = 12; // Was 10
+    int baseDefense = 3; // Was 5 (reduced defense)
     int baseSpeed = 5;
     int baseEnergy = 50;
 
     // FIXED: Reduced scaling multiplier
-    double multiplier = 1.0 + (level - 1) * 0.4;  // Was 0.5
+    double multiplier = 1.0 + (level - 1) * 0.4; // Was 0.5
 
     stats.setMaxHealth(static_cast<int>(baseHealth * multiplier));
     stats.setHealth(stats.getMaxHealth());
@@ -69,22 +70,24 @@ Boss::Boss() : Enemy(10)
     this->skillPointReward = 10;
     this->team = "Enemy";
 
-    stats.setMaxHealth(500);     
+    // FIXED: Boss is still tough but more balanced
+    stats.setMaxHealth(500); // Was 1000, now 500
     stats.setHealth(500);
-    stats.setDefense(20);        
-    stats.setDamage(40);         
+    stats.setDefense(20); // Was 50, now 20
+    stats.setDamage(40);  // Was 60, now 40
     stats.setSpeed(20);
     stats.setMaxEnergy(500);
     stats.setEnergy(500);
 }
 
-void Boss::bossAttack(Character& target) {
+void Boss::bossAttack(Character &target)
+{
     std::cout << "\n💀 " << name << " unleashes a devastating BOSS ATTACK!\n";
-    
+
     AttackData bossAtk;
     bossAtk.damage = stats.getDamage() * 2;
     bossAtk.element = element;
-    
+
     double multiplier = element.getDamageMultiplier(target.getElement());
     int finalDamage = static_cast<int>(bossAtk.damage * multiplier);
 
@@ -92,7 +95,8 @@ void Boss::bossAttack(Character& target) {
     std::cout << "💥 The boss deals " << finalDamage << " devastating damage!\n";
 }
 
-AttackData Boss::specialAttack() {
+AttackData Boss::specialAttack()
+{
     AttackData data;
 
     int currentEnergy = stats.getEnergy();
