@@ -1,4 +1,4 @@
-#include "playerClass.hpp"
+#include "PlayerClass.hpp"
 #include <iostream>
 
 using namespace std;

@@ -1,7 +1,7 @@
 #ifndef GAME_MANAGER_HPP
 #define GAME_MANAGER_HPP
 
-#include "playerClass.hpp"
+#include "PlayerClass.hpp"
 #include "EnemyFactory.hpp"
 #include "BattleSystem.hpp"
 #include "RewardSystem.hpp"
