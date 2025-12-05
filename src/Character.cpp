@@ -1,5 +1,6 @@
 #include "../header/Character.hpp"
 #include "../header/AttackData.hpp"
+#include <iostream>
 
 Character::Character(const std::string& name, const std::string& team, const Element& element, const Attribute& attributes)
     : name(name), team(team), element(element), stats(attributes) {}
@@ -44,9 +45,6 @@ void Character::takeDamage(int amount) {
     stats.setHealth(stats.getHealth() - finalDamage);
     if (stats.getHealth() < 0)
         stats.setHealth(0);
-
-    // Defense resets after taking a hit
-    stats.setDefense(0);
 }
 
 AttackData Character::attack() {
@@ -54,7 +52,7 @@ AttackData Character::attack() {
     data.damage = stats.getDamage();
     data.element = element;
 
-    stats.setEnergy(stats.getEnergy() - 5);
+    stats.setEnergy(stats.getEnergy() - 3);
     if (stats.getEnergy() < 0) stats.setEnergy(0);
 
     return data;
@@ -73,10 +71,9 @@ AttackData Character::specialAttack() {
     }
 
     double ratio = static_cast<double>(currentEnergy) / maxEnergy;
-    data.damage = static_cast<int>(stats.getDamage() * 1.5 * ratio);
+    data.damage = static_cast<int>(stats.getDamage() * 2.0 * ratio);
     data.element = element;
-
-    stats.setEnergy(currentEnergy - 20);
+    stats.setEnergy(currentEnergy - 15);
     if (stats.getEnergy() < 0) stats.setEnergy(0);
 
     return data;
@@ -87,11 +84,10 @@ void Character::defend() {
     int maxEnergy = stats.getMaxEnergy();
 
     double ratio = static_cast<double>(currentEnergy) / maxEnergy;
-    int newDefense = static_cast<int>(10 * ratio);
+    int newDefense = static_cast<int>(15 * ratio);
 
     stats.setDefense(stats.getDefense() + newDefense);
-
-    stats.setEnergy(currentEnergy - 10);
+    stats.setEnergy(currentEnergy - 8);
     if (stats.getEnergy() < 0) stats.setEnergy(0);
 }
 
@@ -100,18 +96,18 @@ void Character::heal() {
     int maxEnergy = stats.getMaxEnergy();
 
     double ratio = static_cast<double>(currentEnergy) / maxEnergy;
-    int healAmount = static_cast<int>(15 * ratio);
+    int healAmount = static_cast<int>(25 * ratio);
 
     stats.setHealth(stats.getHealth() + healAmount);
     if (stats.getHealth() > stats.getMaxHealth())
         stats.setHealth(stats.getMaxHealth());
 
-    stats.setEnergy(currentEnergy - 15);
+    stats.setEnergy(currentEnergy - 10);
     if (stats.getEnergy() < 0) stats.setEnergy(0);
 }
 
 void Character::rest() {
-    int newEnergy = stats.getEnergy() + 20;
+    int newEnergy = stats.getEnergy() + 30;
     if (newEnergy > stats.getMaxEnergy())
         newEnergy = stats.getMaxEnergy();
 

@@ -29,33 +29,33 @@ string Player::getTeam(){
 }
 
 void Player::setStats(){
-    //initial stats
-    int initialHealth = 100;
+    // FIXED: Better starting stats
+    int initialHealth = 150;      // Was 100, now 150
     int initialDefense = 10;
-    int initialDamage = 10;
+    int initialDamage = 20;       // Was 10, now 20
     int initialSpeed = 10;
-    int initialEnergy = 50;
+    int initialEnergy = 60;       // Was 50, now 60
     
     if (getClass() == "Knight"){
-        initialHealth += 50;
-        initialDefense += 20;
-        initialSpeed -= 5;
-        initialEnergy -= 10;
-        initialDamage += 5;
+        initialHealth += 50;      // Knight: 200 HP
+        initialDefense += 20;     // Knight: 30 Defense
+        initialSpeed -= 5;        // Knight: 5 Speed
+        initialEnergy -= 10;      // Knight: 50 Energy
+        initialDamage += 10;      // Knight: 30 Damage
     }
     if (getClass() == "Ranger"){
-        initialHealth -= 20;
-        initialDefense -= 5;
-        initialSpeed += 20;
-        initialEnergy += 20;
-        initialDamage += 10;
+        initialHealth -= 20;      // Ranger: 130 HP
+        initialDefense -= 5;      // Ranger: 5 Defense
+        initialSpeed += 20;       // Ranger: 30 Speed
+        initialEnergy += 20;      // Ranger: 80 Energy
+        initialDamage += 15;      // Ranger: 35 Damage
     }
     if (getClass() == "Sorcerer"){
-        initialHealth -= 30;
-        initialDefense -= 10;
-        initialSpeed += 5;
-        initialEnergy += 50;
-        initialDamage -= 5;
+        initialHealth -= 30;      // Sorcerer: 120 HP
+        initialDefense -= 5;      // Sorcerer: 5 Defense
+        initialSpeed += 5;        // Sorcerer: 15 Speed
+        initialEnergy += 40;      // Sorcerer: 100 Energy
+        initialDamage += 5;       // Sorcerer: 25 Damage
     }
     
     stats.setMaxHealth(initialHealth);

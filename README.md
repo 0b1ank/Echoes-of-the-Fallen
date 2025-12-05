@@ -190,18 +190,16 @@ For the first change, I used Single Responsiblity Principle on one of our classe
 
 For the second change, I used open-closed principle. I removed parameters in the method in battlesystem, created a new AttackData class, and make attakc and specialattack in Character class to virtual functions. This is to make sure that battlesystem class is closed for modification and we are open for extension to adding new subclasses.
 
- > ## Final deliverable
- > All group members will give a demo to the reader during lab time. ou should schedule your demo on Calendly with the same reader who took your second scrum meeting. The reader will check the demo and the project GitHub repository and ask a few questions to all the team members. 
- > Before the demo, you should do the following:
- > * Complete the sections below (i.e. Screenshots, Installation/Usage, Testing)
- > * Plan one more sprint (that you will not necessarily complete before the end of the quarter). Your In-progress and In-testing columns should be empty (you are not doing more work currently) but your TODO column should have a full sprint plan in it as you have done before. This should include any known bugs (there should be some) or new features you would like to add. These should appear as issues/cards on your Project board.
- > * Make sure your README file and Project board are up-to-date reflecting the current status of your project (e.g. any changes that you have made during the project such as changes to your class diagram). Previous versions should still be visible through your commit history.
->  * Each team member should also submit the Peer Evaluation Form on Canvas for this final phase. In this form, you need to fill in the names of all team members, the percentage of work contributed by each member for the final phase, and a description of their contributions. Remember that each team member should submit the form individually.
- 
+### Final deliverable
  ## Screenshots
- > Screenshots of the input/output after running your application
+> <img width="1440" height="1028" alt="image" src="https://github.com/user-attachments/assets/4e14cc49-ef00-4e7e-b260-b54f77471f53" />
+> <img width="1462" height="996" alt="image" src="https://github.com/user-attachments/assets/a9c6b3a4-3ca3-4498-baa7-9fea9469a807" />
+> <img width="2088" height="850" alt="image" src="https://github.com/user-attachments/assets/e45da570-de9a-464b-af54-01a48563c187" />
+
+
+
  ## Installation/Usage
  > Instructions on installing and running your application
  ## Testing
- > How was your project tested/validated? If you used CI, you should have a "build passing" badge in this README.
+ Are testing was done through using gtest and creating tests for each class in a seperate .cpp test file. For example, playerCharacter.cpp has a playerCharacterTest.cpp and so on. We then tested our functions through valgrind, and ran our tests through our executable ./runAllTests. 
  
