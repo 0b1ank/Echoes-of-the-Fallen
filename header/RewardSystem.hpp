@@ -1,11 +1,14 @@
-#ifndef REWARD_SYSTEM_HPP
-#define REWARD_SYSTEM_HPP
+#ifndef REWARDSYSTEM_HPP
+#define REWARDSYSTEM_HPP
 
-#include "playerClass.hpp"
+#include "PlayerClass.hpp"
+#include "Enemy.hpp"
 
 class RewardSystem {
 public:
-    void awardEchoes(Player& player) {}
+    RewardSystem() = default;
+    void awardEchoes(Player& player, const Enemy& enemy);
+    void upgradePlayer(Player& player);
 };
 
 #endif

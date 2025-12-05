@@ -41,7 +41,7 @@ Enemy::Enemy(int level) {
     this->name = rankName;
 }
 
-int Enemy::getRewardPoints() {
+int Enemy::getRewardPoints() const {
     return skillPointReward;
 }
 

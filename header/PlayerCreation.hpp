@@ -1,7 +1,7 @@
 #ifndef PLAYER_CREATION_HPP
 #define PLAYER_CREATION_HPP
 
-#include "playerClass.hpp"
+#include "PlayerClass.hpp"
 
 class PlayerCreation {
 public:

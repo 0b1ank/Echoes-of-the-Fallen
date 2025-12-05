@@ -11,7 +11,7 @@ protected:
 
 public:
     Enemy(int level);
-    int getRewardPoints();
+    int getRewardPoints() const;
     string getCombatClass() const;
     string getRankName() const;
     

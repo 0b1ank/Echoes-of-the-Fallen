@@ -1,4 +1,4 @@
-#include "../header/gameManager.hpp"
+#include "../header/GameManager.hpp"
 #include <iostream>
 
 GameManager::GameManager() {
