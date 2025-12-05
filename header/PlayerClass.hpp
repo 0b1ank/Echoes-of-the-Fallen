@@ -26,7 +26,7 @@ class Player : public Character{
         void spendEchoes(int echoes);
         
         void printAttributes();
-        void upgradeAttributes(const std::string& attributeName, int points);
+        void upgradeAttribute(const std::string& attributeName, int points);
 };
 
 #endif

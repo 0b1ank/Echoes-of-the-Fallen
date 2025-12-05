@@ -25,7 +25,7 @@ public:
     
     void setElement(Element e);
     void setTeam(const std::string& t);
-
+    void setName(const std::string& n);	
     bool isAlive() const;
 
     virtual void takeDamage(int amount);
