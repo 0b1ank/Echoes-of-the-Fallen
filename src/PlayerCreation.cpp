@@ -10,16 +10,13 @@ Player* PlayerCreation::createPlayer() {
     cout << "==============================================\n";
     
     cout << "\nChoose your class:\n";
-    cout << "1 - Knight\n";
-    cout << "   + High HP and Defense\n";
+    cout << "1 - Knight (200 HP, 30 DEF, 30 DMG)\n";
     cout << "   + Special: Resilience (25% chance to take half damage)\n\n";
     
-    cout << "2 - Ranger\n";
-    cout << "   + High Speed and Damage\n";
+    cout << "2 - Ranger (130 HP, 5 DEF, 35 DMG)\n";
     cout << "   + Special: Bullseye (25% chance to deal double damage)\n\n";
     
-    cout << "3 - Sorcerer\n";
-    cout << "   + High Energy\n";
+    cout << "3 - Sorcerer (120 HP, 5 DEF, 25 DMG, 100 Energy)\n";
     cout << "   + Special: Siphon (25% chance to steal 50% of damage as health)\n\n";
     
     cout << "> ";
@@ -32,26 +29,23 @@ Player* PlayerCreation::createPlayer() {
     switch (choice) {
         case 1:
             player = new Knight();
-            cout << "\nYou have chosen the Knight class!\n";
+            cout << "\n✅ You have chosen the Knight class!\n";
             break;
         case 2:
             player = new Ranger();
-            cout << "\nYou have chosen the Ranger class!\n";
+            cout << "\n✅ You have chosen the Ranger class!\n";
             break;
         case 3:
             player = new Sorcerer();
-            cout << "\nYou have chosen the Sorcerer class!\n";
+            cout << "\n✅ You have chosen the Sorcerer class!\n";
             break;
         default:
-            cout << "\nInvalid choice. Defaulting to Knight.\n";
+            cout << "\n❌ Invalid choice. Defaulting to Knight.\n";
             player = new Knight();
             break;
     }
 
-    // Select element
     selectElement(*player);
-    
-    // Set name
     setName(*player);
 
     return player;
@@ -70,17 +64,21 @@ void PlayerCreation::setName(Player& player) {
 
     player.setName(name);
     
-    cout << "\nWelcome, " << name << "!\n";
+    cout << "\n✅ Welcome, " << name << "!\n";
 }
 
 void PlayerCreation::selectElement(Player& player) {
-    cout << "\nChoose your elemental type:\n";
-    cout << "1 - Fire   (Strong vs Earth, Weak vs Water)\n";
-    cout << "2 - Water  (Strong vs Fire, Weak vs Air)\n";
-    cout << "3 - Earth  (Strong vs Fire, Weak vs Air)\n";
-    cout << "4 - Air    (Strong vs Earth, Weak vs Water)\n";
-    cout << "5 - Light  (Strong vs Dark, Weak vs Dark)\n";
-    cout << "6 - Dark   (Strong vs Light, Weak vs Light)\n";
+    cout << "\n==============================================\n";
+    cout << "Choose your elemental type:\n";
+    cout << "==============================================\n";
+    cout << "1 - 🔥 Fire   (Strong vs Earth, Weak vs Water)\n";
+    cout << "2 - 💧 Water  (Strong vs Fire, Weak vs Earth)\n";
+    cout << "3 - 🌍 Earth  (Strong vs Water, Weak vs Air)\n";
+    cout << "4 - 💨 Air    (Strong vs Earth, Weak vs Fire)\n";
+    cout << "5 - ✨ Light  (Strong vs Dark, Weak vs Dark)\n";
+    cout << "6 - 🌑 Dark   (Strong vs Light, Weak vs Light)\n";
+    cout << "\nType advantage = 2x damage!\n";
+    cout << "Type disadvantage = 0.5x damage!\n";
     cout << "> ";
 
     int choice;
@@ -91,30 +89,30 @@ void PlayerCreation::selectElement(Player& player) {
     switch (choice) {
         case 1: 
             element.setFire(); 
-            cout << "You have chosen Fire element!\n";
+            cout << "\n✅ You have chosen 🔥 Fire element!\n";
             break;
         case 2: 
             element.setWater(); 
-            cout << "You have chosen Water element!\n";
+            cout << "\n✅ You have chosen 💧 Water element!\n";
             break;
         case 3: 
             element.setEarth(); 
-            cout << "You have chosen Earth element!\n";
+            cout << "\n✅ You have chosen 🌍 Earth element!\n";
             break;
         case 4: 
             element.setAir(); 
-            cout << "You have chosen Air element!\n";
+            cout << "\n✅ You have chosen 💨 Air element!\n";
             break;
         case 5: 
             element.setLight(); 
-            cout << "You have chosen Light element!\n";
+            cout << "\n✅ You have chosen ✨ Light element!\n";
             break;
         case 6: 
             element.setDark(); 
-            cout << "You have chosen Dark element!\n";
+            cout << "\n✅ You have chosen 🌑 Dark element!\n";
             break;
         default:
-            cout << "Invalid choice. Defaulting to Fire.\n";
+            cout << "\n❌ Invalid choice. Defaulting to Fire.\n";
             element.setFire();
             break;
     }

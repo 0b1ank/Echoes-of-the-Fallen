@@ -24,9 +24,9 @@ double Element::getDamageMultiplier(const Element& enemyElement) const {
     string enemyType = enemyElement.getType();
 
     if (enemyType == strength) {
-        return 1.5;
+        return 2.0;
     } else if (enemyType == weakness) {
-        return 0.75;
+        return 0.5;
     } else {
         return 1.0;
     }
@@ -46,10 +46,10 @@ void Element::setElement(string elementType) {
     } else if(elementType == "earth") {
         type = "Earth";
         weakness = "Air";
-        strength = "Fire";
+        strength = "Water";
     } else if(elementType == "air") {
         type = "Air";
-        weakness = "Water";
+        weakness = "Fire";
         strength = "Earth";
     } else if(elementType == "light") {
         type = "Light";
