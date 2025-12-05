@@ -200,7 +200,14 @@ For the second change, I used open-closed principle. I removed parameters in the
  <img width="642" height="498" alt="image" src="https://github.com/user-attachments/assets/2c71e067-d56b-4b51-a9f9-882d6bd1aa1c" />
  <img width="598" height="456" alt="image" src="https://github.com/user-attachments/assets/5fa62f38-019c-4955-983c-9c0b942db0e6" />
  <img width="914" height="846" alt="image" src="https://github.com/user-attachments/assets/0ea6d9d6-a61c-4d65-9b61-44f0ad342779" />
-
+ <img width="730" height="640" alt="image" src="https://github.com/user-attachments/assets/c8ba8a4f-c36a-4353-bd38-b66a96c8fed0" />
+ <img width="1132" height="720" alt="image" src="https://github.com/user-attachments/assets/507aabfb-08b9-43b7-9e9e-d058ee792b0a" />
+ <img width="874" height="700" alt="image" src="https://github.com/user-attachments/assets/2fbbe327-5dd6-4d5a-bbd1-1d3b5fab8a70" />
+ <img width="610" height="744" alt="image" src="https://github.com/user-attachments/assets/28a51fbb-c631-4743-b8c0-73e04c18d547" />
+ <img width="856" height="694" alt="image" src="https://github.com/user-attachments/assets/b1952b1a-e111-423b-8b99-5513ea6d7d2e" />
+ <img width="902" height="980" alt="image" src="https://github.com/user-attachments/assets/80dacc66-41c2-4217-b3f2-825789c9bd89" />
+ <img width="876" height="1252" alt="image" src="https://github.com/user-attachments/assets/45921fec-454c-4f43-9329-64e19a9f712c" />
+ <img width="1262" height="938" alt="image" src="https://github.com/user-attachments/assets/5573c23e-106f-43e9-8b47-5b0f3d34a2de" />
 
 
  ## Installation/Usage
