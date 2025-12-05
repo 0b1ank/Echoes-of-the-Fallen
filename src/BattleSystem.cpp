@@ -20,7 +20,7 @@ void BattleSystem::startBattle() {
 }
 
 void BattleSystem::battleLoop() {
-    while (player->isAlive() && enemy->isAlive()) {
+    while (player->isAlive() && enemy->isAlive() && !cin.eof()) {
         turnCount++;
         
         printStatus();
@@ -66,6 +66,10 @@ void BattleSystem::playerTurn() {
         cin >> choice;
 
         if (cin.fail()) {
+            if (cin.eof()) {
+                turnActionCompleted = true; // Exit gracefully
+                return; 
+            }
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
             cout << "❌ Invalid input! Please enter a number.\n";
@@ -142,8 +146,11 @@ void BattleSystem::enemyTurn() {
             cout << enemy->getName() << " heals itself.\n";
             
             cout << "\nPress Enter to continue...";
+            if (cin.eof()) return;
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            if (cin.eof()) return;
             cin.get();
+            if (cin.eof()) return;
             return;
         }
     }
@@ -166,8 +173,11 @@ void BattleSystem::enemyTurn() {
     cout << "You take " << dmg << " damage!\n";
 
     cout << "\nPress Enter to continue...";
+    if (cin.eof()) return;
     cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    if (cin.eof()) return;
     cin.get();
+
 }
 
 int BattleSystem::calculateDamage(const AttackData& atk, const Element& defenderElement) {
@@ -200,6 +210,7 @@ bool BattleSystem::attackMenu() {
         cin >> choice;
 
         if (cin.fail()) {
+            if (cin.eof()) return false;
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
             cout << "❌ Invalid input! Enter 1, 2, or 3.\n";

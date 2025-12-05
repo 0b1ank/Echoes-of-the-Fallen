@@ -105,6 +105,11 @@ void GameManager::nextBattle() {
         char upgradeChoice;
         std::cout << "\nWould you like to upgrade your stats? (y/n): ";
         std::cin >> upgradeChoice;
+        if (std::cin.eof()) {
+            delete enemy;
+            return; // Exit on EOF
+        }
+
         
         if (upgradeChoice == 'y' || upgradeChoice == 'Y') {
             rewardSystem->upgradePlayer(*player);
@@ -113,8 +118,17 @@ void GameManager::nextBattle() {
         currentLevel++;
         
         std::cout << "\nPress Enter to continue...";
+        if (std::cin.eof()) {
+            delete enemy; 
+            return;
+        }
         std::cin.ignore();
+        if (std::cin.eof()) {
+            delete enemy;
+            return;
+        }
         std::cin.get();
+
         
         nextBattle();
     } else {
@@ -133,6 +147,8 @@ void GameManager::gameOver() {
     char choice;
     std::cout << "Do you want to restart? (y/n): ";
     std::cin >> choice;
+    if (std::cin.eof()) return; // Exit on EOF
+
     
     if (choice == 'y' || choice == 'Y') {
         std::cout << "\nRestarting game...\n\n";
@@ -159,6 +175,8 @@ void GameManager::endGame() {
     char choice;
     std::cout << "Do you want to play again? (y/n): ";
     std::cin >> choice;
+    if (std::cin.eof()) return; // Exit on EOF
+
     
     if (choice == 'y' || choice == 'Y') {
         std::cout << "\nRestarting game...\n\n";

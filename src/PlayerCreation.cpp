@@ -21,8 +21,13 @@ Player* PlayerCreation::createPlayer() {
     
     cout << "> ";
 
-    int choice;
+    int choice = 0;
     cin >> choice;
+
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    }
 
     Player* player = nullptr;
 
@@ -81,8 +86,13 @@ void PlayerCreation::selectElement(Player& player) {
     cout << "Type disadvantage = 0.5x damage!\n";
     cout << "> ";
 
-    int choice;
+    int choice = 0;
     cin >> choice;
+
+    if (cin.fail()) {
+        cin.clear();
+        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    }
 
     Element element;
 
