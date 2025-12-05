@@ -3,7 +3,6 @@
 
 GameManager::GameManager() {
     player = new Player();
-    enemyFactory = new EnemyFactory();
     rewardSystem = new RewardSystem();
     playerCreation = new PlayerCreation();
     currentLevel = 1;
@@ -12,7 +11,6 @@ GameManager::GameManager() {
 
 GameManager::~GameManager() {
     delete player;
-    delete enemyFactory;
     delete rewardSystem;
     delete playerCreation;
     if (battleSystem) {
@@ -22,16 +20,20 @@ GameManager::~GameManager() {
 
 void GameManager::startGame() {
     // Print intro
-    std::cout << "Echoes of the Fallen" << std::endl;
-    std::cout << "Long ago, the gods created six elemental realms to balance existence." << std::endl;
-    std::cout << "But when one god tried to claim them all, the balance shattered — the divine fell," << std::endl;
-    std::cout << "their echoes twisting into mortal races. Now, centuries later," << std::endl;
-    std::cout << "fragments of those echoes reawaken within new heroes: the Swordsman, Archer, and Mage." << std::endl;
-    std::cout << "\nYou are one of these heroes. Your journey begins now." << std::endl;
+    std::cout << "==============================================\n";
+    std::cout << "       ECHOES OF THE FALLEN\n";
+    std::cout << "==============================================\n\n";
+    std::cout << "Long ago, the gods created six elemental realms to balance existence.\n";
+    std::cout << "But when one god tried to claim them all, the balance shattered — the divine fell,\n";
+    std::cout << "their echoes twisting into mortal races. Now, centuries later,\n";
+    std::cout << "fragments of those echoes reawaken within new heroes: the Knight, Ranger, and Sorcerer.\n";
+    std::cout << "\nYou are one of these heroes. Your journey begins now.\n\n";
 
     playerCreation->selectClass(*player);
     playerCreation->selectElement(*player);
     playerCreation->setName(*player);
+    
+    player->setTeam("Hero");  // Set player team
 
     nextBattle();
 }
@@ -50,42 +52,59 @@ void GameManager::nextBattle() {
     // Story Text
     switch(currentLevel) {
         case 1:
-            std::cout << "\nYou enter the outskirts of the corrupted forest. A weak goblin blocks your path." << std::endl;
+            std::cout << "\n=== STAGE 1 ===\n";
+            std::cout << "You enter the outskirts of the corrupted forest. A weak goblin blocks your path.\n";
             break;
         case 2:
-            std::cout << "\nDeeper into the woods, you find a goblin camp. The enemies are stronger here." << std::endl;
+            std::cout << "\n=== STAGE 2 ===\n";
+            std::cout << "Deeper into the woods, you find a goblin camp. The enemies are stronger here.\n";
             break;
         case 3:
-            std::cout << "\nYou have cleared the camp, but the leader awaits. Prepare yourself." << std::endl;
+            std::cout << "\n=== STAGE 3 ===\n";
+            std::cout << "You have cleared the camp, but the leader awaits. Prepare yourself.\n";
             break;
         case 4:
-            std::cout << "\nLeaving the forest, you enter the ruins. Ancient guardians stir." << std::endl;
+            std::cout << "\n=== STAGE 4 ===\n";
+            std::cout << "Leaving the forest, you enter the ruins. Ancient guardians stir.\n";
             break;
         case 5:
-            std::cout << "\nYou are close to the source of the corruption. One last guard stands in your way." << std::endl;
+            std::cout << "\n=== STAGE 5 ===\n";
+            std::cout << "You are close to the source of the corruption. One last guard stands in your way.\n";
             break;
         case 6:
-            std::cout << "\nYou have reached the heart of the corruption. The Fallen One rises to meet you!" << std::endl;
+            std::cout << "\n=== FINAL BATTLE ===\n";
+            std::cout << "You have reached the heart of the corruption. The Fallen One rises to meet you!\n";
             break;
     }
-
-    std::cout << "Starting Level " << currentLevel << " Battle!" << std::endl;
     
-    Enemy* enemy = enemyFactory->generateEnemy(currentLevel);
+    Enemy* enemy = EnemyFactory::generateEnemy(currentLevel);
     
     if (battleSystem) {
         delete battleSystem;
     }
     battleSystem = new BattleSystem(player, enemy);
     
-    battleSystem->attackMenu();
+    battleSystem->startBattle();
 
     if (player->isAlive()) {
-        std::cout << "Enemy Defeated!" << std::endl;
-        rewardSystem->awardEchoes(*player);
+        std::cout << "\n=== VICTORY! ===\n";
+        std::cout << "Enemy Defeated!\n";
+        
+        // Award echoes
+        rewardSystem->awardEchoes(*player, *enemy);
+        
+        // Offer upgrade
+        char upgradeChoice;
+        std::cout << "\nWould you like to upgrade your stats? (y/n): ";
+        std::cin >> upgradeChoice;
+        
+        if (upgradeChoice == 'y' || upgradeChoice == 'Y') {
+            rewardSystem->upgradePlayer(*player);
+        }
+        
         currentLevel++;
         
-        std::cout << "Press Enter to continue to the next battle...";
+        std::cout << "\nPress Enter to continue...";
         std::cin.ignore();
         std::cin.get();
         
@@ -98,48 +117,49 @@ void GameManager::nextBattle() {
 }
 
 void GameManager::gameOver() {
-    std::cout << "Game Over. You have fallen." << std::endl;
+    std::cout << "\n==============================================\n";
+    std::cout << "           GAME OVER\n";
+    std::cout << "==============================================\n";
+    std::cout << "You have fallen. The corruption spreads...\n\n";
     
     char choice;
     std::cout << "Do you want to restart? (y/n): ";
     std::cin >> choice;
     
     if (choice == 'y' || choice == 'Y') {
-        std::cout << "Restarting game..." << std::endl;
+        std::cout << "\nRestarting game...\n\n";
         
-        // Reset Player
         delete player;
         player = new Player();
-        
-        // Reset Level
         currentLevel = 1;
         
-        // Restart
         startGame();
     } else {
-        std::cout << "Thanks for playing!" << std::endl;
+        std::cout << "\nThanks for playing Echoes of the Fallen!\n";
     }
 }
 
 void GameManager::endGame() {
-    std::cout << "\n==============================================" << std::endl;
-    std::cout << "CONGRATULATIONS!" << std::endl;
-    std::cout << "You have defeated The Fallen One and restored balance to the realms." << std::endl;
-    std::cout << "Your name will be echoed through eternity." << std::endl;
-    std::cout << "==============================================" << std::endl;
+    std::cout << "\n==============================================\n";
+    std::cout << "         CONGRATULATIONS!\n";
+    std::cout << "==============================================\n";
+    std::cout << "You have defeated The Fallen One and restored balance to the realms.\n";
+    std::cout << "Your name will be echoed through eternity.\n";
+    std::cout << "\n         " << player->getName() << ", Hero of the Six Realms\n";
+    std::cout << "==============================================\n\n";
     
     char choice;
     std::cout << "Do you want to play again? (y/n): ";
     std::cin >> choice;
     
     if (choice == 'y' || choice == 'Y') {
-        std::cout << "Restarting game..." << std::endl;
+        std::cout << "\nRestarting game...\n\n";
         
         delete player;
         player = new Player();
         currentLevel = 1;
         startGame();
     } else {
-        std::cout << "Thanks for playing!" << std::endl;
+        std::cout << "\nThanks for playing Echoes of the Fallen!\n";
     }
 }

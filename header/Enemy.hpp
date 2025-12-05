@@ -2,26 +2,30 @@
 #define ENEMY_HPP
 
 #include "Character.hpp"
+#include <string>
 
 class Enemy : public Character {
 protected:
-    string combatClass;
-    string rankName;
+    std::string rankName;
     int skillPointReward;
 
 public:
     Enemy(int level);
-    int getRewardPoints() const;
-    string getCombatClass() const;
-    string getRankName() const;
     
-    // Virtual destructor to ensure proper cleanup if deleted via base pointer
+    int getRewardPoints() const;
+    std::string getRankName() const;
+    
+    void initStats(int level);
+    
     virtual ~Enemy() {}
 };
 
 class Boss : public Enemy {
 public:
     Boss();
+    
+    void bossAttack(Character& target);
+    AttackData specialAttack() override;
 };
 
 #endif

@@ -8,36 +8,49 @@ using namespace std;
 BattleSystem::BattleSystem(Character* p, Character* e) {
     player = p;
     enemy = e;
+    turnCount = 0;
 }
 
 void BattleSystem::startBattle() {
-    cout << "\nA " << enemy->getName() << " appears!\n";
+    cout << "\n==============================================\n";
+    cout << "A " << enemy->getName() << " appears!\n";
+    cout << "==============================================\n";
     battleLoop();
 }
 
-// Main battle loop
 void BattleSystem::battleLoop() {
     while (player->isAlive() && enemy->isAlive()) {
-
+        turnCount++;
+        
         printStatus();
         playerTurn();
 
-        if (!enemy->isAlive()) break;
+        if (checkVictory()) break;
 
         enemyTurn();
-    }
-
-    // Victory / Defeat UI
-    if (player->isAlive()) {
-        cout << "\n=== VICTORY! ===\n";
-    } else {
-        cout << "\n=== DEFEAT... ===\n";
+        
+        if (checkVictory()) break;
     }
 }
 
-// Player Turn
+bool BattleSystem::checkVictory() {
+    if (!enemy->isAlive()) {
+        cout << "\n=== VICTORY! ===\n";
+        cout << enemy->getName() << " has been defeated!\n";
+        return true;
+    }
+    
+    if (!player->isAlive()) {
+        cout << "\n=== DEFEAT... ===\n";
+        cout << "You have fallen in battle...\n";
+        return true;
+    }
+    
+    return false;
+}
+
 void BattleSystem::playerTurn() {
-    cout << "\n--- PLAYER TURN ---\n";
+    cout << "\n--- PLAYER TURN " << turnCount << " ---\n";
     cout << "Choose an action:\n";
     cout << "1 - Attack\n";
     cout << "2 - Defend\n";
@@ -55,17 +68,17 @@ void BattleSystem::playerTurn() {
 
         case 2:
             player->defend();
-            cout << "\nYou raise your guard.\n";
+            cout << "\nYou raise your guard, increasing defense!\n";
             break;
 
         case 3:
             player->heal();
-            cout << "\nYou healed yourself.\n";
+            cout << "\nYou healed yourself for " << (15 * stats.getEnergy() / stats.getMaxEnergy()) << " HP!\n";
             break;
 
         case 4:
             player->rest();
-            cout << "\nYou regain some energy.\n";
+            cout << "\nYou rest and regain 20 energy.\n";
             break;
 
         default:
@@ -74,8 +87,6 @@ void BattleSystem::playerTurn() {
     }
 }
 
-
-// Enemy Turn
 void BattleSystem::enemyTurn() {
     cout << "\n--- ENEMY TURN ---\n";
 
@@ -83,7 +94,6 @@ void BattleSystem::enemyTurn() {
     int max = enemy->getAttributes().getMaxHealth();
     AttackData atk;
 
-    // Heal if low
     if (hp < max * 0.3) {
         if (rand() % 2 == 0) {
             enemy->heal();
@@ -92,38 +102,46 @@ void BattleSystem::enemyTurn() {
         }
     }
 
-    // Otherwise choose attack
     int choice = rand() % 100;
-    if (choice < 70) atk = enemy->attack();        // neutral
-    else atk = enemy->specialAttack();             // special
+    if (choice < 70) {
+        atk = enemy->attack();
+        cout << enemy->getName() << " performs a normal attack!\n";
+    } else {
+        atk = enemy->specialAttack();
+        cout << enemy->getName() << " performs a SPECIAL ATTACK!\n";
+    }
 
     int dmg = calculateDamage(atk, player->getElement());
     player->takeDamage(dmg);
 
     cout << enemy->getName() << " deals " << dmg << " damage!\n";
 
-    cout << "\nPress enter to continue...";
+    cout << "\nPress Enter to continue...";
     cin.ignore(numeric_limits<streamsize>::max(), '\n');
     cin.get();
 }
 
-
-// Damage calculation based on element multipliers
 int BattleSystem::calculateDamage(const AttackData& atk, const Element& defenderElement) {
     double multiplier = atk.element.getDamageMultiplier(defenderElement);
-    return static_cast<int>(atk.damage * multiplier);
+    int baseDamage = static_cast<int>(atk.damage * multiplier);
+    
+    if (multiplier > 1.0) {
+        cout << "It's super effective! (x" << multiplier << ")\n";
+    } else if (multiplier < 1.0) {
+        cout << "It's not very effective... (x" << multiplier << ")\n";
+    }
+    
+    return baseDamage;
 }
 
-
-// Attack Menu
 void BattleSystem::attackMenu() {
     int choice;
     bool valid = false;
 
     while (!valid) {
         cout << "\n=== ATTACK MENU ===\n";
-        cout << "1 - Neutral Attack\n";
-        cout << "2 - Special Attack\n";
+        cout << "1 - Neutral Attack (Low energy cost)\n";
+        cout << "2 - Special Attack (High energy cost, scales with energy)\n";
         cout << "> ";
         cin >> choice;
 
@@ -161,17 +179,24 @@ void BattleSystem::attackMenu() {
             int maxHealth = player->getAttributes().getMaxHealth();
             int newHealth = std::min(currentHealth + healAmount, maxHealth);
             player->getAttributes().setHealth(newHealth);
-            cout << "You siphoned " << healAmount << " health!\n";
+            cout << "✨ You siphoned " << healAmount << " health!\n";
+        }
+        
+        if (atk.isBullseye) {
+            cout << "🎯 Critical Hit!\n";
         }
     }
 }
 
-
-// Print status of Battle
 void BattleSystem::printStatus() {
-    cout << "\n==============================\n";
-    cout << "Player HP: " << player->getAttributes().getHealth()
-         << " | Energy: " << player->getAttributes().getEnergy() << endl;
-    cout << "Enemy  HP: " << enemy->getAttributes().getHealth() << endl;
-    cout << "==============================\n";
+    cout << "\n========================================\n";
+    cout << player->getName() << " (You)\n";
+    cout << "  HP: " << player->getAttributes().getHealth() << "/" << player->getAttributes().getMaxHealth();
+    cout << " | Energy: " << player->getAttributes().getEnergy() << "/" << player->getAttributes().getMaxEnergy() << "\n";
+    cout << "  Element: " << player->getElement().getType() << "\n";
+    cout << "----------------------------------------\n";
+    cout << enemy->getName() << " (Enemy)\n";
+    cout << "  HP: " << enemy->getAttributes().getHealth() << "/" << enemy->getAttributes().getMaxHealth() << "\n";
+    cout << "  Element: " << enemy->getElement().getType() << "\n";
+    cout << "========================================\n";
 }

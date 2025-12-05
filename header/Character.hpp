@@ -10,17 +10,21 @@ class AttackData;
 class Character {
 protected:
     std::string name;
+    std::string team;
     Element element;
     Attribute stats;
 
 public:
     Character() = default;
-    Character(const std::string& name, const Element& element, const Attribute& attributes);
+    Character(const std::string& name, const std::string& team, const Element& element, const Attribute& attributes);
 
     std::string getName() const;
+    std::string getTeam() const;
     Element getElement() const;
     Attribute& getAttributes();
+    
     void setElement(Element e);
+    void setTeam(const std::string& t);
 
     bool isAlive() const;
 

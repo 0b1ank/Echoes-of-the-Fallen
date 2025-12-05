@@ -1,11 +1,15 @@
 #include "../header/Character.hpp"
 #include "../header/AttackData.hpp"
 
-Character::Character(const std::string& name, const Element& element, const Attribute& attributes)
-    : name(name), element(element), stats(attributes) {}
+Character::Character(const std::string& name, const std::string& team, const Element& element, const Attribute& attributes)
+    : name(name), team(team), element(element), stats(attributes) {}
 
 std::string Character::getName() const {
     return name;
+}
+
+std::string Character::getTeam() const {
+    return team;
 }
 
 Element Character::getElement() const {
@@ -14,6 +18,14 @@ Element Character::getElement() const {
 
 void Character::setElement(Element e) {
     element = e;
+}
+
+void Character::setTeam(const std::string& t) {
+    team = t;
+}
+
+void Character::setName(const std::string& n) {
+    name = n;
 }
 
 Attribute& Character::getAttributes() {
@@ -37,22 +49,17 @@ void Character::takeDamage(int amount) {
     stats.setDefense(0);
 }
 
-
-// Neutral attack -> returns AttackData to BattleSystem
 AttackData Character::attack() {
     AttackData data;
-    data.damage = stats.getDamage();    // base damage
+    data.damage = stats.getDamage();
     data.element = element;
 
-    // tiny energy cost
     stats.setEnergy(stats.getEnergy() - 5);
     if (stats.getEnergy() < 0) stats.setEnergy(0);
 
     return data;
 }
 
-
-// Special attack -> depends on remaining energy
 AttackData Character::specialAttack() {
     AttackData data;
 
@@ -60,14 +67,12 @@ AttackData Character::specialAttack() {
     int maxEnergy = stats.getMaxEnergy();
 
     if (currentEnergy <= 0) {
-        // weak fallback
         data.damage = stats.getDamage() / 2;
         data.element = element;
         return data;
     }
 
     double ratio = static_cast<double>(currentEnergy) / maxEnergy;
-
     data.damage = static_cast<int>(stats.getDamage() * 1.5 * ratio);
     data.element = element;
 
@@ -77,8 +82,6 @@ AttackData Character::specialAttack() {
     return data;
 }
 
-
-// Defend increases defense based on energy ratio
 void Character::defend() {
     int currentEnergy = stats.getEnergy();
     int maxEnergy = stats.getMaxEnergy();
@@ -92,14 +95,11 @@ void Character::defend() {
     if (stats.getEnergy() < 0) stats.setEnergy(0);
 }
 
-
-// Heal recovers health based on energy ratio
 void Character::heal() {
     int currentEnergy = stats.getEnergy();
     int maxEnergy = stats.getMaxEnergy();
 
     double ratio = static_cast<double>(currentEnergy) / maxEnergy;
-
     int healAmount = static_cast<int>(15 * ratio);
 
     stats.setHealth(stats.getHealth() + healAmount);
@@ -110,8 +110,6 @@ void Character::heal() {
     if (stats.getEnergy() < 0) stats.setEnergy(0);
 }
 
-
-// Rest restores energy
 void Character::rest() {
     int newEnergy = stats.getEnergy() + 20;
     if (newEnergy > stats.getMaxEnergy())

@@ -1,5 +1,5 @@
-#ifndef PLAYER
-#define PLAYER
+#ifndef PLAYER_CLASS_HPP
+#define PLAYER_CLASS_HPP
 
 #include "Character.hpp"
 #include <string>
@@ -13,17 +13,20 @@ class Player : public Character{
     public:
         Player();
         Player(std::string name, std::string team, std::string subclass, int echoes);
+
         void setClass(std::string playerOption);
         void setTeam(std::string team);
         std::string getTeam();
+        std::string getClass();
 
-    void setStats();
-    std::string getClass();
-    int getEchoes() const;
-    void setEchoes(int echoes);
-    void addEchoes(int echoes);
-    void printAttributes();
-    void spendEchoes(int echoes);
+        void setStats();
+        int getEchoes() const;
+        void setEchoes(int echoes);
+        void addEchoes(int echoes);
+        void spendEchoes(int echoes);
+        
+        void printAttributes();
+        void upgradeAttributes(const std::string& attributeName, int points);
 };
 
 #endif

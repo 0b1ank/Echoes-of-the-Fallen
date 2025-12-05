@@ -9,6 +9,7 @@ class BattleSystem {
 private:
     Character* player;
     Character* enemy;
+    int turnCount;
 
 public:
     BattleSystem(Character* p, Character* e);
@@ -20,6 +21,7 @@ public:
     void enemyTurn();
 
     int calculateDamage(const AttackData& attack, const Element& defenderElement);
+    bool checkVictory();
 
     void attackMenu();
     void printStatus();
