@@ -26,10 +26,12 @@ void EnemyFactory::assignElement(Enemy* enemy) {
         newType.setWater();
     } else if (r == 2) {
         newType.setAir();
-    }else if (r == 3) {
+    } else if (r == 3) {
         newType.setEarth();
+    } else if (r == 4) {
+        newType.setLight();
     } else {
-        newType.setEarth();
+        newType.setDark();
     }
     
     enemy->setElement(newType);

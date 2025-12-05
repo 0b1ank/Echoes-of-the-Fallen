@@ -1,31 +1,33 @@
-#include "mage/mageSub.hpp"
-#include <random>
-#include "AttackData.hpp"
-#include <ctime>
-#include "playerClass.hpp"
-using namespace std;
+#include "../header/Sorcerer.hpp"
+#include "../header/AttackData.hpp"
+#include <iostream>
+#include <cstdlib>
 
-MageSub::MageSub(){
-   Siphon = false;
+Sorcerer::Sorcerer() {
+    siphon = false;
+    setClass("Sorcerer");
+    setTeam("Hero");
+    setStats();
 }
 
-void MageSub::rollForSiphon(){
-  int manaSurge = rand() % 100 + 1;
-  if (manaSurge <= 25){
-    Siphon = true;
-  }
-  else{
-    Siphon = false;
-  }
+void Sorcerer::rollForSiphon() {
+    int manaSurge = rand() % 100 + 1;
+    siphon = (manaSurge <= 25);  // 25% chance
 }
 
-AttackData MageSub::attack(){
-  rollForSiphon();
-  AttackData atk = Character::attack();
-  if (Siphon){
-    cout << "Mana Surge activated! " << getName() << " siphons health from the attack!" << endl;
-    atk.isSiphon = true;
-  }
-  Siphon = false;
-  return atk;
+bool Sorcerer::hasSiphon() {
+    return siphon;
+}
+
+AttackData Sorcerer::attack() {
+    rollForSiphon();
+    AttackData atk = Character::attack();
+    
+    if (siphon) {
+        std::cout << "🌀 Mana Surge activated! " << getName() << " will siphon health from this attack!\n";
+        atk.isSiphon = true;
+    }
+    
+    siphon = false;
+    return atk;
 }

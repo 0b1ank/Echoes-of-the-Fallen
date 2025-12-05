@@ -6,7 +6,6 @@
 
 class Enemy : public Character {
 protected:
-    std::string combatClass;
     std::string rankName;
     int skillPointReward;
 
@@ -14,7 +13,6 @@ public:
     Enemy(int level);
     
     int getRewardPoints() const;
-    std::string getCombatClass() const;
     std::string getRankName() const;
     
     void initStats(int level);

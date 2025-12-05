@@ -98,3 +98,8 @@ void Player::printAttributes(){
     cout << "Elemental Type: " << getElement().getType() << endl;
     cout << "----------------------------------------" << endl;
 }
+
+void Player::upgradeAttribute(const std::string& attributeName, int points) {
+    stats.upgradeAttribute(attributeName, points);
+    cout << attributeName << " upgraded by " << points << " points!" << endl;
+}
