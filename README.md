@@ -190,7 +190,7 @@ For the first change, I used Single Responsiblity Principle on one of our classe
 
 For the second change, I used open-closed principle. I removed parameters in the method in battlesystem, created a new AttackData class, and make attakc and specialattack in Character class to virtual functions. This is to make sure that battlesystem class is closed for modification and we are open for extension to adding new subclasses.
 
- >  Final deliverable
+###Final deliverable
  ## Screenshots
 > <img width="1440" height="1028" alt="image" src="https://github.com/user-attachments/assets/4e14cc49-ef00-4e7e-b260-b54f77471f53" />
 > <img width="1462" height="996" alt="image" src="https://github.com/user-attachments/assets/a9c6b3a4-3ca3-4498-baa7-9fea9469a807" />
