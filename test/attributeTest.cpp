@@ -7,9 +7,9 @@ TEST(AttributeTest, ConstructorTest){
     EXPECT_EQ(attribute.getDefense(), 10);
     EXPECT_EQ(attribute.getDamage(), 10);
     EXPECT_EQ(attribute.getSpeed(), 10);
-    EXPECT_EQ(attribute.getEnergy(), 10);
+    EXPECT_EQ(attribute.getEnergy(), 50);
     EXPECT_EQ(attribute.getMaxHealth(), 100);
-    EXPECT_EQ(attribute.getMaxEnergy(), 10);
+    EXPECT_EQ(attribute.getMaxEnergy(), 50);
 }
 
 TEST(AttributeTest, SetHealthTest){

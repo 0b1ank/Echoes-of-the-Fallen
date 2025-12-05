@@ -69,24 +69,10 @@ include CMakeFiles/runAllTests.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/runAllTests.dir/flags.make
 
-CMakeFiles/runAllTests.dir/attackDataTest.cpp.o: CMakeFiles/runAllTests.dir/flags.make
-CMakeFiles/runAllTests.dir/attackDataTest.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/attackDataTest.cpp
-CMakeFiles/runAllTests.dir/attackDataTest.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/runAllTests.dir/attackDataTest.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/attackDataTest.cpp.o -MF CMakeFiles/runAllTests.dir/attackDataTest.cpp.o.d -o CMakeFiles/runAllTests.dir/attackDataTest.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/attackDataTest.cpp
-
-CMakeFiles/runAllTests.dir/attackDataTest.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/runAllTests.dir/attackDataTest.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/attackDataTest.cpp > CMakeFiles/runAllTests.dir/attackDataTest.cpp.i
-
-CMakeFiles/runAllTests.dir/attackDataTest.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/runAllTests.dir/attackDataTest.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/attackDataTest.cpp -o CMakeFiles/runAllTests.dir/attackDataTest.cpp.s
-
 CMakeFiles/runAllTests.dir/attributeTest.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/attributeTest.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/attributeTest.cpp
 CMakeFiles/runAllTests.dir/attributeTest.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/runAllTests.dir/attributeTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/runAllTests.dir/attributeTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/attributeTest.cpp.o -MF CMakeFiles/runAllTests.dir/attributeTest.cpp.o.d -o CMakeFiles/runAllTests.dir/attributeTest.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/attributeTest.cpp
 
 CMakeFiles/runAllTests.dir/attributeTest.cpp.i: cmake_force
@@ -100,7 +86,7 @@ CMakeFiles/runAllTests.dir/attributeTest.cpp.s: cmake_force
 CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/battleSystemTest.cpp
 CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o -MF CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o.d -o CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/battleSystemTest.cpp
 
 CMakeFiles/runAllTests.dir/battleSystemTest.cpp.i: cmake_force
@@ -114,7 +100,7 @@ CMakeFiles/runAllTests.dir/battleSystemTest.cpp.s: cmake_force
 CMakeFiles/runAllTests.dir/characterTest.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/characterTest.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/characterTest.cpp
 CMakeFiles/runAllTests.dir/characterTest.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/runAllTests.dir/characterTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/runAllTests.dir/characterTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/characterTest.cpp.o -MF CMakeFiles/runAllTests.dir/characterTest.cpp.o.d -o CMakeFiles/runAllTests.dir/characterTest.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/characterTest.cpp
 
 CMakeFiles/runAllTests.dir/characterTest.cpp.i: cmake_force
@@ -128,7 +114,7 @@ CMakeFiles/runAllTests.dir/characterTest.cpp.s: cmake_force
 CMakeFiles/runAllTests.dir/elementTest.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/elementTest.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/elementTest.cpp
 CMakeFiles/runAllTests.dir/elementTest.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/runAllTests.dir/elementTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/runAllTests.dir/elementTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/elementTest.cpp.o -MF CMakeFiles/runAllTests.dir/elementTest.cpp.o.d -o CMakeFiles/runAllTests.dir/elementTest.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/elementTest.cpp
 
 CMakeFiles/runAllTests.dir/elementTest.cpp.i: cmake_force
@@ -142,7 +128,7 @@ CMakeFiles/runAllTests.dir/elementTest.cpp.s: cmake_force
 CMakeFiles/runAllTests.dir/enemyFactoryTest.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/enemyFactoryTest.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/enemyFactoryTest.cpp
 CMakeFiles/runAllTests.dir/enemyFactoryTest.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/runAllTests.dir/enemyFactoryTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/runAllTests.dir/enemyFactoryTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/enemyFactoryTest.cpp.o -MF CMakeFiles/runAllTests.dir/enemyFactoryTest.cpp.o.d -o CMakeFiles/runAllTests.dir/enemyFactoryTest.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/enemyFactoryTest.cpp
 
 CMakeFiles/runAllTests.dir/enemyFactoryTest.cpp.i: cmake_force
@@ -156,7 +142,7 @@ CMakeFiles/runAllTests.dir/enemyFactoryTest.cpp.s: cmake_force
 CMakeFiles/runAllTests.dir/enemyTest.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/enemyTest.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/enemyTest.cpp
 CMakeFiles/runAllTests.dir/enemyTest.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/runAllTests.dir/enemyTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/runAllTests.dir/enemyTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/enemyTest.cpp.o -MF CMakeFiles/runAllTests.dir/enemyTest.cpp.o.d -o CMakeFiles/runAllTests.dir/enemyTest.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/enemyTest.cpp
 
 CMakeFiles/runAllTests.dir/enemyTest.cpp.i: cmake_force
@@ -170,7 +156,7 @@ CMakeFiles/runAllTests.dir/enemyTest.cpp.s: cmake_force
 CMakeFiles/runAllTests.dir/gameManagerTest.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/gameManagerTest.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/gameManagerTest.cpp
 CMakeFiles/runAllTests.dir/gameManagerTest.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/runAllTests.dir/gameManagerTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/runAllTests.dir/gameManagerTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/gameManagerTest.cpp.o -MF CMakeFiles/runAllTests.dir/gameManagerTest.cpp.o.d -o CMakeFiles/runAllTests.dir/gameManagerTest.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/gameManagerTest.cpp
 
 CMakeFiles/runAllTests.dir/gameManagerTest.cpp.i: cmake_force
@@ -184,7 +170,7 @@ CMakeFiles/runAllTests.dir/gameManagerTest.cpp.s: cmake_force
 CMakeFiles/runAllTests.dir/playerClassTest.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/playerClassTest.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/playerClassTest.cpp
 CMakeFiles/runAllTests.dir/playerClassTest.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/runAllTests.dir/playerClassTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/runAllTests.dir/playerClassTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/playerClassTest.cpp.o -MF CMakeFiles/runAllTests.dir/playerClassTest.cpp.o.d -o CMakeFiles/runAllTests.dir/playerClassTest.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/playerClassTest.cpp
 
 CMakeFiles/runAllTests.dir/playerClassTest.cpp.i: cmake_force
@@ -198,7 +184,7 @@ CMakeFiles/runAllTests.dir/playerClassTest.cpp.s: cmake_force
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Attribute.cpp.i: cmake_force
@@ -212,7 +198,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/BattleSystem.cpp.i: cmake_force
@@ -226,7 +212,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Character.cpp.i: cmake_force
@@ -240,7 +226,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Element.cpp.i: cmake_force
@@ -254,7 +240,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/Enemy.cpp.i: cmake_force
@@ -268,7 +254,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.i: cmake_force
@@ -282,7 +268,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.i: cmake_force
@@ -296,7 +282,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.i: cmake_force
@@ -310,7 +296,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.i: cmake_force
@@ -324,7 +310,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.i: cmake_force
@@ -338,7 +324,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.i: cmake_force
@@ -352,7 +338,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.i: cmake_force
@@ -366,7 +352,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o: CMakeFiles/runAllTests.dir/flags.make
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o: /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o: CMakeFiles/runAllTests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o -MF CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o.d -o CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o -c /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp
 
 CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.i: cmake_force
@@ -379,7 +365,6 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
 
 # Object files for target runAllTests
 runAllTests_OBJECTS = \
-"CMakeFiles/runAllTests.dir/attackDataTest.cpp.o" \
 "CMakeFiles/runAllTests.dir/attributeTest.cpp.o" \
 "CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o" \
 "CMakeFiles/runAllTests.dir/characterTest.cpp.o" \
@@ -405,7 +390,6 @@ runAllTests_OBJECTS = \
 # External object files for target runAllTests
 runAllTests_EXTERNAL_OBJECTS =
 
-bin/runAllTests: CMakeFiles/runAllTests.dir/attackDataTest.cpp.o
 bin/runAllTests: CMakeFiles/runAllTests.dir/attributeTest.cpp.o
 bin/runAllTests: CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o
 bin/runAllTests: CMakeFiles/runAllTests.dir/characterTest.cpp.o
@@ -433,7 +417,7 @@ bin/runAllTests: lib/libgtest.a
 bin/runAllTests: lib/libgtest_main.a
 bin/runAllTests: lib/libgtest.a
 bin/runAllTests: CMakeFiles/runAllTests.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Linking CXX executable bin/runAllTests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Linking CXX executable bin/runAllTests"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/runAllTests.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

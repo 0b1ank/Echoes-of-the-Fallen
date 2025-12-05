@@ -126,6 +126,8 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/RewardSystem.hpp \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/PlayerCreation.hpp \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/fighter/Knight.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/PlayerClass.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/fighter/../PlayerClass.hpp \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/ranger/Ranger.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/mage/Sorcerer.hpp
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/ranger/../PlayerClass.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/mage/Sorcerer.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/mage/../PlayerClass.hpp

@@ -195,14 +195,13 @@ void BattleSystem::attackMenu() {
 }
 
 void BattleSystem::printStatus() {
-    cout << "\n========================================\n";
-    cout << player->getName() << " (You)\n";
-    cout << "  HP: " << player->getAttributes().getHealth() << "/" << player->getAttributes().getMaxHealth();
-    cout << " | Energy: " << player->getAttributes().getEnergy() << "/" << player->getAttributes().getMaxEnergy() << "\n";
-    cout << "  Element: " << player->getElement().getType() << "\n";
-    cout << "----------------------------------------\n";
-    cout << enemy->getName() << " (Enemy)\n";
-    cout << "  HP: " << enemy->getAttributes().getHealth() << "/" << enemy->getAttributes().getMaxHealth() << "\n";
-    cout << "  Element: " << enemy->getElement().getType() << "\n";
-    cout << "========================================\n";
+    std::cout << "------------------------------------------\n";
+    std::cout << player->getName() << " (HP: " << player->getAttributes().getHealth() << "/" << player->getAttributes().getMaxHealth() 
+              << " | Energy: " << player->getAttributes().getEnergy() << "/" << player->getAttributes().getMaxEnergy() << ")\n";
+    std::cout << enemy->getName() << " (HP: " << enemy->getAttributes().getHealth() << "/" << enemy->getAttributes().getMaxHealth() << ")\n";
+    std::cout << "------------------------------------------\n";
+}
+
+int BattleSystem::getTurnCount() const {
+    return turnCount;
 }

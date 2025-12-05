@@ -1,20 +1,16 @@
 #include "gtest/gtest.h"
-#include "../header/EnemyFactory.hpp"
+#include "../header/Enemy.hpp"
 
-TEST(EnemyFactoryTest, ConstructorTest){
-    EnemyFactory enemyFactory;
-    EXPECT_EQ(enemyFactory.getEnemy(), "");
+TEST(EnemyTest, ConstructorTest){
+    Enemy enemy(1);
+    EXPECT_EQ(enemy.getRankName(), "Goblin Minion");
+    EXPECT_EQ(enemy.getRewardPoints(), 1);
+    EXPECT_EQ(enemy.getTeam(), "Enemy");
 }
 
-TEST(EnemyFactoryTest, SetEnemyTest){
-    EnemyFactory enemyFactory;
-    enemyFactory.setEnemy("Enemy");
-    EXPECT_EQ(enemyFactory.getEnemy(), "Enemy");
-}   
-
-TEST(EnemyFactoryTest, CreateEnemyTest){
-    EnemyFactory enemyFactory;
-    enemyFactory.setEnemy("Enemy");
-    EXPECT_EQ(enemyFactory.createEnemy(), "Enemy");
+TEST(EnemyTest, StatsInitializationTest){
+    Enemy enemy(1);
+    EXPECT_GT(enemy.getAttributes().getHealth(), 0);
+    EXPECT_GT(enemy.getAttributes().getDamage(), 0);
 }
 

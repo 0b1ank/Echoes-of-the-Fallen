@@ -23,6 +23,9 @@ public:
     void nextBattle();
     void gameOver();
     void endGame();
+    
+    int getCurrentLevel() const;
+    Player* getPlayer() const;
 };
 
 #endif

@@ -226,30 +226,6 @@ gtest_main/fast:
 	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest_main.dir/build.make googletest/googletest/CMakeFiles/gtest_main.dir/build
 .PHONY : gtest_main/fast
 
-attackDataTest.o: attackDataTest.cpp.o
-.PHONY : attackDataTest.o
-
-# target to build an object file
-attackDataTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/attackDataTest.cpp.o
-.PHONY : attackDataTest.cpp.o
-
-attackDataTest.i: attackDataTest.cpp.i
-.PHONY : attackDataTest.i
-
-# target to preprocess a source file
-attackDataTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/attackDataTest.cpp.i
-.PHONY : attackDataTest.cpp.i
-
-attackDataTest.s: attackDataTest.cpp.s
-.PHONY : attackDataTest.s
-
-# target to generate assembly for a file
-attackDataTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/attackDataTest.cpp.s
-.PHONY : attackDataTest.cpp.s
-
 attributeTest.o: attributeTest.cpp.o
 .PHONY : attributeTest.o
 
@@ -771,9 +747,6 @@ help:
 	@echo "... gtest"
 	@echo "... gtest_main"
 	@echo "... runAllTests"
-	@echo "... attackDataTest.o"
-	@echo "... attackDataTest.i"
-	@echo "... attackDataTest.s"
 	@echo "... attributeTest.o"
 	@echo "... attributeTest.i"
 	@echo "... attributeTest.s"

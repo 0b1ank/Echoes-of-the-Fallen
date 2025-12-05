@@ -25,6 +25,8 @@ public:
 
     void attackMenu();
     void printStatus();
+
+    int getTurnCount() const;
 };
 
 #endif

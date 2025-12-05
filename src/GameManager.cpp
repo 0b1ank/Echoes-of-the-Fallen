@@ -169,3 +169,11 @@ void GameManager::endGame() {
         std::cout << "\nThanks for playing Echoes of the Fallen!\n";
     }
 }
+
+int GameManager::getCurrentLevel() const {
+    return currentLevel;
+}
+
+Player* GameManager::getPlayer() const {
+    return player;
+}

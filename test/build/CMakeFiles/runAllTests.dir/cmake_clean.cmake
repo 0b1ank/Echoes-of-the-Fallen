@@ -1,6 +1,4 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/runAllTests.dir/attackDataTest.cpp.o"
-  "CMakeFiles/runAllTests.dir/attackDataTest.cpp.o.d"
   "CMakeFiles/runAllTests.dir/attributeTest.cpp.o"
   "CMakeFiles/runAllTests.dir/attributeTest.cpp.o.d"
   "CMakeFiles/runAllTests.dir/battleSystemTest.cpp.o"
