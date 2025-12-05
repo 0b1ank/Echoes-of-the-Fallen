@@ -51,61 +51,80 @@ bool BattleSystem::checkVictory() {
 }
 
 void BattleSystem::playerTurn() {
-    cout << "\n--- PLAYER TURN " << turnCount << " ---\n";
-    cout << "Choose an action:\n";
-    cout << "1 - Attack\n";
-    cout << "2 - Defend (Costs 8 energy)\n";
-    cout << "3 - Heal (Costs 10 energy)\n";
-    cout << "4 - Rest (Recover 30 energy)\n";
-    cout << "> ";
+    bool turnActionCompleted = false;
+    
+    while (!turnActionCompleted) {
+        cout << "\n--- PLAYER TURN " << turnCount << " ---\n";
+        cout << "Choose an action:\n";
+        cout << "1 - Attack\n";
+        cout << "2 - Defend (Costs 8 energy)\n";
+        cout << "3 - Heal (Costs 10 energy)\n";
+        cout << "4 - Rest (Recover 30 energy)\n";
+        cout << "> ";
 
-    int choice;
-    cin >> choice;
+        int choice;
+        cin >> choice;
 
-    switch (choice) {
-        case 1:
-            attackMenu();
-            break;
-
-        case 2: {
-            // FIXED: Check if enough energy
-            if (player->getAttributes().getEnergy() < 8) {
-                cout << "\n❌ Not enough energy to defend! (Need 8, have " 
-                     << player->getAttributes().getEnergy() << ")\n";
-                cout << "You lose your turn...\n";
-                break;
-            }
-            player->defend();
-            cout << "\n🛡️ You raise your guard, defense increased!\n";
-            break;
+        if (cin.fail()) {
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            cout << "❌ Invalid input! Please enter a number.\n";
+            continue;
         }
 
-        case 3: {
-            // FIXED: Check if enough energy
-            if (player->getAttributes().getEnergy() < 10) {
-                cout << "\n❌ Not enough energy to heal! (Need 10, have " 
-                     << player->getAttributes().getEnergy() << ")\n";
-                cout << "You lose your turn...\n";
+        switch (choice) {
+            case 1:
+                if (attackMenu()) {
+                    turnActionCompleted = true;
+                }
+                break;
+
+            case 2: {
+                // FIXED: Check if enough energy
+                if (player->getAttributes().getEnergy() < 8) {
+                    cout << "\n❌ Not enough energy to defend! (Need 8, have " 
+                         << player->getAttributes().getEnergy() << ")\n";
+                    cout << "You lose your turn...\n";
+                    turnActionCompleted = true;
+                    break;
+                }
+                player->defend();
+                cout << "\n🛡️ You raise your guard, defense increased!\n";
+                turnActionCompleted = true;
                 break;
             }
-            
-            int currentEnergy = player->getAttributes().getEnergy();
-            int maxEnergy = player->getAttributes().getMaxEnergy();
-            int healAmount = (25 * currentEnergy) / maxEnergy;
-            
-            player->heal();
-            cout << "\n💚 You healed yourself for " << healAmount << " HP!\n";
-            break;
+
+            case 3: {
+                // FIXED: Check if enough energy
+                if (player->getAttributes().getEnergy() < 10) {
+                    cout << "\n❌ Not enough energy to heal! (Need 10, have " 
+                         << player->getAttributes().getEnergy() << ")\n";
+                    cout << "You lose your turn...\n";
+                    turnActionCompleted = true;
+                    break;
+                }
+                
+                int currentEnergy = player->getAttributes().getEnergy();
+                int maxEnergy = player->getAttributes().getMaxEnergy();
+                int healAmount = (25 * currentEnergy) / maxEnergy;
+                
+                player->heal();
+                cout << "\n💚 You healed yourself for " << healAmount << " HP!\n";
+                turnActionCompleted = true;
+                break;
+            }
+
+            case 4:
+                player->rest();
+                cout << "\n⚡ You rest and regain 30 energy!\n";
+                turnActionCompleted = true;
+                break;
+
+            default:
+                cout << "❌ Invalid choice. You hesitate and lose your turn.\n";
+                turnActionCompleted = true;
+                break;
         }
-
-        case 4:
-            player->rest();
-            cout << "\n⚡ You rest and regain 30 energy!\n";
-            break;
-
-        default:
-            cout << "❌ Invalid choice. You hesitate and lose your turn.\n";
-            break;
     }
 }
 
@@ -164,7 +183,7 @@ int BattleSystem::calculateDamage(const AttackData& atk, const Element& defender
     return baseDamage;
 }
 
-void BattleSystem::attackMenu() {
+bool BattleSystem::attackMenu() {
     int choice;
     bool valid = false;
 
@@ -176,14 +195,19 @@ void BattleSystem::attackMenu() {
         
         int specialDmg = player->getAttributes().getDamage() * 2;
         cout << "2 - Special Attack (Costs 15 energy, deals up to " << specialDmg << " damage)\n";
+        cout << "3 - Back\n";
         cout << "> ";
         cin >> choice;
 
         if (cin.fail()) {
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
-            cout << "❌ Invalid input! Enter 1 or 2.\n";
+            cout << "❌ Invalid input! Enter 1, 2, or 3.\n";
             continue;
+        }
+        
+        if (choice == 3) {
+            return false;
         }
 
         AttackData atk;
@@ -215,7 +239,7 @@ void BattleSystem::attackMenu() {
             valid = true;
 
         } else {
-            cout << "❌ Invalid choice! Enter 1 or 2.\n";
+            cout << "❌ Invalid choice! Enter 1, 2, or 3.\n";
             continue;
         }
 
@@ -237,6 +261,8 @@ void BattleSystem::attackMenu() {
             cout << "🎯 Bullseye: Critical Hit!\n";
         }
     }
+    
+    return true;
 }
 
 void BattleSystem::printStatus() {
@@ -252,4 +278,8 @@ void BattleSystem::printStatus() {
     cout << " | Energy: " << enemy->getAttributes().getEnergy() << "/" << enemy->getAttributes().getMaxEnergy() << "\n";
     cout << "   Element: " << enemy->getElement().getType() << "\n";
     cout << "========================================\n";
+}
+
+int BattleSystem::getTurnCount() const {
+    return turnCount;
 }

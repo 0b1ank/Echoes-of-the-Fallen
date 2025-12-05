@@ -23,7 +23,7 @@ public:
     int calculateDamage(const AttackData& attack, const Element& defenderElement);
     bool checkVictory();
 
-    void attackMenu();
+    bool attackMenu();
     void printStatus();
 
     int getTurnCount() const;
