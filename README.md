@@ -192,9 +192,14 @@ For the second change, I used open-closed principle. I removed parameters in the
 
 ### Final deliverable
  ## Screenshots
- > MAKE SURE TO DO THESE!!!!!!
-
-
+ <img width="1248" height="832" alt="image" src="https://github.com/user-attachments/assets/d9ec0e5e-8829-4f5d-ac7e-802b9c804a44" />
+ <img width="690" height="440" alt="image" src="https://github.com/user-attachments/assets/375d7f95-61ed-4bae-8e86-ae8100328394" />
+ <img width="1150" height="942" alt="image" src="https://github.com/user-attachments/assets/716f6d5b-db64-4122-a16a-80f2fad96b5d" />
+ <img width="862" height="446" alt="image" src="https://github.com/user-attachments/assets/f0ff3b19-491a-4863-aa0a-23c61d7ab1f7" />
+ <img width="870" height="494" alt="image" src="https://github.com/user-attachments/assets/53869120-564a-4791-ac68-cc38f59473ef" />
+ <img width="642" height="498" alt="image" src="https://github.com/user-attachments/assets/2c71e067-d56b-4b51-a9f9-882d6bd1aa1c" />
+ <img width="598" height="456" alt="image" src="https://github.com/user-attachments/assets/5fa62f38-019c-4955-983c-9c0b942db0e6" />
+ <img width="914" height="846" alt="image" src="https://github.com/user-attachments/assets/0ea6d9d6-a61c-4d65-9b61-44f0ad342779" />
 
 
 
