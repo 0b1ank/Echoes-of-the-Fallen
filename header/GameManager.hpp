@@ -7,11 +7,9 @@
 #include "RewardSystem.hpp"
 #include "PlayerCreation.hpp"
 
-class GameManager
-{
+class GameManager {
 private:
     Player* player;
-    EnemyFactory* enemyFactory;
     BattleSystem* battleSystem;
     RewardSystem* rewardSystem;
     PlayerCreation* playerCreation;
