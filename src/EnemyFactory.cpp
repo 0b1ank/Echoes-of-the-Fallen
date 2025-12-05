@@ -9,8 +9,7 @@ Enemy* EnemyFactory::generateEnemy(int currentStage) {
         return boss;
     }
 
-    int level = currentStage;
-    if (level > 3) level = 3;
+    int level = (rand() % 3) + 1;
 
     Enemy* enemy = new Enemy(level);
     assignElement(enemy);
