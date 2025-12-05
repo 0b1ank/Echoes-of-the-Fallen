@@ -199,7 +199,7 @@ For the second change, I used open-closed principle. I removed parameters in the
 
 
  ## Installation/Usage
- > Since this game uses a Console Line Interface (CLI), you have to clone this github repository using "git clone <repository>" in and IDE you prefer to use. Once you clone the repository into the preferred IDE, run the game through the executable, ./EchoesOfTheFallen. Once you run that, the game starts.
+ Since this game uses a Console Line Interface (CLI), you have to clone this github repository using "git clone <repository>" in and IDE you prefer to use. Once you clone the repository into the preferred IDE, run the game through the executable, ./EchoesOfTheFallen. Once you run that, the game starts.
 
  ## Testing
  Our testing was done through using gtest and creating tests for each class in a seperate .cpp test file. For example, playerCharacter.cpp has a playerCharacterTest.cpp and so on. We then tested our functions through valgrind, and ran our tests through our executable ./runAllTests. 
