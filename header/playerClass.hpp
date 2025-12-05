@@ -6,18 +6,24 @@
 
 class Player: public Character{
 private:
-string subclass;
-int echoes;
+    std::string subclass;
+    std::string team;
+    int echoes;
 
 public:
-Player();
-Player(string name, string team, string subclass, int echoes);
-void setClass(string playerOption);
+    Player();
+    Player(std::string name, std::string team, std::string subclass, int echoes);
+    void setClass(std::string playerOption);
+    void setTeam(std::string team);
+    std::string getTeam();
+
 void setStats();
-string getClass();
+std::string getClass();
 int getEchoes() const;
 void setEchoes(int echoes);
 void addEchoes(int echoes);
 void printAttributes();
 void spendEchoes(int echoes);
 };
+
+#endif

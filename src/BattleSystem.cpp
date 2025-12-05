@@ -1,6 +1,7 @@
 #include "../header/BattleSystem.hpp"
 #include <iostream>
 #include <limits>
+#include <algorithm>
 
 using namespace std;
 
@@ -153,6 +154,15 @@ void BattleSystem::attackMenu() {
         enemy->takeDamage(dmg);
 
         cout << "You dealt " << dmg << " damage!\n";
+
+        if (atk.isSiphon) {
+            int healAmount = dmg / 2;
+            int currentHealth = player->getAttributes().getHealth();
+            int maxHealth = player->getAttributes().getMaxHealth();
+            int newHealth = std::min(currentHealth + healAmount, maxHealth);
+            player->getAttributes().setHealth(newHealth);
+            cout << "You siphoned " << healAmount << " health!\n";
+        }
     }
 }
 

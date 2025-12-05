@@ -11,7 +11,7 @@ public:
 MageSub();
 
 void rollForSiphon();
-void attack(Character &target, int damage) override;
+    AttackData attack() override;
 
 };
 

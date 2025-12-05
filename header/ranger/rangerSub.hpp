@@ -11,7 +11,7 @@ public:
 RangerSub();
 
 void rollForBullseye();
-void attack(Character &target, int damage) override;
+    AttackData attack() override;
 
 };
 

@@ -1,8 +1,8 @@
-#include "fighterSub.hpp"
+#include "fighter/fighterSub.hpp"
 #include <random>
 #include <ctime>
 #include "playerClass.hpp"
-#include "characterClasses.hpp"
+
 using namespace std;
 
 FighterSub::FighterSub(){

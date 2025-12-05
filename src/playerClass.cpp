@@ -1,4 +1,7 @@
 #include "playerClass.hpp"
+#include <iostream>
+
+using namespace std;
 
 Player::Player(){
     subclass = "";
@@ -6,7 +9,7 @@ Player::Player(){
 }
 
 Player::Player(string name, string team, string subclass, int echoes){
-    setName(name);
+    this->name = name;
     setTeam(team);
     setClass(subclass);
     setEchoes(echoes);
@@ -15,6 +18,14 @@ Player::Player(string name, string team, string subclass, int echoes){
 
 void Player::setClass(string playerOption){
     subclass = playerOption;
+}
+
+void Player::setTeam(string team){
+    this->team = team;
+}
+
+string Player::getTeam(){
+    return team;
 }
 void Player::setStats(){
     //initial stats
@@ -84,6 +95,6 @@ void Player::printAttributes(){
     cout << "Energy: " << stats.getEnergy() << "/" << stats.getMaxEnergy() << endl;
     cout << "Echoes: " << getEchoes() << endl;
     cout << "Class: " << getClass() << endl;
-    cout << "Elemental Type: " << getElementalType() << endl;
+    cout << "Elemental Type: " << getElement().getType() << endl;
     cout << "----------------------------------------" << endl;
 }

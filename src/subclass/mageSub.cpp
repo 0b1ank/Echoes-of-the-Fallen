@@ -1,5 +1,6 @@
-#include "mageSub.hpp"
+#include "mage/mageSub.hpp"
 #include <random>
+#include "AttackData.hpp"
 #include <ctime>
 #include "playerClass.hpp"
 using namespace std;
@@ -18,20 +19,13 @@ void MageSub::rollForSiphon(){
   }
 }
 
-void MageSub::attack(Character &target, int damage){
+AttackData MageSub::attack(){
   rollForSiphon();
+  AttackData atk = Character::attack();
   if (Siphon){
     cout << "Mana Surge activated! " << getName() << " siphons health from the attack!" << endl;
-    Attribute enemyStats = target.getAttributes();
-    int dealtDamage = damage - enemyStats.getDefense();
-    Character::attack(target, damage);
-    if (dealtDamage < 0){
-      dealtDamage = 0;
-    }
-    stats.setHealth(stats.getHealth() + dealtDamage/2);
-  }
-  else{
-    Character::attack(target, damage);
+    atk.isSiphon = true;
   }
   Siphon = false;
+  return atk;
 }
