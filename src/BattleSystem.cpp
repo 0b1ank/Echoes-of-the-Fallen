@@ -71,10 +71,16 @@ void BattleSystem::playerTurn() {
             cout << "\nYou raise your guard, increasing defense!\n";
             break;
 
-        case 3:
+        case 3: {
+            // FIXED: Calculate heal amount before healing
+            int currentEnergy = player->getAttributes().getEnergy();
+            int maxEnergy = player->getAttributes().getMaxEnergy();
+            int healAmount = (15 * currentEnergy) / maxEnergy;
+            
             player->heal();
-            cout << "\nYou healed yourself for " << (15 * stats.getEnergy() / stats.getMaxEnergy()) << " HP!\n";
+            cout << "\nYou healed yourself for " << healAmount << " HP!\n";
             break;
+        }
 
         case 4:
             player->rest();

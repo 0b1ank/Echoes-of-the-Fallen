@@ -2,7 +2,7 @@
 #include <iostream>
 
 GameManager::GameManager() {
-    player = new Player();
+    player = nullptr;  // CHANGED: Start with nullptr
     rewardSystem = new RewardSystem();
     playerCreation = new PlayerCreation();
     currentLevel = 1;
@@ -10,7 +10,7 @@ GameManager::GameManager() {
 }
 
 GameManager::~GameManager() {
-    delete player;
+    if (player) delete player;
     delete rewardSystem;
     delete playerCreation;
     if (battleSystem) {
@@ -20,6 +20,7 @@ GameManager::~GameManager() {
 
 void GameManager::startGame() {
     // Print intro
+    std::cout << "\n\n";
     std::cout << "==============================================\n";
     std::cout << "       ECHOES OF THE FALLEN\n";
     std::cout << "==============================================\n\n";
@@ -29,11 +30,18 @@ void GameManager::startGame() {
     std::cout << "fragments of those echoes reawaken within new heroes: the Knight, Ranger, and Sorcerer.\n";
     std::cout << "\nYou are one of these heroes. Your journey begins now.\n\n";
 
-    playerCreation->selectClass(*player);
-    playerCreation->selectElement(*player);
-    playerCreation->setName(*player);
+    // Delete old player if restarting
+    if (player) {
+        delete player;
+    }
     
-    player->setTeam("Hero");  // Set player team
+    // Create player using PlayerCreation - returns Knight/Ranger/Sorcerer
+    player = playerCreation->createPlayer();
+    player->setTeam("Hero");
+
+    std::cout << "\n==============================================\n";
+    std::cout << "Your adventure begins...\n";
+    std::cout << "==============================================\n";
 
     nextBattle();
 }
@@ -129,10 +137,10 @@ void GameManager::gameOver() {
     if (choice == 'y' || choice == 'Y') {
         std::cout << "\nRestarting game...\n\n";
         
-        delete player;
-        player = new Player();
+        // Reset level counter
         currentLevel = 1;
         
+        // Restart creates new player
         startGame();
     } else {
         std::cout << "\nThanks for playing Echoes of the Fallen!\n";
@@ -155,8 +163,6 @@ void GameManager::endGame() {
     if (choice == 'y' || choice == 'Y') {
         std::cout << "\nRestarting game...\n\n";
         
-        delete player;
-        player = new Player();
         currentLevel = 1;
         startGame();
     } else {

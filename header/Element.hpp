@@ -1,5 +1,5 @@
-#ifndef ELEMENT_H
-#define ELEMENT_H
+#ifndef ELEMENT_HPP
+#define ELEMENT_HPP
 
 #include <string>
 
@@ -42,4 +42,4 @@ class Element {
         void setElement(string elementType);
 };
 
-#endif // ELEMENT_H
+#endif

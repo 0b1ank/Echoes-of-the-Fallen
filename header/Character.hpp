@@ -25,6 +25,7 @@ public:
     
     void setElement(Element e);
     void setTeam(const std::string& t);
+    void setName(const std::string& n);  // ADDED: This was missing
 
     bool isAlive() const;
 
