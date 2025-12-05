@@ -208,5 +208,5 @@ For the second change, I used open-closed principle. I removed parameters in the
  ## Installation/Usage
  > Instructions on installing and running your application
  ## Testing
- > How was your project tested/validated? If you used CI, you should have a "build passing" badge in this README.
+ Are testing was done through using gtest and creating tests for each class in a seperate .cpp test file. For example, playerCharacter.cpp has a playerCharacterTest.cpp and so on. We then tested our functions through valgrind, and ran our tests through our executable ./runAllTests. 
  
