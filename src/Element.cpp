@@ -41,8 +41,8 @@ void Element::setElement(string elementType) {
         strength = "Earth";
     } else if(elementType == "water") {
         type = "Water";
-        weakness = "Fire";
-        strength = "Earth";
+        weakness = "Earth";
+        strength = "Fire";
     } else if(elementType == "earth") {
         type = "Earth";
         weakness = "Air";

@@ -1,7 +1,7 @@
-CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.o: \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp \
+CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o: \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp \
  /usr/include/stdc-predef.h \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/playerClass.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/PlayerClass.hpp \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/Character.hpp \
  /usr/include/c++/8/string \
  /usr/include/c++/8/x86_64-redhat-linux/bits/c++config.h \

@@ -19,11 +19,13 @@ add_executable(runAllTests
     ../src/Element.cpp
     ../src/Enemy.cpp
     ../src/EnemyFactory.cpp
-    ../src/gameManager.cpp
-    ../src/playerClass.cpp
-    ../src/subclass/fighterSub.cpp
-    ../src/subclass/mageSub.cpp
-    ../src/subclass/rangerSub.cpp
+    ../src/GameManager.cpp
+    ../src/PlayerClass.cpp
+    ../src/PlayerCreation.cpp
+    ../src/RewardSystem.cpp
+    ../src/subclass/Knight.cpp
+    ../src/subclass/Sorcerer.cpp
+    ../src/subclass/Ranger.cpp
 )
 
 target_include_directories(runAllTests PUBLIC ../header)

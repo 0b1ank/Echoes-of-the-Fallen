@@ -1,5 +1,5 @@
-#include "../header/Ranger.hpp"
-#include "../header/AttackData.hpp"
+#include "ranger/Ranger.hpp"
+#include "AttackData.hpp"
 #include <iostream>
 #include <cstdlib>
 

@@ -1,8 +1,8 @@
-CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.o: \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp \
+CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o: \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp \
  /usr/include/stdc-predef.h \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/gameManager.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/playerClass.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/PlayerCreation.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/PlayerClass.hpp \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/Character.hpp \
  /usr/include/c++/8/string \
  /usr/include/c++/8/x86_64-redhat-linux/bits/c++config.h \
@@ -119,9 +119,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
  /usr/include/c++/8/bits/ostream.tcc /usr/include/c++/8/istream \
  /usr/include/c++/8/bits/istream.tcc \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/Element.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/EnemyFactory.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/Enemy.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/BattleSystem.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/AttackData.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/RewardSystem.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/PlayerCreation.hpp
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/fighter/Knight.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/PlayerClass.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/ranger/Ranger.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/mage/Sorcerer.hpp

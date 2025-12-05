@@ -1,4 +1,5 @@
 #include "../header/Enemy.hpp"
+#include "../header/AttackData.hpp"
 #include <iostream>
 
 Enemy::Enemy(int level) {

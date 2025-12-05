@@ -1,9 +1,9 @@
-CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.o: \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp \
+CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o: \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp \
  /usr/include/stdc-predef.h \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/ranger/rangerSub.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/playerClass.hpp \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/Character.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/GameManager.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/PlayerClass.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/Character.hpp \
  /usr/include/c++/8/string \
  /usr/include/c++/8/x86_64-redhat-linux/bits/c++config.h \
  /usr/include/bits/wordsize.h \
@@ -99,7 +99,7 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
  /usr/include/asm-generic/errno.h /usr/include/asm-generic/errno-base.h \
  /usr/include/bits/types/error_t.h \
  /usr/include/c++/8/bits/basic_string.tcc \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/Attribute.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/Attribute.hpp \
  /usr/include/c++/8/iostream /usr/include/c++/8/ostream \
  /usr/include/c++/8/ios /usr/include/c++/8/bits/ios_base.h \
  /usr/include/c++/8/bits/locale_classes.h \
@@ -118,35 +118,14 @@ CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-
  /usr/include/c++/8/bits/basic_ios.tcc \
  /usr/include/c++/8/bits/ostream.tcc /usr/include/c++/8/istream \
  /usr/include/c++/8/bits/istream.tcc \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/Element.hpp \
- /usr/include/c++/8/random /usr/include/c++/8/cmath /usr/include/math.h \
- /usr/include/bits/math-vector.h /usr/include/bits/libm-simd-decl-stubs.h \
- /usr/include/bits/flt-eval-method.h /usr/include/bits/fp-logb.h \
- /usr/include/bits/fp-fast.h \
- /usr/include/bits/mathcalls-helper-functions.h \
- /usr/include/bits/mathcalls.h /usr/include/bits/mathcalls-narrow.h \
- /usr/include/bits/iscanonical.h /usr/include/c++/8/bits/specfun.h \
- /usr/include/c++/8/tr1/gamma.tcc \
- /usr/include/c++/8/tr1/special_function_util.h \
- /usr/include/c++/8/tr1/bessel_function.tcc \
- /usr/include/c++/8/tr1/special_function_util.h \
- /usr/include/c++/8/tr1/beta_function.tcc \
- /usr/include/c++/8/tr1/ell_integral.tcc \
- /usr/include/c++/8/tr1/exp_integral.tcc \
- /usr/include/c++/8/tr1/hypergeometric.tcc \
- /usr/include/c++/8/tr1/legendre_function.tcc \
- /usr/include/c++/8/tr1/modified_bessel_func.tcc \
- /usr/include/c++/8/tr1/poly_hermite.tcc \
- /usr/include/c++/8/tr1/poly_laguerre.tcc \
- /usr/include/c++/8/tr1/riemann_zeta.tcc /usr/include/c++/8/bits/random.h \
- /usr/include/c++/8/vector /usr/include/c++/8/bits/stl_construct.h \
- /usr/include/c++/8/bits/stl_uninitialized.h /usr/include/c++/8/utility \
- /usr/include/c++/8/bits/stl_relops.h \
- /usr/include/c++/8/bits/stl_vector.h \
- /usr/include/c++/8/bits/stl_bvector.h /usr/include/c++/8/bits/vector.tcc \
- /usr/include/c++/8/bits/uniform_int_dist.h \
- /usr/include/c++/8/x86_64-redhat-linux/bits/opt_random.h \
- /usr/include/c++/8/bits/random.tcc /usr/include/c++/8/numeric \
- /usr/include/c++/8/bits/stl_numeric.h \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/AttackData.hpp \
- /usr/include/c++/8/ctime
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/Element.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/EnemyFactory.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/Enemy.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/BattleSystem.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/AttackData.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/RewardSystem.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/PlayerCreation.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/fighter/Knight.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/PlayerClass.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/ranger/Ranger.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/../header/mage/Sorcerer.hpp

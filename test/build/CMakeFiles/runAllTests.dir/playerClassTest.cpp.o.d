@@ -211,7 +211,7 @@ CMakeFiles/runAllTests.dir/playerClassTest.cpp.o: \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/googletest/googletest/include/gtest/gtest-typed-test.h \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/googletest/googletest/include/gtest/gtest_pred_impl.h \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/googletest/googletest/include/gtest/gtest_prod.h \
- /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/playerClass.hpp \
+ /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/PlayerClass.hpp \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/Character.hpp \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/Attribute.hpp \
  /home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/test/../header/Element.hpp

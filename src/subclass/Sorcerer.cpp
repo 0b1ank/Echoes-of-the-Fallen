@@ -1,5 +1,5 @@
-#include "../header/Sorcerer.hpp"
-#include "../header/AttackData.hpp"
+#include "mage/Sorcerer.hpp"
+#include "AttackData.hpp"
 #include <iostream>
 #include <cstdlib>
 

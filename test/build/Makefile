@@ -562,125 +562,173 @@ home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFa
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.s
 .PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.cpp.s
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.o
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.o
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.o
 
 # target to build an object file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.o
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.o
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.o
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.i
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.i
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.i
 
 # target to preprocess a source file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.i
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.i
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.i
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.s
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.s
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.s
 
 # target to generate assembly for a file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.s
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.cpp.s
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.cpp.s
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.o
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.o
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.o
 
 # target to build an object file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.o
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.o
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.o
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.i
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.i
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.i
 
 # target to preprocess a source file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.i
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.i
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.i
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.s
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.s
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.s
 
 # target to generate assembly for a file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.s
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.cpp.s
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.cpp.s
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.o
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.o
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.o
 
 # target to build an object file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.o
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.o
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.o
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.i
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.i
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.i
 
 # target to preprocess a source file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.i
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.i
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.i
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.s
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.s
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.s
 
 # target to generate assembly for a file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.s
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.cpp.s
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.cpp.s
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.o
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.o
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.o
 
 # target to build an object file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.o
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.o
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.o
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.i
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.i
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.i
 
 # target to preprocess a source file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.i
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.i
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.i
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.s
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.s
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.s
 
 # target to generate assembly for a file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.s
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.cpp.s
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.cpp.s
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.o
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.o
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.o
 
 # target to build an object file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.o
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.o
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.o
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.i
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.i
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.i
 
 # target to preprocess a source file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.i
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.i
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.i
 
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.s
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.s
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.s
 
 # target to generate assembly for a file
-home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.s
-.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.cpp.s
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.cpp.s
+
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.o
+
+# target to build an object file
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.o
+
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.i
+
+# target to preprocess a source file
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.i
+
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.s
+
+# target to generate assembly for a file
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.cpp.s
+
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.o: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.o
+
+# target to build an object file
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.o
+
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.i: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.i
+
+# target to preprocess a source file
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.i
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.i
+
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.s: home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.s
+
+# target to generate assembly for a file
+home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/runAllTests.dir/build.make CMakeFiles/runAllTests.dir/home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.s
+.PHONY : home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.cpp.s
 
 playerClassTest.o: playerClassTest.cpp.o
 .PHONY : playerClassTest.o
@@ -765,21 +813,27 @@ help:
 	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.o"
 	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.i"
 	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/EnemyFactory.s"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.o"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.i"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/gameManager.s"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.o"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.i"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/playerClass.s"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.o"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.i"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/fighterSub.s"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.o"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.i"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/mageSub.s"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.o"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.i"
-	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/rangerSub.s"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.o"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.i"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/GameManager.s"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.o"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.i"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerClass.s"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.o"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.i"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/PlayerCreation.s"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.o"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.i"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/RewardSystem.s"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.o"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.i"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Knight.s"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.o"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.i"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Ranger.s"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.o"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.i"
+	@echo "... home/csmajs/lzhou076/final-project-atrua002-rpuli007-skoth017-0b1ank/src/subclass/Sorcerer.s"
 	@echo "... playerClassTest.o"
 	@echo "... playerClassTest.i"
 	@echo "... playerClassTest.s"

@@ -2,9 +2,9 @@
 #define PLAYERCREATION_HPP
 
 #include "PlayerClass.hpp"
-#include "Knight.hpp"
-#include "Ranger.hpp"
-#include "Sorcerer.hpp"
+#include "fighter/Knight.hpp"
+#include "ranger/Ranger.hpp"
+#include "mage/Sorcerer.hpp"
 #include "Element.hpp"
 #include <string>
 

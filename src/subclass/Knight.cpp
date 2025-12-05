@@ -1,4 +1,4 @@
-#include "../header/Knight.hpp"
+#include "fighter/Knight.hpp"
 #include <iostream>
 #include <cstdlib>
 

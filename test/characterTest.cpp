@@ -1,19 +1,20 @@
 
 #include "gtest/gtest.h"
 #include "../header/Character.hpp"
+#include "../header/AttackData.hpp"
 
 TEST(CharacterTest, ConstructorTest){
     Character character;
     EXPECT_EQ(character.getName(), "");
     EXPECT_EQ(character.getTeam(), "");
-    EXPECT_EQ(character.getElementalType().getType(), "No Element");
-    EXPECT_EQ(character.getAttributes().getHealth(), 0);
-    EXPECT_EQ(character.getAttributes().getDefense(), 0);
-    EXPECT_EQ(character.getAttributes().getDamage(), 0);
-    EXPECT_EQ(character.getAttributes().getSpeed(), 0);
-    EXPECT_EQ(character.getAttributes().getEnergy(), 0);
-     EXPECT_EQ(character.getAttributes().getMaxHealth(), 0);
-      EXPECT_EQ(character.getAttributes().getMaxEnergy(), 0);
+    EXPECT_EQ(character.getElement().getType(), "No Element");
+    EXPECT_EQ(character.getAttributes().getHealth(), 100);
+    EXPECT_EQ(character.getAttributes().getDefense(), 10);
+    EXPECT_EQ(character.getAttributes().getDamage(), 10);
+    EXPECT_EQ(character.getAttributes().getSpeed(), 10);
+    EXPECT_EQ(character.getAttributes().getEnergy(), 50);
+     EXPECT_EQ(character.getAttributes().getMaxHealth(), 100);
+      EXPECT_EQ(character.getAttributes().getMaxEnergy(), 50);
 }
 TEST(CharacterTest, SetNameTest){
     Character character;
@@ -27,10 +28,10 @@ TEST(CharacterTest, SetTeamTest){
 }
 TEST(CharacterTest, SetElementalTypeTest){
     Character character;
-    elementalType type;
+    Element type;
     type.setElement("Fire");
-    character.setElementalType(type);
-    EXPECT_EQ(character.getElementalType().getType(), "Fire");
+    character.setElement(type);
+    EXPECT_EQ(character.getElement().getType(), "Fire");
 }
 TEST(CharacterTest, SetAttributesTest){
   Character character;
@@ -42,7 +43,7 @@ TEST(CharacterTest, SetAttributesTest){
   stats.setEnergy(10);
   stats.setMaxHealth(100);
   stats.setMaxEnergy(10);
-  character.setAttributes(stats);
+  character.getAttributes() = stats;
   EXPECT_EQ(character.getAttributes().getHealth(), 100);
 }
 TEST(CharacterTest, TakeDamageTest){
@@ -55,8 +56,8 @@ TEST(CharacterTest, TakeDamageTest){
     stats.setEnergy(10);
     stats.setMaxHealth(100);
     stats.setMaxEnergy(10);
-    character.setAttributes(stats);
-    character.takeDamage(10);
+    character.getAttributes() = stats;
+    character.takeDamage(20);
     EXPECT_EQ(character.getAttributes().getHealth(), 90);
 }
 
@@ -70,7 +71,7 @@ TEST(CharacterTest, IsAliveTest){
     stats.setEnergy(10);
     stats.setMaxHealth(100);
     stats.setMaxEnergy(10);
-    character.setAttributes(stats);
+    character.getAttributes() = stats;
     EXPECT_TRUE(character.isAlive());
 }
 TEST(CharacterTest, AttackTest){
@@ -79,16 +80,17 @@ TEST(CharacterTest, AttackTest){
     Attribute stats;
     stats.setHealth(100);
     stats.setDefense(10);
-    stats.setDamage(10);
+    stats.setDamage(20);
     stats.setSpeed(10);
     stats.setEnergy(10);
     stats.setMaxHealth(100);
     stats.setMaxEnergy(10);
-    character.setAttributes(stats);
-    target.setAttributes(stats);
-    character.attack(target, 10);
+    character.getAttributes() = stats;
+    target.getAttributes() = stats;
+    AttackData data = character.attack();
+    target.takeDamage(data.damage);
     EXPECT_EQ(target.getAttributes().getHealth(), 90);
-    EXPECT_EQ(character.getAttributes().getEnergy(), 10);
+    EXPECT_EQ(character.getAttributes().getEnergy(), 5);
     }
 
     TEST(CharacterTest, SpecialAttackTest){
@@ -97,22 +99,22 @@ TEST(CharacterTest, AttackTest){
      Attribute stats;
      stats.setHealth(100);
      stats.setDefense(10);
-     stats.setDamage(10);
+     stats.setDamage(20);
      stats.setSpeed(10);
      stats.setEnergy(10);
      stats.setMaxHealth(100);
      stats.setMaxEnergy(10);
-     character.setAttributes(stats);
-     target.setAttributes(stats);
-     character.specialAttack(target, 10, 5);
-     EXPECT_EQ(target.getAttributes().getHealth(), 85);
-     EXPECT_EQ(character.getAttributes().getEnergy(), 5);
+     character.getAttributes() = stats;
+     target.getAttributes() = stats;
+     AttackData data = character.specialAttack();
+     target.takeDamage(data.damage);
+     EXPECT_EQ(target.getAttributes().getHealth(), 80);
+     EXPECT_EQ(character.getAttributes().getEnergy(), 0); // 10 - 20 < 0 -> 0
     }
 
     TEST(CharacterTest, DefendTest){
      Character character;
      Attribute stats;
-     Attribute stats;
      stats.setHealth(100);
      stats.setDefense(10);
      stats.setDamage(10);
@@ -120,16 +122,15 @@ TEST(CharacterTest, AttackTest){
      stats.setEnergy(10);
      stats.setMaxHealth(100);
      stats.setMaxEnergy(10);
-     character.setAttributes(stats);
-     character.defend(10);
+     character.getAttributes() = stats;
+     character.defend();
      EXPECT_EQ(character.getAttributes().getDefense(), 20);
-     EXPECT_EQ(character.getAttributes().getEnergy(), 10);
+     EXPECT_EQ(character.getAttributes().getEnergy(), 0);
     }
 
     TEST(CharacterTest, HealTest){
      Character character;
      Attribute stats;
-     Attribute stats;
      stats.setHealth(100);
      stats.setDefense(10);
      stats.setDamage(10);
@@ -137,14 +138,13 @@ TEST(CharacterTest, AttackTest){
      stats.setEnergy(10);
      stats.setMaxHealth(100);
      stats.setMaxEnergy(10);
-     character.setAttributes(stats);
-     character.heal(10);
-     EXPECT_EQ(character.getAttributes().getHealth(), 110);
+     character.getAttributes() = stats;
+     character.heal();
+     EXPECT_EQ(character.getAttributes().getHealth(), 100);
     }
      TEST(CharacterTest, RestTest){
      Character character;
      Attribute stats;
-     Attribute stats;
      stats.setHealth(100);
      stats.setDefense(10);
      stats.setDamage(10);
@@ -152,7 +152,7 @@ TEST(CharacterTest, AttackTest){
      stats.setEnergy(10);
      stats.setMaxHealth(100);
      stats.setMaxEnergy(10);
-     character.setAttributes(stats);
-     character.rest(10);
-     EXPECT_EQ(character.getAttributes().getEnergy(), 20);
+     character.getAttributes() = stats;
+     character.rest();
+     EXPECT_EQ(character.getAttributes().getEnergy(), 10); // 10 + 20 = 30, max 10 -> 10
      }
