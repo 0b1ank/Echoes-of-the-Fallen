@@ -192,10 +192,22 @@ For the second change, I used open-closed principle. I removed parameters in the
 
 ### Final deliverable
  ## Screenshots
- > MAKE SURE TO DO THESE!!!!!!
-
-
-
+ <img width="1248" height="832" alt="image" src="https://github.com/user-attachments/assets/d9ec0e5e-8829-4f5d-ac7e-802b9c804a44" />
+ <img width="690" height="440" alt="image" src="https://github.com/user-attachments/assets/375d7f95-61ed-4bae-8e86-ae8100328394" />
+ <img width="1150" height="942" alt="image" src="https://github.com/user-attachments/assets/716f6d5b-db64-4122-a16a-80f2fad96b5d" />
+ <img width="862" height="446" alt="image" src="https://github.com/user-attachments/assets/f0ff3b19-491a-4863-aa0a-23c61d7ab1f7" />
+ <img width="870" height="494" alt="image" src="https://github.com/user-attachments/assets/53869120-564a-4791-ac68-cc38f59473ef" />
+ <img width="642" height="498" alt="image" src="https://github.com/user-attachments/assets/2c71e067-d56b-4b51-a9f9-882d6bd1aa1c" />
+ <img width="598" height="456" alt="image" src="https://github.com/user-attachments/assets/5fa62f38-019c-4955-983c-9c0b942db0e6" />
+ <img width="914" height="846" alt="image" src="https://github.com/user-attachments/assets/0ea6d9d6-a61c-4d65-9b61-44f0ad342779" />
+ <img width="730" height="640" alt="image" src="https://github.com/user-attachments/assets/c8ba8a4f-c36a-4353-bd38-b66a96c8fed0" />
+ <img width="1132" height="720" alt="image" src="https://github.com/user-attachments/assets/507aabfb-08b9-43b7-9e9e-d058ee792b0a" />
+ <img width="874" height="700" alt="image" src="https://github.com/user-attachments/assets/2fbbe327-5dd6-4d5a-bbd1-1d3b5fab8a70" />
+ <img width="610" height="744" alt="image" src="https://github.com/user-attachments/assets/28a51fbb-c631-4743-b8c0-73e04c18d547" />
+ <img width="856" height="694" alt="image" src="https://github.com/user-attachments/assets/b1952b1a-e111-423b-8b99-5513ea6d7d2e" />
+ <img width="902" height="980" alt="image" src="https://github.com/user-attachments/assets/80dacc66-41c2-4217-b3f2-825789c9bd89" />
+ <img width="876" height="1252" alt="image" src="https://github.com/user-attachments/assets/45921fec-454c-4f43-9329-64e19a9f712c" />
+ <img width="1262" height="938" alt="image" src="https://github.com/user-attachments/assets/5573c23e-106f-43e9-8b47-5b0f3d34a2de" />
 
 
  ## Installation/Usage
