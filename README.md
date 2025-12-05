@@ -199,7 +199,12 @@ For the second change, I used open-closed principle. I removed parameters in the
 >  * Each team member should also submit the Peer Evaluation Form on Canvas for this final phase. In this form, you need to fill in the names of all team members, the percentage of work contributed by each member for the final phase, and a description of their contributions. Remember that each team member should submit the form individually.
  
  ## Screenshots
- > Screenshots of the input/output after running your application
+> <img width="1440" height="1028" alt="image" src="https://github.com/user-attachments/assets/4e14cc49-ef00-4e7e-b260-b54f77471f53" />
+> <img width="1462" height="996" alt="image" src="https://github.com/user-attachments/assets/a9c6b3a4-3ca3-4498-baa7-9fea9469a807" />
+> <img width="2088" height="850" alt="image" src="https://github.com/user-attachments/assets/e45da570-de9a-464b-af54-01a48563c187" />
+
+
+
  ## Installation/Usage
  > Instructions on installing and running your application
  ## Testing
