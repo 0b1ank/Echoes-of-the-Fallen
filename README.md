@@ -192,14 +192,15 @@ For the second change, I used open-closed principle. I removed parameters in the
 
 ### Final deliverable
  ## Screenshots
-> <img width="1440" height="1028" alt="image" src="https://github.com/user-attachments/assets/4e14cc49-ef00-4e7e-b260-b54f77471f53" />
-> <img width="1462" height="996" alt="image" src="https://github.com/user-attachments/assets/a9c6b3a4-3ca3-4498-baa7-9fea9469a807" />
-> <img width="2088" height="850" alt="image" src="https://github.com/user-attachments/assets/e45da570-de9a-464b-af54-01a48563c187" />
+ > MAKE SURE TO DO THESE!!!!!!
+
+
 
 
 
  ## Installation/Usage
- > Instructions on installing and running your application
+ > Since this game uses a Console Line Interface (CLI), you have to clone this github repository using "git clone <repository>" in and IDE you prefer to use. Once you clone the repository into the preferred IDE, run the game through the executable, ./EchoesOfTheFallen. Once you run that, the game starts.
+
  ## Testing
- Are testing was done through using gtest and creating tests for each class in a seperate .cpp test file. For example, playerCharacter.cpp has a playerCharacterTest.cpp and so on. We then tested our functions through valgrind, and ran our tests through our executable ./runAllTests. 
+ Our testing was done through using gtest and creating tests for each class in a seperate .cpp test file. For example, playerCharacter.cpp has a playerCharacterTest.cpp and so on. We then tested our functions through valgrind, and ran our tests through our executable ./runAllTests. 
  
