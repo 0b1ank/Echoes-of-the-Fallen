@@ -1,15 +1,34 @@
-#include "../header/RewardSystem.hpp"
+#include "RewardSystem.hpp"
 #include <iostream>
 #include <limits>
 
-using namespace std;
+using std::cin;
+using std::cout;
+
+namespace {
+
+struct UpgradeOption {
+    const char* label;
+    Stat stat;
+};
+
+const UpgradeOption UPGRADES[] = {
+    {"Health", Stat::Health},
+    {"Defense", Stat::Defense},
+    {"Damage", Stat::Damage},
+    {"Speed", Stat::Speed},
+    {"Energy", Stat::Energy},
+};
+constexpr int UPGRADE_COUNT = sizeof(UPGRADES) / sizeof(UPGRADES[0]);
+
+} // namespace
 
 void RewardSystem::awardEchoes(Player& player, const Enemy& enemy) {
     int points = enemy.getRewardPoints();
     player.addEchoes(points);
 
-    cout << "\nYou earned " << points << " echoes!" << endl;
-    cout << "Total Echoes: " << player.getEchoes() << endl;
+    cout << "\nYou earned " << points << " echoes!\n";
+    cout << "Total Echoes: " << player.getEchoes() << "\n";
 }
 
 void RewardSystem::upgradePlayer(Player& player) {
@@ -21,48 +40,32 @@ void RewardSystem::upgradePlayer(Player& player) {
     cout << "\n=== UPGRADE MENU ===\n";
     cout << "You currently have " << player.getEchoes() << " echoes.\n";
     cout << "Choose a stat to upgrade:\n";
-    cout << "1 - Health\n";
-    cout << "2 - Defense\n";
-    cout << "3 - Damage\n";
-    cout << "4 - Speed\n";
-    cout << "5 - Energy\n";
+    for (int i = 0; i < UPGRADE_COUNT; ++i) {
+        cout << i + 1 << " - " << UPGRADES[i].label << "\n";
+    }
     cout << "> ";
 
-    int choice;
+    // Both numbers are read before validating, so a bad stat choice still
+    // consumes the amount the player types next.
+    int choice = 0;
+    int amount = 0;
     cin >> choice;
-
     cout << "How many echoes do you want to spend? ";
-    int amount;
     cin >> amount;
 
     if (cin.fail() || amount <= 0 || amount > player.getEchoes()) {
         cin.clear();
-        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
         cout << "Invalid amount.\n";
         return;
     }
 
-    switch (choice) {
-        case 1:
-            player.getAttributes().upgradeAttribute("health", amount);
-            break;
-        case 2:
-            player.getAttributes().upgradeAttribute("defense", amount);
-            break;
-        case 3:
-            player.getAttributes().upgradeAttribute("damage", amount);
-            break;
-        case 4:
-            player.getAttributes().upgradeAttribute("speed", amount);
-            break;
-        case 5:
-            player.getAttributes().upgradeAttribute("energy", amount);
-            break;
-        default:
-            cout << "Invalid choice.\n";
-            return;
+    if (choice < 1 || choice > UPGRADE_COUNT) {
+        cout << "Invalid choice.\n";
+        return;
     }
 
+    player.getAttributes().upgrade(UPGRADES[choice - 1].stat, amount);
     player.spendEchoes(amount);
     cout << "\nUpgrade complete!\n";
 }

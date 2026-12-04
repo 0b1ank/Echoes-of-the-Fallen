@@ -1,11 +1,9 @@
-#include "../header/GameManager.hpp"
+#include "GameManager.hpp"
 #include <cstdlib>
 #include <ctime>
 
-int main()
-{
-    // Seed random number generator
-    srand(static_cast<unsigned int>(time(0)));
+int main() {
+    std::srand(static_cast<unsigned int>(std::time(nullptr)));
 
     GameManager game;
     game.startGame();

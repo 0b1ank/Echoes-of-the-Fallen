@@ -1,90 +1,58 @@
-#include "../header/Element.hpp"
-#include <iostream>
+#include "Element.hpp"
 #include <algorithm>
 #include <cctype>
 
-using std::cout;
-using std::endl;
-using std::cin;
-using std::transform;
+namespace {
 
-string Element::getType() const { return type; }
+const char* const NO_ELEMENT = "No Element";
 
-string Element::getWeakness() const { return weakness; }
+struct Matchup {
+    const char* type;
+    const char* weakness;
+    const char* strength;
+};
 
-string Element::getStrength() const { return strength; }
+const Matchup MATCHUPS[] = {
+    {"Fire", "Water", "Earth"},
+    {"Water", "Earth", "Fire"},
+    {"Earth", "Air", "Water"},
+    {"Air", "Fire", "Earth"},
+    {"Light", "Dark", "Dark"},
+    {"Dark", "Light", "Light"},
+};
 
-void Element::setType(string t) { type = t; }
-
-void Element::setWeakness(string w) { weakness = w; }
-
-void Element::setStrength(string s) { strength = s; }
-
-double Element::getDamageMultiplier(const Element& enemyElement) const {
-    string enemyType = enemyElement.getType();
-
-    if (enemyType == strength) {
-        return 2.0;
-    } else if (enemyType == weakness) {
-        return 0.5;
-    } else {
-        return 1.0;
-    }
+std::string toLower(std::string s) {
+    std::transform(s.begin(), s.end(), s.begin(), [](unsigned char c) { return std::tolower(c); });
+    return s;
 }
 
-void Element::setElement(string elementType) {
-    transform(elementType.begin(), elementType.end(), elementType.begin(), [](unsigned char c) { return std::tolower(c); });
+} // namespace
 
-    if (elementType == "fire") {
-        type = "Fire";
-        weakness = "Water";
-        strength = "Earth";
-    } else if(elementType == "water") {
-        type = "Water";
-        weakness = "Earth";
-        strength = "Fire";
-    } else if(elementType == "earth") {
-        type = "Earth";
-        weakness = "Air";
-        strength = "Water";
-    } else if(elementType == "air") {
-        type = "Air";
-        weakness = "Fire";
-        strength = "Earth";
-    } else if(elementType == "light") {
-        type = "Light";
-        weakness = "Dark";
-        strength = "Dark";
-    } else if(elementType == "dark") {
-        type = "Dark";
-        weakness = "Light";
-        strength = "Light";
-    } else {
-        type = "No Element";
-        weakness = "No Element";
-        strength = "No Element";
-    }
-}
+const char* const Element::NAMES[6] = {"Fire", "Water", "Earth", "Air", "Light", "Dark"};
 
-Element::Element() {
-    type = "No Element";
-    weakness = "No Element";
-    strength = "No Element";
-}
+Element::Element() : type(NO_ELEMENT), weakness(NO_ELEMENT), strength(NO_ELEMENT) {}
 
-Element::Element(const string& type, const string& weakness, const string& strength)
+Element::Element(const std::string& type, const std::string& weakness, const std::string& strength)
     : type(type), weakness(weakness), strength(strength) {}
 
-void Element::setFire() { setElement("Fire"); }
-void Element::setWater() { setElement("Water"); }
-void Element::setEarth() { setElement("Earth"); }
-void Element::setAir() { setElement("Air"); }
-void Element::setLight() { setElement("Light"); }
-void Element::setDark() { setElement("Dark"); }
+void Element::setElement(std::string elementType) {
+    elementType = toLower(elementType);
 
-bool Element::isFire() const { return type == "Fire"; }
-bool Element::isWater() const { return type == "Water"; }
-bool Element::isEarth() const { return type == "Earth"; }
-bool Element::isAir() const { return type == "Air"; }
-bool Element::isLight() const { return type == "Light"; }
-bool Element::isDark() const { return type == "Dark"; }
+    for (const Matchup& m : MATCHUPS) {
+        if (elementType == toLower(m.type)) {
+            type = m.type;
+            weakness = m.weakness;
+            strength = m.strength;
+            return;
+        }
+    }
+
+    type = weakness = strength = NO_ELEMENT;
+}
+
+double Element::getDamageMultiplier(const Element& other) const {
+    const std::string& otherType = other.type;
+    if (otherType == strength) return 2.0;
+    if (otherType == weakness) return 0.5;
+    return 1.0;
+}

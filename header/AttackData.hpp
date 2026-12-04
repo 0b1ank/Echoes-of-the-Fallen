@@ -3,7 +3,8 @@
 
 #include "Element.hpp"
 
-// Simple data container for carrying damage + element info
+// The result of an attack: how hard it hits, its element, and any class
+// ability that triggered.
 struct AttackData {
     int damage = 0;
     Element element;

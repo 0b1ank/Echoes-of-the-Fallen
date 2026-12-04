@@ -6,8 +6,8 @@
 
 class RewardSystem {
 public:
-    RewardSystem() = default;
     void awardEchoes(Player& player, const Enemy& enemy);
+    // Lets the player spend echoes on one stat, one point per echo.
     void upgradePlayer(Player& player);
 };
 

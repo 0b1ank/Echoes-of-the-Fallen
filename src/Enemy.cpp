@@ -1,121 +1,45 @@
-#include "../header/Enemy.hpp"
-#include "../header/AttackData.hpp"
-#include <iostream>
+#include "Enemy.hpp"
+#include "AttackData.hpp"
+
+namespace {
+
+struct Rank {
+    const char* name;
+    int reward;
+};
+
+Rank rankForLevel(int level) {
+    switch (level) {
+        case 1: return {"Goblin Minion", 1};
+        case 2: return {"Goblin General", 2};
+        case 3: return {"Goblin Chief", 3};
+        default: return {"Goblin", 1};
+    }
+}
+
+Attribute statsForLevel(int level) {
+    const int baseHealth = 60;
+    const int baseDefense = 3;
+    const int baseDamage = 12;
+    const int baseSpeed = 5;
+    const int baseEnergy = 50;
+
+    double multiplier = 1.0 + (level - 1) * 0.4;
+    auto scale = [multiplier](int base) { return static_cast<int>(base * multiplier); };
+
+    return Attribute(scale(baseHealth), scale(baseDefense), scale(baseDamage), scale(baseSpeed), scale(baseEnergy));
+}
+
+} // namespace
 
 Enemy::Enemy(int level)
-{
-    team = "Enemy";
+    : Enemy(rankForLevel(level).name, rankForLevel(level).name, rankForLevel(level).reward, statsForLevel(level)) {}
 
-    if (level == 1)
-    {
-        rankName = "Goblin Minion";
-        skillPointReward = 1;
-    }
-    else if (level == 2)
-    {
-        rankName = "Goblin General";
-        skillPointReward = 2;
-    }
-    else if (level == 3)
-    {
-        rankName = "Goblin Chief";
-        skillPointReward = 3;
-    }
-    else
-    {
-        rankName = "Goblin";
-        skillPointReward = 1;
-    }
+Enemy::Enemy(const std::string& name, const std::string& rankName, int reward, const Attribute& stats)
+    : Character(name, "Enemy", Element(), stats), rankName(rankName), skillPointReward(reward) {}
 
-    initStats(level);
-    this->name = rankName;
-}
+Boss::Boss() : Enemy("The Fallen One", "Boss", 10, Attribute(500, 20, 40, 20, 500)) {}
 
-void Enemy::initStats(int level)
-{
-    // FIXED: Slightly reduced base stats for balance
-    int baseHealth = 60; // Was 50
-    int baseDamage = 12; // Was 10
-    int baseDefense = 3; // Was 5 (reduced defense)
-    int baseSpeed = 5;
-    int baseEnergy = 50;
-
-    // FIXED: Reduced scaling multiplier
-    double multiplier = 1.0 + (level - 1) * 0.4; // Was 0.5
-
-    stats.setMaxHealth(static_cast<int>(baseHealth * multiplier));
-    stats.setHealth(stats.getMaxHealth());
-    stats.setDefense(static_cast<int>(baseDefense * multiplier));
-    stats.setDamage(static_cast<int>(baseDamage * multiplier));
-    stats.setSpeed(static_cast<int>(baseSpeed * multiplier));
-    stats.setMaxEnergy(static_cast<int>(baseEnergy * multiplier));
-    stats.setEnergy(stats.getMaxEnergy());
-}
-
-int Enemy::getRewardPoints() const
-{
-    return skillPointReward;
-}
-
-std::string Enemy::getRankName() const
-{
-    return rankName;
-}
-
-// Boss Implementation
-Boss::Boss() : Enemy(10)
-{
-    this->name = "The Fallen One";
-    this->rankName = "Boss";
-    this->skillPointReward = 10;
-    this->team = "Enemy";
-
-    // FIXED: Boss is still tough but more balanced
-    stats.setMaxHealth(500); // Was 1000, now 500
-    stats.setHealth(500);
-    stats.setDefense(20); // Was 50, now 20
-    stats.setDamage(40);  // Was 60, now 40
-    stats.setSpeed(20);
-    stats.setMaxEnergy(500);
-    stats.setEnergy(500);
-}
-
-void Boss::bossAttack(Character &target)
-{
-    std::cout << "\n💀 " << name << " unleashes a devastating BOSS ATTACK!\n";
-
-    AttackData bossAtk;
-    bossAtk.damage = stats.getDamage() * 2;
-    bossAtk.element = element;
-
-    double multiplier = element.getDamageMultiplier(target.getElement());
-    int finalDamage = static_cast<int>(bossAtk.damage * multiplier);
-
-    target.takeDamage(finalDamage);
-    std::cout << "💥 The boss deals " << finalDamage << " devastating damage!\n";
-}
-
-AttackData Boss::specialAttack()
-{
-    AttackData data;
-
-    int currentEnergy = stats.getEnergy();
-    int maxEnergy = stats.getMaxEnergy();
-
-    if (currentEnergy <= 0)
-    {
-        data.damage = stats.getDamage();
-        data.element = element;
-        return data;
-    }
-
-    double ratio = static_cast<double>(currentEnergy) / maxEnergy;
-    data.damage = static_cast<int>(stats.getDamage() * 2.0 * ratio);
-    data.element = element;
-
-    stats.setEnergy(currentEnergy - 30);
-    if (stats.getEnergy() < 0)
-        stats.setEnergy(0);
-
-    return data;
+AttackData Boss::specialAttack() {
+    return chargedAttack(stats.getDamage(), SPECIAL_COST);
 }

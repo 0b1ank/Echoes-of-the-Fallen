@@ -3,16 +3,12 @@
 
 #include "../PlayerClass.hpp"
 
-class Knight : public Player
-{
-private:
-    bool resilience;
-
+// Resilience: 25% chance to halve incoming damage.
+class Knight : public Player {
 public:
-    Knight();
+    static constexpr int RESILIENCE_CHANCE = 25;
 
-    void rollForResilience();
-    bool hasResilience();
+    Knight();
     void takeDamage(int damage) override;
 };
 

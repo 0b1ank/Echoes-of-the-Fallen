@@ -3,16 +3,12 @@
 
 #include "../PlayerClass.hpp"
 
-class Sorcerer : public Player
-{
-private:
-    bool siphon;
-
+// Siphon: 25% chance for a normal attack to heal for half the damage dealt.
+class Sorcerer : public Player {
 public:
-    Sorcerer();
+    static constexpr int SIPHON_CHANCE = 25;
 
-    void rollForSiphon();
-    bool hasSiphon();
+    Sorcerer();
     AttackData attack() override;
 };
 

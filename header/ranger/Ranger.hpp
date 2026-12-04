@@ -3,16 +3,12 @@
 
 #include "../PlayerClass.hpp"
 
-class Ranger : public Player
-{
-private:
-    bool bullseye;
-
+// Bullseye: 25% chance for a normal attack to deal double damage.
+class Ranger : public Player {
 public:
-    Ranger();
+    static constexpr int BULLSEYE_CHANCE = 25;
 
-    void rollForBullseye();
-    bool hasBullseye();
+    Ranger();
     AttackData attack() override;
 };
 

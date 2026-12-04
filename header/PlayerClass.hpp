@@ -4,29 +4,30 @@
 #include "Character.hpp"
 #include <string>
 
-class Player : public Character{
-    private:
-        std::string subclass;
-        std::string team;
-        int echoes;
+class Player : public Character {
+public:
+    Player();
+    Player(const std::string& name, const std::string& team, const std::string& subclass, int echoes);
 
-    public:
-        Player();
-        Player(std::string name, std::string team, std::string subclass, int echoes);
+    void setClass(const std::string& playerOption) { subclass = playerOption; }
+    std::string getClass() const { return subclass; }
 
-        void setClass(std::string playerOption);
-        void setTeam(std::string team);
-        std::string getTeam();
-        std::string getClass();
+    // Resets stats to the starting values for this player's class.
+    void setStats();
 
-        void setStats();
-        int getEchoes() const;
-        void setEchoes(int echoes);
-        void addEchoes(int echoes);
-        void spendEchoes(int echoes);
-        
-        void printAttributes();
-        void upgradeAttribute(const std::string& attributeName, int points);
+    int getEchoes() const { return echoes; }
+    void setEchoes(int amount) { echoes = amount; }
+    void addEchoes(int amount) { echoes += amount; }
+    // Does nothing if the player cannot afford `amount`.
+    void spendEchoes(int amount);
+
+protected:
+    // For hero subclasses: sets the class name, joins team "Hero", applies class stats.
+    explicit Player(const std::string& subclass);
+
+private:
+    std::string subclass;
+    int echoes = 0;
 };
 
 #endif

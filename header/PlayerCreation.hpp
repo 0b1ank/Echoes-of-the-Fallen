@@ -2,18 +2,15 @@
 #define PLAYERCREATION_HPP
 
 #include "PlayerClass.hpp"
-#include "fighter/Knight.hpp"
-#include "ranger/Ranger.hpp"
-#include "mage/Sorcerer.hpp"
-#include "Element.hpp"
-#include <string>
+#include <memory>
 
+// Walks the player through choosing a class, element and name.
 class PlayerCreation {
 public:
-    PlayerCreation() = default;
-
-    Player* createPlayer();  // NEW: Returns the correct subclass instance
+    // Returns a Knight, Ranger or Sorcerer; invalid choices fall back to Knight.
+    std::unique_ptr<Player> createPlayer();
     void setName(Player& player);
+    // Invalid choices fall back to Fire.
     void selectElement(Player& player);
 };
 

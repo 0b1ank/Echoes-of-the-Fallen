@@ -12,6 +12,8 @@ add_executable(runAllTests
     enemyTest.cpp
     gameManagerTest.cpp
     playerClassTest.cpp
+    ../src/AsciiArt.cpp
+    ../src/PixelArt.cpp
     ../src/Attribute.cpp
     ../src/BattleSystem.cpp
     ../src/Character.cpp
@@ -19,6 +21,7 @@ add_executable(runAllTests
     ../src/Enemy.cpp
     ../src/EnemyFactory.cpp
     ../src/GameManager.cpp
+    ../src/Input.cpp
     ../src/PlayerClass.cpp
     ../src/PlayerCreation.cpp
     ../src/RewardSystem.cpp

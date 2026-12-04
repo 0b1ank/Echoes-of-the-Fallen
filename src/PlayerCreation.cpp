@@ -1,54 +1,74 @@
-#include "../header/PlayerCreation.hpp"
+#include "PlayerCreation.hpp"
+#include "AsciiArt.hpp"
+#include "Input.hpp"
+#include "fighter/Knight.hpp"
+#include "mage/Sorcerer.hpp"
+#include "ranger/Ranger.hpp"
+#include <iomanip>
 #include <iostream>
 #include <limits>
+#include <string>
 
-using namespace std;
+using std::cin;
+using std::cout;
 
-Player* PlayerCreation::createPlayer() {
-    cout << "\n==============================================\n";
+namespace {
+
+const char* const RULE = "==============================================\n";
+
+struct ClassOption {
+    const char* name;
+    const char* summary;
+    const char* ability;
+    std::unique_ptr<Player> (*create)();
+    void (*printArt)();
+};
+
+const ClassOption CLASS_OPTIONS[] = {
+    {"Knight", "200 HP, 30 DEF, 30 DMG",
+     "Resilience (25% chance to take half damage)",
+     [] { return std::unique_ptr<Player>(new Knight()); }, AsciiArt::printKnight},
+    {"Ranger", "130 HP, 5 DEF, 35 DMG",
+     "Bullseye (25% chance to deal double damage)",
+     [] { return std::unique_ptr<Player>(new Ranger()); }, AsciiArt::printRanger},
+    {"Sorcerer", "120 HP, 5 DEF, 25 DMG, 100 Energy",
+     "Siphon (25% chance to steal 50% of damage as health)",
+     [] { return std::unique_ptr<Player>(new Sorcerer()); }, AsciiArt::printSorcerer},
+};
+constexpr int CLASS_COUNT = sizeof(CLASS_OPTIONS) / sizeof(CLASS_OPTIONS[0]);
+
+// Icons in the same order as Element::NAMES.
+const char* const ELEMENT_ICONS[] = {"🔥", "💧", "🌍", "💨", "✨", "🌑"};
+constexpr int ELEMENT_COUNT = sizeof(ELEMENT_ICONS) / sizeof(ELEMENT_ICONS[0]);
+
+} // namespace
+
+std::unique_ptr<Player> PlayerCreation::createPlayer() {
+    cout << "\n" << RULE;
     cout << "           CHARACTER CREATION\n";
-    cout << "==============================================\n";
-    
+    cout << RULE;
+
     cout << "\nChoose your class:\n";
-    cout << "1 - Knight (200 HP, 30 DEF, 30 DMG)\n";
-    cout << "   + Special: Resilience (25% chance to take half damage)\n\n";
-    
-    cout << "2 - Ranger (130 HP, 5 DEF, 35 DMG)\n";
-    cout << "   + Special: Bullseye (25% chance to deal double damage)\n\n";
-    
-    cout << "3 - Sorcerer (120 HP, 5 DEF, 25 DMG, 100 Energy)\n";
-    cout << "   + Special: Siphon (25% chance to steal 50% of damage as health)\n\n";
-    
+    for (int i = 0; i < CLASS_COUNT; ++i) {
+        const ClassOption& option = CLASS_OPTIONS[i];
+        cout << i + 1 << " - " << option.name << " (" << option.summary << ")\n";
+        cout << "   + Special: " << option.ability << "\n\n";
+    }
     cout << "> ";
 
     int choice = 0;
-    cin >> choice;
+    Input::readInt(choice);
 
-    if (cin.fail()) {
-        cin.clear();
-        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    const ClassOption* option = &CLASS_OPTIONS[0];
+    if (choice >= 1 && choice <= CLASS_COUNT) {
+        option = &CLASS_OPTIONS[choice - 1];
+        cout << "\n✅ You have chosen the " << option->name << " class!\n";
+    } else {
+        cout << "\n❌ Invalid choice. Defaulting to " << option->name << ".\n";
     }
 
-    Player* player = nullptr;
-
-    switch (choice) {
-        case 1:
-            player = new Knight();
-            cout << "\n✅ You have chosen the Knight class!\n";
-            break;
-        case 2:
-            player = new Ranger();
-            cout << "\n✅ You have chosen the Ranger class!\n";
-            break;
-        case 3:
-            player = new Sorcerer();
-            cout << "\n✅ You have chosen the Sorcerer class!\n";
-            break;
-        default:
-            cout << "\n❌ Invalid choice. Defaulting to Knight.\n";
-            player = new Knight();
-            break;
-    }
+    std::unique_ptr<Player> player = option->create();
+    option->printArt();
 
     selectElement(*player);
     setName(*player);
@@ -59,72 +79,43 @@ Player* PlayerCreation::createPlayer() {
 void PlayerCreation::setName(Player& player) {
     cout << "\nEnter your character's name: ";
 
-    string name;
-    cin.ignore(numeric_limits<streamsize>::max(), '\n');
-    getline(cin, name);
+    std::string name;
+    cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+    std::getline(cin, name);
 
     if (name.empty()) {
         name = "Unnamed Hero";
     }
 
     player.setName(name);
-    
     cout << "\n✅ Welcome, " << name << "!\n";
 }
 
 void PlayerCreation::selectElement(Player& player) {
-    cout << "\n==============================================\n";
+    cout << "\n" << RULE;
     cout << "Choose your elemental type:\n";
-    cout << "==============================================\n";
-    cout << "1 - 🔥 Fire   (Strong vs Earth, Weak vs Water)\n";
-    cout << "2 - 💧 Water  (Strong vs Fire, Weak vs Earth)\n";
-    cout << "3 - 🌍 Earth  (Strong vs Water, Weak vs Air)\n";
-    cout << "4 - 💨 Air    (Strong vs Earth, Weak vs Fire)\n";
-    cout << "5 - ✨ Light  (Strong vs Dark, Weak vs Dark)\n";
-    cout << "6 - 🌑 Dark   (Strong vs Light, Weak vs Light)\n";
+    cout << RULE;
+    for (int i = 0; i < ELEMENT_COUNT; ++i) {
+        Element element;
+        element.setElement(Element::NAMES[i]);
+        cout << i + 1 << " - " << ELEMENT_ICONS[i] << " " << std::left << std::setw(7) << element.getType()
+             << "(Strong vs " << element.getStrength() << ", Weak vs " << element.getWeakness() << ")\n";
+    }
+    cout << std::right;
     cout << "\nType advantage = 2x damage!\n";
     cout << "Type disadvantage = 0.5x damage!\n";
     cout << "> ";
 
     int choice = 0;
-    cin >> choice;
-
-    if (cin.fail()) {
-        cin.clear();
-        cin.ignore(numeric_limits<streamsize>::max(), '\n');
-    }
+    Input::readInt(choice);
 
     Element element;
-
-    switch (choice) {
-        case 1: 
-            element.setFire(); 
-            cout << "\n✅ You have chosen 🔥 Fire element!\n";
-            break;
-        case 2: 
-            element.setWater(); 
-            cout << "\n✅ You have chosen 💧 Water element!\n";
-            break;
-        case 3: 
-            element.setEarth(); 
-            cout << "\n✅ You have chosen 🌍 Earth element!\n";
-            break;
-        case 4: 
-            element.setAir(); 
-            cout << "\n✅ You have chosen 💨 Air element!\n";
-            break;
-        case 5: 
-            element.setLight(); 
-            cout << "\n✅ You have chosen ✨ Light element!\n";
-            break;
-        case 6: 
-            element.setDark(); 
-            cout << "\n✅ You have chosen 🌑 Dark element!\n";
-            break;
-        default:
-            cout << "\n❌ Invalid choice. Defaulting to Fire.\n";
-            element.setFire();
-            break;
+    if (choice >= 1 && choice <= ELEMENT_COUNT) {
+        element.setElement(Element::NAMES[choice - 1]);
+        cout << "\n✅ You have chosen " << ELEMENT_ICONS[choice - 1] << " " << element.getType() << " element!\n";
+    } else {
+        cout << "\n❌ Invalid choice. Defaulting to Fire.\n";
+        element.setFire();
     }
 
     player.setElement(element);
